@@ -2519,3 +2519,210 @@ Le gouvernemen...
 - **Résumé (extrait automatique)** : Les initiatives diplomatiques de l’Alliance des États du Sahel (AES) commencent à recevoir des appréciations positives au sein des Nations Unies. En visite officielle au Burkina Faso, le Représentant spécial du Secrétaire général de l’ONU pour l’Afrique de l’Ouest et le Sahel, Le...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-11-28
+
+### L’hebdo des marchés financiers : unis et Johannesburg rebondissent, la BRVM décroche, les grandes IPO animent la cote
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/28/lhebdo-des-marches-financiers-unis-et-johannesburg-rebondissent-la-brvm-decroche-les-grandes-ipo-animent-la-cote/
+- **Thèmes** : Finance (BRVM)
+- **Résumé (extrait automatique)** : Édition hebdomadaire / Semaine du 23–27 novembre &#124; Perspectives du 30 novembre–4 décembre LES TOP NEWS DE LA SEMAINE Coca-Cola HBC boucle CCBA. Acquisition de 75 % de Coca-Cola Beverages Africa finalisée le 27 novembre, pour une valeur annoncée à la signature de 2,6 milliard...
+- **Statut** : [ ] à trier
+
+### Coca-Cola HBC boucle le rachat de Coca-Cola Beverages Africa pour 2,6 milliards de dollars
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/28/coca-cola-hbc-boucle-le-rachat-de-coca-cola-beverages-africa-pour-26-milliards-de-dollars/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : L »acquisition intervient quatre jours après l’introduction secondaire de Coca-Cola HBC à la Bourse de Johannesburg (JSE) Coca-Cola HBC franchit une étape majeure dans sa stratégie d’expansion sur le continent africain. Le groupe a finalisé, le vendredi 27 novembre 2026, l’acquis...
+- **Statut** : [ ] à trier
+
+### Du Paraguay à l’Afrique : Bâle III et les nouvelles normes peuvent-ils prévenir les crises bancaires ?
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/28/du-paraguay-a-lafrique-bale-iii-et-les-nouvelles-normes-peuvent-ils-prevenir-les-crises-bancaires/
+- **Thèmes** : Finance (bancaire, Bâle)
+- **Résumé (extrait automatique)** : Dr Mohamed H’MIDOUCHE, Économiste de l’année 2025-2026 — Financial Afrik Awards, Banjul (janvier 2026) Ueno Bank, BCCI, Lehman Brothers, Credit Suisse : une défaillance de gouvernance ou de liquidité peut vite dépasser le cadre d’un seul établissement. En Afrique, l’héritage des ...
+- **Statut** : [ ] à trier
+
+### Santé mondiale et développement durable en contexte de crise : comment passer à l’échelle grâce au secteur privé ?
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/28/sante-mondiale-et-developpement-durable-en-contexte-de-crise-comment-passer-a-lechelle-grace-au-secteur-prive/
+- **Thèmes** : Économie (économique, dette) ; Finance climatique et durabilité (développement durable)
+- **Résumé (extrait automatique)** : Par Erick Maville, Président, Santé en Entreprise (SEE) Le 25ème Forum économique international sur l’Afrique consacré au financement de la transformation économique de l’Afrique, s’est tenu le 25 novembre à l’OCDE à Paris. Dans son rapport « Dynamiques du développement en Afriqu...
+- **Statut** : [ ] à trier
+
+### Guinée : le FMI mobilise 425 millions de dollars pour préparer l’économie à l’ère Simandou
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/28/guinee-le-fmi-mobilise-425-millions-de-dollars-pour-preparer-leconomie-a-lere-simandou/
+- **Thèmes** : Économie (économie, économique, FMI)
+- **Résumé (extrait automatique)** : À l’aube d’une transformation majeure de son économie avec l’exploitation du gisement de fer de Simandou, la Guinée entend consolider ses fondamentaux macroéconomiques. Le Conseil d’administration du Fonds monétaire international (FMI) a approuvé, le 23 novembre 2026, un programm...
+- **Statut** : [ ] à trier
+
+### Afrique du Sud : S&P relève la note souveraine à BB+ et rétablit le statut « investment grade » en monnaie locale
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/28/afrique-du-sud-sp-releve-la-note-souveraine-a-bb-et-retablit-le-statut-investment-grade-en-monnaie-locale/
+- **Thèmes** : Économie (S&P)
+- **Résumé (extrait automatique)** : S&#38;P Global Ratings a annoncé, vendredi 27 novembre 2026, le relèvement de la note souveraine à long terme en devises étrangères de l’Afrique du Sud de « BB » à « BB+ » et de celle en monnaie locale de « BB+ » à « BBB- », assorties d’une perspective stable. Cette décision marq...
+- **Statut** : [ ] à trier
+
+### Makutano Mining : Rahim Dhrolia défend un nouveau modèle industriel pour la RDC
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/28/makutano-mining-rahim-dhrolia-defend-un-nouveau-modele-industriel-pour-la-rdc/
+- **Thèmes** : Économie (économie)
+- **Résumé (extrait automatique)** : Au cœur des convoitises internationales pour ses minerais stratégiques, la République démocratique du Congo cherche encore la voie de son industrialisation. Invité d’un grand entretien avec Bruno Faure, journaliste à RFI, lors du forum Makutano Mining, le 25 novembre à Kinshasa, ...
+- **Statut** : [ ] à trier
+
+### Gabon : environ 680 millions USD de dette convertis en obligations du Trésor
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/27/gabon-environ-680-millions-usd-de-dette-convertis-en-obligations-du-tresor/
+- **Thèmes** : Économie (dette, FCFA) ; Finance (banque, obligation)
+- **Résumé (extrait automatique)** : Entre juin et octobre 2026, le Gabon a converti 407 milliards de FCFA (environ 680 millions USD) de créances en obligations du Trésor assimilables (OTA). L’information est contenue dans les dernières statistiques de la Banque des États de l’Afrique centrale (BEAC). Dans le détail...
+- **Statut** : [ ] à trier
+
+### Financement des PME africaines : la BAD et la BERD font front commun à Abidjan lors de l’Africa SME Business Day
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/27/financement-des-pme-africaines-la-bad-et-la-berd-font-front-commun-a-abidjan-lors-de-lafrica-sme-business-day/
+- **Thèmes** : Économie (croissance) ; Finance (banque, BAD)
+- **Résumé (extrait automatique)** : Le Africa SME Business Day 2026 a réuni institutions de développement, banques, investisseurs et entrepreneurs autour d’une ambition commune : mieux coordonner les financements, les expertises et l’accès aux marchés pour accélérer la croissance des PME africaines. Cette première ...
+- **Statut** : [ ] à trier
+
+### GROUPE EDK : 30 milliards FCFA mobilisés en quinze jours, Matha Securities et CGF BOURSE signent une réussite collective
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/27/groupe-edk-30-milliards-fcfa-mobilises-en-quinze-jours-matha-securities-et-cgf-bourse-signent-une-reussite-collective/
+- **Thèmes** : Économie (FCFA) ; Finance (bourse, marché financier)
+- **Résumé (extrait automatique)** : Clôturée cinq jours avant son échéance, l&#8217;opération obligataire du Groupe EDK illustre le dynamisme du Corporate Finance et la capacité du marché financier régional à accompagner le financement des entreprises. Le Groupe EDK vient de réaliser une importante opération de mob...
+- **Statut** : [ ] à trier
+
+### Point Santé : l’IA s’intègre à la surveillance de la polio en Afrique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/2811-143880-point-sante-l-ia-s-integre-a-la-surveillance-de-la-polio-en-afrique
+- **Thèmes** : Data et IA (IA)
+- **Résumé (extrait automatique)** : Cette semaine en Afrique, l’épidémie d’Ebola due au virus Bundibugyo continue de progresser en RDC, où les combats en Ituri perturbent les opérations sanitaires. Africa CDC et l’OMS estiment à 1,58 milliard de dollars les besoins de la riposte jusqu’en mai 2027. Gavi annonce par ...
+- **Statut** : [ ] à trier
+
+### Mozambique : plus de 100 millions USD annoncés pour relancer le port de Quelimane
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/2711-143877-mozambique-plus-de-100-millions-usd-annonces-pour-relancer-le-port-de-quelimane
+- **Thèmes** : Économie (économie)
+- **Résumé (extrait automatique)** : La diversification des débouchés maritimes constitue un enjeu croissant pour les économies d’Afrique australe, confrontées aux contraintes de leurs corridors logistiques. Pour Maputo, la remise en service de Quelimane pourrait contribuer à redistribuer une partie des flux commerc...
+- **Statut** : [ ] à trier
+
+### Minerais critiques : la BEI et l’IDC signent un accord de financement de près de 328 millions $
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/2711-143876-minerais-critiques-la-bei-et-l-idc-signent-un-accord-de-financement-de-pres-de-328-millions
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : Premier financement de la BEI hors de l’Union européenne consacré aux minerais critiques depuis 2025, cette opération conclue avec l’IDC sud-africaine devrait mobiliser 900 millions d’euros d’investissements pour développer les capacités de transformation minière en Afrique du Su...
+- **Statut** : [ ] à trier
+
+### La croissance du marché nigérian du solaire attire les fabricants chinois de panneaux
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/2711-143875-la-croissance-du-marche-nigerian-du-solaire-attire-les-fabricants-chinois-de-panneaux
+- **Thèmes** : Économie (croissance)
+- **Résumé (extrait automatique)** : Les ménages et les entreprises jouent un rôle moteur dans le développement du solaire au Nigeria. Cette dynamique offre de nouveaux débouchés aux fabricants internationaux d’équipements, qui multiplient les partenariats avec les acteurs locaux.
+Les fabricants chinois de panneaux ...
+- **Statut** : [ ] à trier
+
+### Sénégal : à Tambacounda, Diomaye Faye attendu sur un projet d’eau potable de 10 milliards FCFA
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-tambacounda-diomaye-faye-eau-potable-10-milliards/
+- **Thèmes** : Économie (économique, FCFA)
+- **Résumé (extrait automatique)** : Le président sénégalais a entamé samedi la deuxième étape de sa tournée économique dans l’Est. Le programme hydraulique prévu comprend notamment 60 forages et 15 châteaux d’eau....
+- **Statut** : [ ] à trier
+
+### Togo : le budget 2027 voté en première lecture, 14 mesures fiscales reconduites
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/togo-budget-2027-premiere-lecture-14-mesures-fiscales/
+- **Thèmes** : Économie (budget, FCFA)
+- **Résumé (extrait automatique)** : Les députés ont approuvé un projet de 2 684,1 milliards FCFA le 26 novembre. Le texte, qui prévoit des dépenses budgétaires en hausse, doit désormais être examiné par le Sénat....
+- **Statut** : [ ] à trier
+
+### Électricité, internet, mobile money : les demandes des consommateurs de huit pays africains
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/afrique-declaration-abidjan-factures-electricite-internet-mobile-money/
+- **Thèmes** : Finance (mobile money)
+- **Résumé (extrait automatique)** : Réunies à Abidjan, les associations de consommateurs demandent des tarifs lisibles, des compensations en cas de préjudice et des recours gratuits....
+- **Statut** : [ ] à trier
+
+### Sénégal : arachide à 305 FCFA le kilo, les règles de la campagne 2026-2027
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-arachide-305-fcfa-regles-campagne-2026-2027/
+- **Thèmes** : Économie (exportations, FCFA)
+- **Résumé (extrait automatique)** : La collecte s’étendra jusqu’au 15 avril 2027. Les achats, le transport et les exportations seront encadrés par un arrêté interministériel....
+- **Statut** : [ ] à trier
+
+### Cameroun : 74 permis miniers retirés, 300 milliards FCFA prévus pour l’exploitation artisanale
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/cameroun-74-permis-miniers-300-milliards-exploitation-artisanale/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Face à la contrebande de l’or et aux irrégularités dans les déclarations de production, les autorités camerounaises renforcent le contrôle des exploitants et prévoient d’associer davantage les communes à la gestion des sites....
+- **Statut** : [ ] à trier
+
+### Sénégal : la dette publique de 2012 à 2026 visée par un projet d’enquête parlementaire
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-dette-publique-2012-2026-enquete-parlementaire/
+- **Thèmes** : Économie (dette)
+- **Résumé (extrait automatique)** : Le bureau de l’Assemblée nationale a adopté vendredi quatre propositions de résolution. Les financements de Banco Santander, les fonds spéciaux et des programmes d’assainissement sont aussi concernés....
+- **Statut** : [ ] à trier
+
+### CRIET : sept ans de prison requis contre un tradipraticien, 11 millions FCFA réclamés
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-criet-tradipraticien-sept-ans-requis-greffier-11-millions/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : La défense conteste la compétence de la CRIET dans ce litige portant sur des prestations spirituelles. Le dossier a été renvoyé au 28 janvier 2027....
+- **Statut** : [ ] à trier
+
+### Sénégal : le chantier de la mine d’or de Douta lancé pour 151 milliards FCFA
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-mine-or-douta-151-milliards-fcfa-chantier/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le président Bassirou Diomaye Faye a posé la première pierre du projet à Khossanto, dans le département de Saraya. Quelque 1 800 emplois directs et indirects sont annoncés....
+- **Statut** : [ ] à trier
+
+### Blanchiment : aucun État membre de la CEDEAO ne figure sur la liste grise du GAFI
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/cedeao-aucun-etat-membre-liste-grise-gafi-giaba/
+- **Thèmes** : Économie (CEDEAO) ; Finance (blanchiment)
+- **Résumé (extrait automatique)** : Le directeur général du GIABA a dressé ce bilan à Saly, au Sénégal, à l’occasion des réunions statutaires de l’organisation, un mois après le retrait de la Côte d’Ivoire de la surveillance renforcée....
+- **Statut** : [ ] à trier
+
+### Afrique du Sud : S&P rétablit la note d’investissement de la dette en monnaie locale
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/afrique-du-sud-sp-note-investissement-dette-monnaie-locale/
+- **Thèmes** : Économie (dette, notation, S&P)
+- **Résumé (extrait automatique)** : L’agence de notation relève aussi la note de la dette en devises de BB à BB+, à un cran de la catégorie investissement. Les deux notes sont assorties d’une perspective stable....
+- **Statut** : [ ] à trier
+
+### AES : le Burkina Faso, le Mali et le Niger veulent interconnecter leurs réseaux numériques et postaux
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/aes-interconnexion-reseaux-numeriques-postaux-burkina-mali-niger/
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : Réunis à Ouagadougou le 27 novembre, les ministres des trois États ont validé un projet de convention qui prévoit notamment des services postaux communs et des achats groupés de capacité Internet....
+- **Statut** : [ ] à trier
+
+### Sénégal : Sonatel prévoit plus de 600 milliards FCFA d’investissements dans ses réseaux d’ici à 2030
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-sonatel-600-milliards-investissements-reseaux-2030/
+- **Thèmes** : Économie (FCFA) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : L’opérateur de télécommunications doit aussi accompagner l’État dans 16 chantiers prioritaires de sa stratégie numérique, au titre d’un partenariat de trois ans....
+- **Statut** : [ ] à trier
+
+### À Paris, le Bénin défend les placements africains auprès de la diaspora devant la BAD
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/11/a-paris-le-benin-defend-les-placements-africains-aupres-de-la-diaspora-devant-la-bad/
+- **Thèmes** : Finance (BAD)
+- **Résumé (extrait automatique)** : Les Africains de l&#8217;étranger ont envoyé plus de 124 milliards de dollars vers le continent en 2025, et la cheffe de la diplomatie du Bénin voudrait que cet argent serve aussi à investir. Corinne Amori Brunet a lancé cet appel le 9 novembre 2026 à Paris, en France, lors de la...
+- **Statut** : [ ] à trier
+
+### Mobile money UEMOA : fractionner un transfert ne contourne pas le seuil
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/11/mobile-money-uemoa-fractionner-un-transfert-ne-contourne-pas-le-seuil/
+- **Thèmes** : Économie (UEMOA, BCEAO, FCFA) ; Finance (mobile money, monnaie électronique)
+- **Résumé (extrait automatique)** : Envoyer plusieurs petites sommes dans la journée ne permet pas d&#8217;échapper aux frais. Depuis le 2 novembre 2026, dans les huit pays de l&#8217;UEMOA, les transferts de monnaie électronique entre particuliers sont gratuits jusqu&#8217;à 8 000 FCFA par jour et par opérateur, q...
+- **Statut** : [ ] à trier
+
+### Bénin : Un greffier réclame 11 millions FCFA à un tradipraticien devant la CRIET
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/11/benin-un-greffier-reclame-11-millions-fcfa-a-un-tradipraticien-devant-la-criet/
+- **Thèmes** : Économie (économique, FCFA)
+- **Résumé (extrait automatique)** : Une affaire de prestations spirituelles présumées sans résultats a été examinée, jeudi 26 novembre 2026, devant la Cour de répression des infractions économiques et du terrorisme (CRIET). Selon Bip Radio, un greffier béninois résidant en France accuse un tradipraticien de lui avo...
+- **Statut** : [ ] à trier
+
