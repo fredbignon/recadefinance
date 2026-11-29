@@ -2726,3 +2726,125 @@ Les fabricants chinois de panneaux ...
 - **Résumé (extrait automatique)** : Une affaire de prestations spirituelles présumées sans résultats a été examinée, jeudi 26 novembre 2026, devant la Cour de répression des infractions économiques et du terrorisme (CRIET). Selon Bip Radio, un greffier béninois résidant en France accuse un tradipraticien de lui avo...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-11-29
+
+### CEEAC : 420 millions de dollars pour recoller les morceaux de l’intégration régionale
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/29/ceeac-420-millions-de-dollars-pour-recoller-les-morceaux-de-lintegration-regionale/
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Entre le divorce avec le Rwanda, les tensions dans l’est de la République démocratique du Congo (RDC) et les difficultés chroniques de mobilisation des contributions des États membres, la Communauté économique des États de l’Afrique centrale (CEEAC) tente de se refaire une santé....
+- **Statut** : [ ] à trier
+
+### Rwanda : la BNR déclare une réserve d’or d’environ 200 millions USD à fin juin 2026
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/29/rwanda-la-bnr-declare-une-reserve-dor-denviron-200-millions-usd-a-fin-juin-2026/
+- **Thèmes** : Économie (politique monétaire) ; Finance (banque)
+- **Résumé (extrait automatique)** : La Banque nationale du Rwanda (BNR) a constitué une réserve d’une tonne d’or, évaluée à environ 200 millions USD à fin juin 2026. L’information, d’un document intitulé « Rapport de politique monétaire et de stabilité financière, octobre 2026⁠ : réserves extérieures et contexte ma...
+- **Statut** : [ ] à trier
+
+### RDC : BGFIBank mise sur les champions locaux pour financer la prochaine décennie minière
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/29/rdc-bgfibank-mise-sur-les-champions-locaux-pour-financer-la-prochaine-decennie-miniere/
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : Avec un financement de 45 millions de dollars accordé à CMD, entreprise congolaise de sous-traitance minière, BGFIBank RDC entend démontrer la capacité des banques locales à accompagner l’émergence de champions nationaux. À l’occasion du Makutano Mining 2026, Francesco De Musso, ...
+- **Statut** : [ ] à trier
+
+### A quoi sert le Fonds monétaire international (FMI) ?
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/28/a-quoi-sert-le-fonds-monetaire-international-fmi/
+- **Thèmes** : Économie (FMI)
+- **Résumé (extrait automatique)** : Par Demba Moussa Dembélé, Economiste Quand la mission du FMI a annoncé le 1er septembre 2026 un accord avec le gouvernement du Sénégal, les partisans d’un tel accord ont poussé un grand ouf de soulagement. Après avoir résisté pendant plusieurs mois, le Sénégal avait fini par capi...
+- **Statut** : [ ] à trier
+
+### Les émissions de CO₂ liées à l’énergie devraient augmenter de 13 % d’ici 2035 en Afrique subsaharienne (Fitch Solutions)
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/ecofin-pro/2911-143885-les-emissions-de-co-liees-a-l-energie-devraient-augmenter-de-13-d-ici-2035-en-afrique-subsaharienne-fitch-solutions
+- **Thèmes** : Économie (Fitch)
+- **Résumé (extrait automatique)** : L’Afrique du Sud devrait voir sa part dans les émissions régionales diminuer de huit points de pourcentage entre 2026 et 2035. À l’inverse, celles des autres pays de la région devraient progresser d’environ 38&nbsp;%, sous l’effet notamment de la hausse de la consommation de pétr...
+- **Statut** : [ ] à trier
+
+### Transformation numérique : les postes  africaines se réinventent en relais des services publics
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/2911-143883-transformation-numerique-les-postes-africaines-se-reinventent-en-relais-des-services-publics
+- **Thèmes** : Économie (économie) ; Data et IA (transformation numérique, numérique)
+- **Résumé (extrait automatique)** : Longtemps au cœur des échanges de la vie quotidienne, la poste voit son modèle traditionnel fragilisé par les mutations technologiques et l'évolution des usages. Face à cette transformation, les opérateurs postaux sont contraints de repenser leur rôle dans l'économie et de divers...
+- **Statut** : [ ] à trier
+
+### Publicité digitale : Yango Ads, partenaire de croissance des entreprises en Afrique
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/publicite-digitale-yango-ads-partenaire-de-croissance-des-entreprises-en-afrique/
+- **Thèmes** : Économie (croissance)
+- **Résumé (extrait automatique)** : Yango Côte d&#8217;Ivoire a ajouté une nouvlle solution, Yango Ads, une régie publicitaire intégrée à sa super app. Celle-ci permet aux entreprises de croître grâce à la publicité digitale sur le segment du mobile. Yango Ads : offrir plus de visibilité aux marques Une nouvelle so...
+- **Statut** : [ ] à trier
+
+### Cinéma : « Koala » remporte le prix de 25 millions FCFA au SICA d’Abidjan
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/cinema-koala-remporte-le-prix-de-25-millions-fcfa-au-sica-dabidjan/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Sept projets ont été distingués à la clôture du salon samedi, dont une série du réalisateur Olivier Méliéhé Koné. Les dotations annoncées totalisent 60 millions de FCFA....
+- **Statut** : [ ] à trier
+
+### Sénégal : 5 milliards FCFA de crédits annoncés pour les entrepreneurs de l’Est
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-oriental-5-milliards-credits-entrepreneurs-2027/
+- **Thèmes** : Économie (FCFA) ; Finance (crédit)
+- **Résumé (extrait automatique)** : L’enveloppe demandée pour 2027 par Bassirou Diomaye Faye se répartit entre Tambacounda et Kédougou. Elle doit financer les projets de femmes et de jeunes entrepreneurs....
+- **Statut** : [ ] à trier
+
+### Mali : les exportations vers la Chine multipliées par six, selon Pékin
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/mali-exportations-chine-six-fois-neuf-mois-2026/
+- **Thèmes** : Économie (exportations)
+- **Résumé (extrait automatique)** : L’ambassadeur chinois à Bamako chiffre à 2,052 milliards de dollars les échanges bilatéraux entre janvier et septembre 2026, en hausse de près de 80 % sur un an....
+- **Statut** : [ ] à trier
+
+### Guinée-Bissau : la CEDEAO demande de raccourcir la transition prolongée jusqu’en 2028
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/guinee-bissau-cedeao-demande-transition-plus-courte-2028/
+- **Thèmes** : Économie (CEDEAO)
+- **Résumé (extrait automatique)** : L’organisation ouest-africaine conteste le report décidé par les militaires et appelle les autorités de Bissau à négocier un nouveau calendrier avec le Sénégal, son médiateur....
+- **Statut** : [ ] à trier
+
+### Niger : la police alerte sur de fausses aides au commerce diffusées sur les réseaux sociaux
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/niger-fausses-aides-commerce-reseaux-sociaux-police/
+- **Thèmes** : Économie (commerce) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Des internautes sont ciblés par des offres attribuées à tort à la ministre de la Culture. La police judiciaire appelle à protéger les données personnelles et les comptes de transfert d’argent....
+- **Statut** : [ ] à trier
+
+### Nigeria-Togo : deux parcs de centres de données pour desservir l’Afrique de l’Ouest
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/nigeria-togo-deux-parcs-centres-donnees-afrique-ouest/
+- **Thèmes** : Data et IA (données)
+- **Résumé (extrait automatique)** : Le projet prévoit des installations interconnectées et une société commune ouverte aux investisseurs privés. La première phase est estimée entre 30 et 50 millions de dollars....
+- **Statut** : [ ] à trier
+
+### Afrique-Caraïbes : le Ghana veut rapprocher la ZLECAf et la CARICOM
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/ghana-zlecaf-caricom-marche-commun-afrique-caraibes/
+- **Thèmes** : Économie (ZLECAf)
+- **Résumé (extrait automatique)** : Le président John Dramani Mahama entend faire de ce projet de marché commun une priorité de la présidence ghanéenne de l’Union africaine en 2027....
+- **Statut** : [ ] à trier
+
+### Bénin : une formation gratuite au développement durable ouverte aux 19-35 ans jusqu’au 30 novembre
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-une-formation-gratuite-au-developpement-durable-ouverte-aux-19-35-ans-jusquau-30-novembre/
+- **Thèmes** : Finance (bourse) ; Finance climatique et durabilité (développement durable)
+- **Résumé (extrait automatique)** : Les étudiants et jeunes professionnels peuvent candidater au programme international Future Sustainability Leaders 2027. La Direction des bourses et aides universitaires a relayé l’appel le 26 novembre....
+- **Statut** : [ ] à trier
+
+### Bénin : une formation émiratie en développement durable ouverte aux jeunes de 19 à 35 ans
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/11/benin-une-formation-emiratie-en-developpement-durable-ouverte-aux-jeunes-de-19-a-35-ans/
+- **Thèmes** : Finance climatique et durabilité (développement durable)
+- **Résumé (extrait automatique)** : Les Émirats arabes unis proposent aux jeunes qui s&#8217;intéressent à l&#8217;environnement, une formation internationale gratuite en développement durable. Le pays lance la neuvième édition du programme Future Sustainability Leaders (FSL) 2027, destiné aux jeunes de 19-35 ans. ...
+- **Statut** : [ ] à trier
+
+### Guinée-Bissau : la CEDEAO demande de revoir la transition prolongée et sollicite le Sénégal
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/11/guinee-bissau-la-cedeao-demande-de-revoir-la-transition-prolongee-et-sollicite-le-senegal/
+- **Thèmes** : Économie (CEDEAO)
+- **Résumé (extrait automatique)** : La CEDEAO demande aux autorités de Bissau de revoir la prolongation de la période de transition jusqu&#8217;au 26 novembre 2028 et sollicite le Sénégal, désigné médiateur, pour trouver une issue. L&#8217;organisation dit éprouver une « profonde préoccupation » face à une « décisi...
+- **Statut** : [ ] à trier
+
