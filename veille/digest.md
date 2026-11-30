@@ -2848,3 +2848,274 @@ Les fabricants chinois de panneaux ...
 - **Résumé (extrait automatique)** : La CEDEAO demande aux autorités de Bissau de revoir la prolongation de la période de transition jusqu&#8217;au 26 novembre 2028 et sollicite le Sénégal, désigné médiateur, pour trouver une issue. L&#8217;organisation dit éprouver une « profonde préoccupation » face à une « décisi...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-11-30
+
+### Énergies renouvelables : TDB et TCX bouclent une couverture de change de 30 millions de dollars sur cinq devises africaines
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/30/energies-renouvelables-tdb-et-tcx-bouclent-une-couverture-de-change-de-30-millions-de-dollars-sur-cinq-devises-africaines/
+- **Thèmes** : Finance climatique et durabilité (énergies renouvelables)
+- **Résumé (extrait automatique)** : Le Trade and Development Bank Group (TDB Group), The Currency Exchange Fund (TCX) et Ignite Energy Access ont annoncé, lundi 30 novembre 2026, la conclusion d’une opération de couverture de change de 30 millions de dollars. Une transaction qui apporte une réponse à l’un des princ...
+- **Statut** : [ ] à trier
+
+### Cameroun : une garantie d’environ 151 millions USD de la Banque mondiale pour sécuriser Nachtigal
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/30/cameroun-une-garantie-denviron-151-millions-usd-de-la-banque-mondiale-pour-securiser-nachtigal/
+- **Thèmes** : Économie (Banque mondiale, FCFA) ; Finance (banque, paiement)
+- **Résumé (extrait automatique)** : Face aux tensions de trésorerie de la Société camerounaise d’électricité (Socadel) et aux impayés envers Nachtigal Hydro Power Company (NHPC), la Banque mondiale envisage une garantie supplémentaire de 91,2 milliards de FCFA (environ 151 millions USD). L’opération vise à protéger...
+- **Statut** : [ ] à trier
+
+### CEMAC : près de 40% de la dette régionale arrive à maturité dans 12 mois
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/30/cemac-pres-de-40-de-la-dette-regionale-arrive-a-maturite-dans-12-mois/
+- **Thèmes** : Économie (dette, FCFA) ; Finance (banque) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Selon les données de la Banque des États de l’Afrique centrale (BEAC), à fin octobre 2026, sur un encours des valeurs du Trésor estimé à 11.233,6 milliards de FCFA (environ 18,7 milliards USD), environ 39,2%, soit près de 4.404 milliards de FCFA (environ 7,3 milliards USD), arriv...
+- **Statut** : [ ] à trier
+
+### SIREXE 2026 : NSIA Asset Management propose des solutions pour valoriser la trésorerie des miniers
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/30/sirexe-2026-nsia-asset-management-propose-des-solutions-pour-valoriser-la-tresorerie-des-miniers/
+- **Thèmes** : Économie (croissance)
+- **Résumé (extrait automatique)** : Présent au SIREXE 2026, organisé du 18 au 22 novembre au Parc des Expositions d’Abidjan, Franck Olivier Diagou, Directeur Général de NSIA Asset Management, est intervenu lors d’un panel de la Rencontre Extractive by NSIA. Les échanges portaient sur le thème : « Accélérer l’énergi...
+- **Statut** : [ ] à trier
+
+### Coup de Trafalgar à la BRVM : Coris Bank Côte d’Ivoire franchit le mur du son
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/30/coup-de-trafalgar-a-la-brvm-coris-bank-cote-divoire-franchit-le-mur-du-son/
+- **Thèmes** : Économie (FCFA) ; Finance (BRVM, bourse)
+- **Résumé (extrait automatique)** : Du jamais-vu dans l’histoire de la Bourse régionale des valeurs mobilières (BRVM). Coris Bank International Côte d’Ivoire a clôturé par anticipation, ce lundi 30 novembre 2026, son offre publique de vente (OPV) de 62,74 milliards de FCFA (104,6 millions de dollars) en seulement d...
+- **Statut** : [ ] à trier
+
+### [Tribune] Le moment est venu d’ouvrir le ciel africain au low cost
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/30/le-moment-est-venu-douvrir-le-ciel-africain-au-low-cost/
+- **Thèmes** : Économie (économique) ; Finance (BAD) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Par Dr Guy Gweth* Pour les analystes en intelligence économique du CAVIE, l’ouverture du ciel africain aux transporteurs low cost n&#8217;est plus un rêve lointain. C’est une fenêtre de politique industrielle et de compétitivité, étayée par les données de l&#8217;Union africaine,...
+- **Statut** : [ ] à trier
+
+### Sénégal : CLUBLABO International célèbre dix ans de networking et d’intelligence économique
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/30/senegal-clublabo-international-celebre-dix-ans-de-networking-et-dintelligence-economique/
+- **Thèmes** : Économie (économique) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Fondé par le Sénégalais Malick Fall, le club d’affaires CLUBLABO International a célébré son dixième anniversaire sur l’île historique de Gorée. Le réseau entend désormais accélérer son internationalisation, renforcer ses outils numériques et favoriser les investissements transfr...
+- **Statut** : [ ] à trier
+
+### Cameroun : un budget 2027 d’environ 16,22 milliards USD sous pression de la dette
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/30/cameroun-un-budget-2027-denviron-1622-milliards-usd-sous-pression-de-la-dette/
+- **Thèmes** : Économie (dette, budget, FCFA)
+- **Résumé (extrait automatique)** : De sources officielles, pour l’exercice 2027, le gouvernement camerounais table sur une enveloppe budgétaire estimée à 9.761,7 milliards de FCFA (environ 16,22 milliards USD). Ce montant est en hausse de 10,7% par rapport au budget initial de 2026 qui était de 8.816,4 milliards d...
+- **Statut** : [ ] à trier
+
+### Nigeria : la CBN prévoit de lancer des marchés de repo et de swaps en 2027
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/30/nigeria-la-cbn-prevoit-de-lancer-des-marches-de-repo-et-de-swaps-en-2027/
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : La Banque centrale du Nigeria (CBN) prévoit de lancer au premier trimestre 2027 des marchés interbancaires dédiés aux opérations de pension (repo) et aux swaps de taux indexés sur le taux overnight (OIS), a annoncé son gouverneur Olayemi Cardoso le 27 novembre à Lagos. Ces instru...
+- **Statut** : [ ] à trier
+
+### Égypte : Misr Life Insurance vise environ 176 millions de dollars à travers son introduction en Bourse
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/30/egypte-misr-life-insurance-vise-environ-176-millions-de-dollars-a-travers-son-introduction-en-bourse/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : La compagnie publique égyptienne Misr Life Insurance (MLI), premier assureur-vie du pays, prévoit de lever 9,6 milliards de livres égyptiennes (176 millions de dollars) à l’occasion de son introduction en Bourse (IPO). Le montant a été confirmé le 28 novembre 2026, à la suite de ...
+- **Statut** : [ ] à trier
+
+### Sénégal : une garantie de plus de 1,74 milliard FCFA au cœur d’un contentieux entre ASER et Askia Assurances
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/30/senegal-une-garantie-de-plus-de-174-milliard-fcfa-au-coeur-dun-contentieux-entre-aser-et-askia-assurances/
+- **Thèmes** : Économie (commerce, FCFA) ; Finance (assurance)
+- **Résumé (extrait automatique)** : Le litige opposant l’Agence sénégalaise d’électrification rurale (ASER) à la compagnie Askia Assurances SA porte sur une garantie de restitution d’avance de 1 741 892 694 FCFA, liée à un projet d’électrification rurale dans les régions de Kolda et Vélingara. L’ASER, qui réclame é...
+- **Statut** : [ ] à trier
+
+### Nigeria : NGX suspend la cotation des actions de Coronation Insurance avant son retrait de la Bourse
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/11/30/nigeria-ngx-suspend-la-cotation-des-actions-de-coronation-insurance-avant-son-retrait-de-la-bourse/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : La Nigerian Exchange Limited (NGX) a suspendu, le 27 novembre 2026, la négociation des actions de Coronation Insurance Plc, en prélude au retrait de la compagnie de la cote. Cette décision intervient à la suite de l&#8217;approbation par la Haute Cour fédérale, le 10 novembre 202...
+- **Statut** : [ ] à trier
+
+### Kaspersky : des cyberattaques pilotées par l’IA ciblent l’éducation en Amérique latine et en Afrique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/3011-143925-kaspersky-des-cyberattaques-pilotees-par-l-ia-ciblent-l-education-en-amerique-latine-et-en-afrique
+- **Thèmes** : Data et IA (intelligence artificielle, IA, données)
+- **Résumé (extrait automatique)** : Les chercheurs de Kaspersky Threat Research ont identifié des cyberattaques visant des établissements d’enseignement en Amérique latine et en Afrique, au cours desquelles les cybercriminels se sont appuyés sur l’intelligence artificielle (IA) pour piloter leurs opérations au sein...
+- **Statut** : [ ] à trier
+
+### Aliko Dangote veut mobiliser le secteur privé pour accélérer l'intégration électrique dans la CEDEAO
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3011-143922-aliko-dangote-veut-mobiliser-le-secteur-prive-pour-accelerer-lintegration-electrique-dans-la-cedeao
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Résumé (extrait automatique)** : En Afrique de l’Ouest, les difficultés d’approvisionnement électrique, les coûts logistiques élevés et les entraves aux échanges transfrontaliers continuent de freiner l’industrialisation et la construction d’un marché régional intégré.
+Aliko Dangote (photo) veut mobiliser les in...
+- **Statut** : [ ] à trier
+
+### Après le Niger et le Tchad, l’Algérie avance sur un projet de centrale électrique de 40 MW en Côte d’Ivoire
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3011-143921-apres-le-niger-et-le-tchad-l-algerie-avance-sur-un-projet-de-centrale-electrique-de-40-mw-en-cote-d-ivoire
+- **Thèmes** : Économie (économie, économique, UEMOA)
+- **Résumé (extrait automatique)** : La consommation d’électricité de la première économie de l'Union économique et monétaire ouest-africaine (UEMOA) augmente d’environ 6,5&nbsp;% par an dans un contexte marqué par une urbanisation rapide, une industrialisation croissante et une extension continue du réseau national...
+- **Statut** : [ ] à trier
+
+### BRVM : après Bridge Bank, Coris Bank CI clôture son OPV en moins de 24 heures
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/3011-143920-brvm-apres-bridge-bank-coris-bank-ci-cloture-son-opv-en-moins-de-24-heures
+- **Thèmes** : Finance (bancaire, BRVM)
+- **Résumé (extrait automatique)** : L’intérêt des investisseurs pour les valeurs bancaires cotées à la BRVM se confirme. Ouverte ce lundi 30 novembre, l’offre publique de vente de Coris Bank International Côte d’Ivoire a été clôturée par anticipation le même jour, à 10h30. Les résultats détaillés restent attendus.
+...
+- **Statut** : [ ] à trier
+
+### Producteur d’or au Ghana, Galiano renforce ses investissements au Canada
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/3011-143918-producteur-d-or-au-ghana-galiano-renforce-ses-investissements-au-canada
+- **Thèmes** : Économie (dette)
+- **Résumé (extrait automatique)** : La production de Galiano Gold repose sur la mine d’Asanko, détenue à 90&nbsp;% au Ghana. À fin septembre 2026, le groupe canadien disposait de 86,8 millions de dollars américains de trésorerie et équivalents, sans dette.
+Galiano Gold engage de nouveaux capitaux dans l’exploration...
+- **Statut** : [ ] à trier
+
+### CEEAC : le Tchad prend les commandes d'une organisation confrontée à des défis sécuritaires
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3011-143917-ceeac-le-tchad-prend-les-commandes-dune-organisation-confrontee-a-des-defis-securitaires
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Le nouveau président en exercice hérite d'une organisation fragilisée par les tensions diplomatiques et les difficultés de coopération régionale. Il affiche plusieurs priorités, dont le renforcement de la sécurité, le développement des infrastructures et l'accélération de l'intég...
+- **Statut** : [ ] à trier
+
+### De Massawa à Adulis : sur les traces des anciens ports commerciaux de l’Érythrée
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-tourisme/3011-143916-de-massawa-a-adulis-sur-les-traces-des-anciens-ports-commerciaux-de-l-erythree
+- **Thèmes** : Économie (commerce)
+- **Résumé (extrait automatique)** : Sur les rives de la mer Rouge, l’Érythrée conserve les traces d’une longue histoire maritime. Entre Massawa, ville portuaire marquée par plusieurs siècles d’influences étrangères, et Adulis, vestige d’un ancien centre commercial du royaume d’Aksoum, le littoral érythréen raconte ...
+- **Statut** : [ ] à trier
+
+### Sénégal : 16,6 millions $ pour renforcer l’accès à l’eau potable dans 680 localités rurales
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3011-143913-senegal-16-6-millions-pour-renforcer-l-acces-a-l-eau-potable-dans-680-localites-rurales
+- **Thèmes** : Économie (budget, FCFA)
+- **Résumé (extrait automatique)** : Malgré un taux d’accès à l’eau potable de 96,04&nbsp;% en milieu rural en 2025, le rendement des réseaux reste limité à 59,7&nbsp;%. Le gouvernement sénégalais entend réduire ces insuffisances grâce à un projet qui devrait desservir 682&nbsp;000 personnes à la fin des travaux et ...
+- **Statut** : [ ] à trier
+
+### Guinée-Bissau : la CEDEAO appelle les autorités à reconsidérer la prolongation de la transition
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3011-143910-guinee-bissau-la-cedeao-appelle-les-autorites-a-reconsiderer-la-prolongation-de-la-transition
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Résumé (extrait automatique)** : Un an après le coup d’État militaire de novembre 2025, les autorités bissau-guinéennes ont repoussé les prochaines élections à novembre 2028. La CEDEAO conteste cette décision et appelle à une révision du calendrier afin d’accélérer le retour à l’ordre constitutionnel.
+La Communa...
+- **Statut** : [ ] à trier
+
+### RDC : Kinshasa veut s’approvisionner directement en carburants auprès de Dangote
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/3011-143909-rdc-kinshasa-veut-s-approvisionner-directement-en-carburants-aupres-de-dangote
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : La maîtrise des coûts d’approvisionnement en carburants figure parmi les préoccupations économiques du gouvernement congolais. Les autorités cherchent à concilier la sécurité des approvisionnements, la stabilité des prix et les contraintes budgétaires.
+La République démocratique ...
+- **Statut** : [ ] à trier
+
+### Sénégal : un hôpital de 31,6 millions $ en construction à Bakel pour améliorer l'accès aux soins
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3011-143905-senegal-un-hopital-de-31-6-millions-en-construction-a-bakel-pour-ameliorer-lacces-aux-soins
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Prévu pour accueillir 150 lits et plusieurs services spécialisés, le futur établissement doit renforcer l'offre sanitaire dans le département de Bakel. Sa construction intervient alors que les disparités territoriales en matière d'infrastructures hospitalières restent importantes...
+- **Statut** : [ ] à trier
+
+### Bénin : les attestations de la sécurité sociale passent au tout-numérique dès le 1er décembre
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/3011-143902-benin-les-attestations-de-la-securite-sociale-passent-au-tout-numerique-des-le-1er-decembre
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : Au Bénin, la dématérialisation des services administratifs se poursuit. La Caisse nationale de sécurité sociale (CNSS) continue sa mue avec la suppression définitive des démarches physiques pour certains services.
+À compter du mardi 1er décembre, les employeurs béninois devront e...
+- **Statut** : [ ] à trier
+
+### Ghana : une plateforme numérique pour signaler et résoudre les obstacles au commerce
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/3011-143901-ghana-une-plateforme-numerique-pour-signaler-et-resoudre-les-obstacles-au-commerce
+- **Thèmes** : Économie (économie, économique, commerce) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : A mesure que les économies africaines renforcent leurs ambitions commerciales, la simplification des procédures administratives et l'amélioration des services aux entreprises prennent une place croissante dans les politiques publiques.
+Le Ghana mise sur le numérique pour réduire ...
+- **Statut** : [ ] à trier
+
+### Mali : 98,3 millions $ pour connecter une population freinée par le coût d’Internet
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/3011-143900-mali-98-3-millions-pour-connecter-une-population-freinee-par-le-cout-d-internet
+- **Thèmes** : Économie (budget, FCFA) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Pour les populations concernées, l’enjeu sera donc de disposer d’une connexion utilisable et régulière, puis de pouvoir l’utiliser sans que son coût pèse excessivement sur le budget du ménage. C’est à cette condition que l’extension des infrastructures pourra se traduire par un a...
+- **Statut** : [ ] à trier
+
+### Commerce ouest-africain : la BAD investit 10,9 millions $ dans Scanning Systems
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/3011-143899-commerce-ouest-africain-la-bad-investit-10-9-millions-dans-scanning-systems
+- **Thèmes** : Économie (commerce, FCFA) ; Finance (banque, BAD)
+- **Résumé (extrait automatique)** : La prise de participation de la BAD de près de 6,6 milliards FCFA vise à accompagner l’expansion de Scanning Systems en Afrique de l’Ouest, où l’entreprise développe des postes-frontières destinés à fluidifier les échanges commerciaux et à réduire les délais de transit sur les pr...
+- **Statut** : [ ] à trier
+
+### Nigeria : la Banque centrale prépare le lancement de nouveaux marchés de repo et de swaps de taux en 2027
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/3011-143898-nigeria-la-banque-centrale-prepare-le-lancement-de-nouveaux-marches-de-repo-et-de-swaps-de-taux-en-2027
+- **Thèmes** : Économie (politique monétaire) ; Finance (banque)
+- **Résumé (extrait automatique)** : La CBN entend approfondir ses marchés monétaires à travers de nouveaux dispositifs de gestion de la liquidité et de couverture du risque de taux. Attendue au premier trimestre 2027, cette réforme vise notamment à améliorer la transmission de la politique monétaire et à réduire la...
+- **Statut** : [ ] à trier
+
+### Protection des données : vers l’harmonisation des législations nationales au sein de la SADC
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/3011-143897-protection-des-donnees-vers-l-harmonisation-des-legislations-nationales-au-sein-de-la-sadc
+- **Thèmes** : Économie (économie) ; Data et IA (données, numérique)
+- **Résumé (extrait automatique)** : Le développement de l'économie numérique africaine renforce les besoins en matière de protection des données personnelles. L'harmonisation des règles entre les pays apparaît comme une piste pour mieux encadrer les échanges numériques transfrontaliers.
+La Communauté de développeme...
+- **Statut** : [ ] à trier
+
+### Le Sénégal mise sur un lycée à Dimboli pour rapprocher le secondaire des élèves ruraux
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/3011-143894-le-senegal-mise-sur-un-lycee-a-dimboli-pour-rapprocher-le-secondaire-des-eleves-ruraux
+- **Thèmes** : Data et IA (données)
+- **Résumé (extrait automatique)** : Dans le sud-est sénégalais, les données régionales font apparaître une moindre représentation des élèves ruraux au lycée qu’au collège. La construction d’établissements et leur équipement constituent ainsi des enjeux pour élargir les possibilités de poursuite des études.
+À Dimbol...
+- **Statut** : [ ] à trier
+
+### Fer : où vont les exportations africaines au-delà de la Chine ?
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3011-143891-fer-o-vont-les-exportations-africaines-au-dela-de-la-chine
+- **Thèmes** : Économie (exportations)
+- **Résumé (extrait automatique)** : Dotée d’un vaste appareil industriel et portée par une forte demande du secteur de la construction, la Chine demeure le premier importateur mondial de minerai de fer. Son poids se reflète également dans les échanges africains, où les exportations sont concentrées dans un nombre l...
+- **Statut** : [ ] à trier
+
+### Une semaine d’actualité numérique en Côte d’Ivoire et dans le monde (23-29 novembre 2026)
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/une-semaine-dactualite-numerique-en-cote-divoire-et-dans-le-monde-23-29-novembre-2026/
+- **Thèmes** : Finance (bourse) ; Data et IA (IA, numérique)
+- **Résumé (extrait automatique)** : D’une part, le financement de l’écosystème numérique et la montée en compétences des directeurs de cabinet sur l’IA en Côte d’Ivoire. De l’autre, la FIFA victime d’une cyberattaque, l’entrée en bourse d’Anthropic, l’ouverture d’une académie technologique au Burkina Faso et l’ouve...
+- **Statut** : [ ] à trier
+
+### Nigeria’s new phone checker flags 1.75 million fake devices
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/11/30/phone-checker-flags-1-75m-fake-devices/
+- **Thèmes** : Data et IA (data)
+- **Résumé (extrait automatique)** : Nigeria’s new phone verification system has flagged 1.75 million fake or cloned devices since October 7. But can the NCC’s national IMEI database curb counterfeiting, protect consumers and restore trust in the handset market?...
+- **Statut** : [ ] à trier
+
+### AFRIDATA secures Lagos Free Zone partnership for proposed $1bn data centre project
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/11/30/afridata-lagos-free-zone-1bn-data-centre/
+- **Thèmes** : Data et IA (data, cloud)
+- **Résumé (extrait automatique)** : INFRAGORA has signed a preliminary agreement with Lagos Free Zone to develop an AI-ready data centre campus as part of AFRIDATA’s proposed $650 million–$1 billion investment in Nigeria’s digital infrastructure. The project targets 100MW of computing and cloud capacity across Lago...
+- **Statut** : [ ] à trier
+
+### Nigeria : la raffinerie Dangote lève 2 798 milliards de nairas en Bourse
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/nigeria-raffinerie-dangote-levee-2798-milliards-nairas-bourse/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : Face à une demande près de trois fois supérieure à l’offre initiale, le groupe a augmenté de 30 % le nombre de titres attribués. La cotation est attendue le 1er décembre....
+- **Statut** : [ ] à trier
+
+### Mobile Money : plus de 1,5 million FCFA réclamés devant la CRIET
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-criet-mobile-money-vol-presume-cousin-30-novembre-2026/
+- **Thèmes** : Économie (économie, FCFA) ; Finance (mobile money)
+- **Résumé (extrait automatique)** : Le plaignant réclame le remboursement de ses économies et la restitution de son téléphone. Son cousin conteste les accusations....
+- **Statut** : [ ] à trier
+
+### Niger : 6,84 milliards FCFA de la Suisse pour les migrants et les communes
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/niger-suisse-financement-migrants-communes/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Deux accords signés le 29 novembre à Niamey financent la protection des travailleurs migrants et la participation des femmes et des jeunes aux décisions locales....
+- **Statut** : [ ] à trier
+
