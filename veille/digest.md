@@ -3119,3 +3119,375 @@ La Communauté de développeme...
 - **Résumé (extrait automatique)** : Deux accords signés le 29 novembre à Niamey financent la protection des travailleurs migrants et la participation des femmes et des jeunes aux décisions locales....
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-02
+
+### Dakar: MSGBC Oil, Gas & Power 2026
+- **Source** : Financial Afrik, agenda
+- **Lien** : https://www.financialafrik.com/agenda/dakar-msgbc-oil-gas-power-2026/
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Statut** : [ ] à trier
+
+### Maputo: Mozambique International Investment Conference (MIIC 2026)
+- **Source** : Financial Afrik, agenda
+- **Lien** : https://www.financialafrik.com/agenda/maputo-mozambique-international-investment-conference-miic-2026/
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Statut** : [ ] à trier
+
+### Paris: Première Édition du Village de la Diaspora Mauritanienne
+- **Source** : Financial Afrik, agenda
+- **Lien** : https://www.financialafrik.com/agenda/dakar-premiere-edition-du-village-de-la-diaspora-mauritanienne/
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Statut** : [ ] à trier
+
+### CANAL+ inaugure la CANAL+ Academy en Afrique du Sud pour former les talents créatifs africains
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-culture/0112-143972-canal-inaugure-la-canal-academy-en-afrique-du-sud-pour-former-les-talents-creatifs-africains
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : CANAL+ a officiellement inauguré aujourd’hui la CANAL+ Academy en Afrique du Sud. Cette nouvelle académie réunit les expertises de CANAL+ University et de MultiChoice Talent Factory (MTF) pour former et accompagner la prochaine génération de professionnels des industries créative...
+- **Statut** : [ ] à trier
+
+### Energie : « L’impact local doit devenir un critère de performance à part entière » (Interview)
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/reflexion/0112-143969-energie-l-impact-local-doit-devenir-un-critere-de-performance-a-part-entiere-interview
+- **Thèmes** : Économie (économique) ; Finance climatique et durabilité (énergies renouvelables)
+- **Résumé (extrait automatique)** : Alors que les investissements dans les énergies renouvelables s’accélèrent en Afrique, leur contribution ne se mesure plus seulement en mégawatts installés ou en émissions évitées. Emplois, compétences, activité économique et place des communautés deviennent aussi des critères d’...
+- **Statut** : [ ] à trier
+
+### Maurice-Afrique du Sud : la mobilité étudiante à l’épreuve des équivalences
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/0112-143968-maurice-afrique-du-sud-la-mobilite-etudiante-a-l-epreuve-des-equivalences
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : Des bourses aux partenariats entre universités, plusieurs initiatives facilitent les études à l’étranger en Afrique australe. Elles donnent aux étudiants accès à un plus large choix de formations et aident les établissements à recruter au-delà de leurs frontières.
+Maurice et l’Af...
+- **Statut** : [ ] à trier
+
+### AFINHAB réussit la double cotation de son 2e Social Bond à la BRVM et à la Bourse de Luxembourg
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0112-143967-afinhab-reussit-la-double-cotation-de-son-2e-social-bond-a-la-brvm-et-a-la-bourse-de-luxembourg
+- **Thèmes** : Économie (FCFA) ; Finance (BRVM, bourse)
+- **Résumé (extrait automatique)** : AFINHAB a célébré ce jour la double cotation de son deuxième Social Bond, d’une maturité de 15 ans et d’un montant de 40 milliards FCFA, lors d’une cérémonie organisée simultanément à la Bourse Régionale des Valeurs Mobilières (BRVM), à Abidjan, et à la Bourse de Luxembourg (LuxS...
+- **Statut** : [ ] à trier
+
+### Afrique : un rapport appelle à réformer l’enseignement secondaire pour faciliter l’accès à l’emploi
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/reflexion/0112-143966-afrique-un-rapport-appelle-a-reformer-l-enseignement-secondaire-pour-faciliter-l-acces-a-l-emploi
+- **Thèmes** : Économie (croissance)
+- **Résumé (extrait automatique)** : La Fondation Mastercard a publié son deuxième rapport intitulé L’enseignement secondaire en Afrique&nbsp;: élargir les parcours vers le travail, les moyens de subsistance et l’apprentissage tout au long de la vie.
+Ce rapport montre que l’enseignement secondaire constitue la derni...
+- **Statut** : [ ] à trier
+
+### Sénégal : des investissements routiers et logistiques à Kidira pour consolider les échanges avec le Mali
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/0112-143964-senegal-des-investissements-routiers-et-logistiques-a-kidira-pour-consolider-les-echanges-avec-le-mali
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Longtemps structuré autour du rail, le corridor Dakar-Bamako repose largement depuis quelques années sur le transport routier. Pour le Sénégal, la consolidation de ses débouchés commerciaux vers le Mali passe aussi par une meilleure organisation des infrastructures aux points de ...
+- **Statut** : [ ] à trier
+
+### Fret aérien : les compagnies africaines décrochent, après 3 mois de croissance
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0112-143962-fret-aerien-les-compagnies-africaines-decrochent-apres-3-mois-de-croissance
+- **Thèmes** : Économie (croissance) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Les transporteurs africains abordent la fin de l'année sur une note moins bonne, alors que les perturbations des échanges internationaux entrainées par les tensions géopolitiques pèsent sur les perspectives du fret aérien. Le recul enregistré en octobre survient dans un contexte ...
+- **Statut** : [ ] à trier
+
+### Zimbabwe : vers la suppression des droits de douane pour faciliter l'accès aux smartphones
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0112-143961-zimbabwe-vers-la-suppression-des-droits-de-douane-pour-faciliter-lacces-aux-smartphones
+- **Thèmes** : Économie (budget) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : En Afrique, l’extension des réseaux télécoms a considérablement amélioré la couverture des populations au cours des dernières années. Pourtant, l’accès effectif aux services numériques reste limité par plusieurs facteurs, parmi lesquels le coût élevé des équipements.
+Le Zimbabwe ...
+- **Statut** : [ ] à trier
+
+### Déforestation : un rapport alerte sur l'expansion des plantations de cacao dans le sud-est du Liberia
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0112-143959-deforestation-un-rapport-alerte-sur-lexpansion-des-plantations-de-cacao-dans-le-sud-est-du-liberia
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : En Afrique de l'Ouest, la culture du cacao est étroitement liée à la déforestation. Si la Côte d'Ivoire et le Ghana sont sous les feux des projecteurs, le Liberia est lui aussi concerné par ces enjeux.
+Le Liberia risque de perdre une part importante de son couvert forestier resta...
+- **Statut** : [ ] à trier
+
+### Nigeria : la croissance atteint 4,9 % au troisième trimestre 2026
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0112-143958-nigeria-la-croissance-atteint-4-9-au-troisieme-trimestre-2026
+- **Thèmes** : Économie (croissance, PIB)
+- **Résumé (extrait automatique)** : En hausse par rapport au trimestre précédent, la croissance du PIB réel du Nigeria a été principalement soutenue par le secteur non pétrolier, qui représente 96,47&nbsp;% de la richesse nationale. Ce dernier a notamment bénéficié du dynamisme des activités de l'information et de ...
+- **Statut** : [ ] à trier
+
+### Niger–Suisse : un partenariat de 11,3 millions $ axé sur le développement territorial
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0112-143956-niger-suisse-un-partenariat-de-11-3-millions-axe-sur-le-developpement-territorial
+- **Thèmes** : Économie (budget, FCFA)
+- **Résumé (extrait automatique)** : La Suisse renforce son appui au Niger avec deux accords de financement destinés à soutenir les collectivités territoriales, les femmes et les jeunes dans un contexte de fortes disparités territoriales. Les interventions s'inscrivent dans le programme de coopération bilatérale 202...
+- **Statut** : [ ] à trier
+
+### Lithium : la CEDEAO valide l’arrivée du chinois Zhejiang aux commandes de la 1ère mine du Ghana
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0112-143954-lithium-la-cedeao-valide-l-arrivee-du-chinois-zhejiang-aux-commandes-de-la-1ere-mine-du-ghana
+- **Thèmes** : Économie (CEDEAO)
+- **Résumé (extrait automatique)** : Déjà opérateur de la mine Arcadia au Zimbabwe, Zhejiang Huayou Cobalt veut étendre sa présence dans le lithium africain avec le projet Ewoyaa, au Ghana. Déjà actionnaire de cette future première mine de lithium du pays, le groupe chinois cherche désormais à en prendre le contrôle...
+- **Statut** : [ ] à trier
+
+### Ghana : la Banque centrale veut adapter le secteur financier aux risques climatiques
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0112-143952-ghana-la-banque-centrale-veut-adapter-le-secteur-financier-aux-risques-climatiques
+- **Thèmes** : Économie (économie, économique, croissance) ; Finance (banque) ; Finance climatique et durabilité (climat)
+- **Résumé (extrait automatique)** : L’initiative vise à mieux intégrer les conséquences des chocs climatiques dans les mécanismes de régulation et de financement de l’économie, alors que les aléas météorologiques accentuent les vulnérabilités de plusieurs secteurs productifs du pays.
+La Banque du Ghana a signé, le ...
+- **Statut** : [ ] à trier
+
+### Le Sénégal mobilise des financements étrangers pour accélérer le développement aquacole
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-agro/0112-143950-le-senegal-mobilise-des-financements-etrangers-pour-accelerer-le-developpement-aquacole
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Au Sénégal, comme dans la plupart des pays côtiers africains, l’offre de poissons repose surtout sur la pêche maritime ou continentale. Les autorités intensifient leurs efforts en vue de développer l’aquaculture considérée comme une alternative plus durable pour l’approvisionneme...
+- **Statut** : [ ] à trier
+
+### Le Nigeria va taxer les géants de l’IA et du streaming dès 2027
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0112-143949-le-nigeria-va-taxer-les-geants-de-l-ia-et-du-streaming-des-2027
+- **Thèmes** : Économie (économie) ; Data et IA (intelligence artificielle, IA, numérique)
+- **Résumé (extrait automatique)** : A compter du 1er janvier 2027, les entreprises numériques étrangères réalisant des revenus au Nigeria seront soumises, au-delà d’un certain seuil, à une imposition minimale de 4&nbsp;% de leur chiffre d’affaires local. Abuja entend ainsi adapter sa fiscalité à l’essor de l’économ...
+- **Statut** : [ ] à trier
+
+### Ghana : des cyberattaques mettent à l’épreuve les paiements numériques
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0112-143948-ghana-des-cyberattaques-mettent-a-l-epreuve-les-paiements-numeriques
+- **Thèmes** : Économie (économie) ; Finance (banque, paiement) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : En 2024 et 2025, le Ghana a subi une forte progression des fraudes numériques, avec près de 25&nbsp;000 cas recensés en une seule année. Ces incidents interviennent alors qu’une série d’attaques dites «&nbsp;agent swarm&nbsp;» met à l’épreuve le système financier.
+Le Ghana renfor...
+- **Statut** : [ ] à trier
+
+### Après son IPO record au Nigeria, Dangote veut coter sa raffinerie à Wall Street
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0112-143945-apres-son-ipo-record-au-nigeria-dangote-veut-coter-sa-raffinerie-a-wall-street
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : Fort d’une levée de fonds de plus de 2 milliards de dollars au Nigeria, Aliko Dangote prévoit une cotation secondaire de sa raffinerie. L’industriel nigérian, qui explore également les marchés financiers égyptien et kényan, entend mobiliser de nouveaux capitaux pour accompagner s...
+- **Statut** : [ ] à trier
+
+### UEMOA : les prêts interbancaires reculent de 27 % avant la réunion monétaire de la BCEAO
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0112-143944-uemoa-les-prets-interbancaires-reculent-de-27-avant-la-reunion-monetaire-de-la-bceao
+- **Thèmes** : Économie (UEMOA, UMOA, BCEAO, FCFA) ; Finance (banque, bancaire) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Les échanges de liquidités entre établissements bancaires ont sensiblement diminué durant la troisième semaine de novembre. Les conditions de financement évoluent toutefois de manière contrastée selon les maturités, à quelques jours de la dernière réunion monétaire de l'année.
+Le...
+- **Statut** : [ ] à trier
+
+### Togo : la Banque mondiale envisage 200 millions $ pour l'emploi des jeunes filles
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/0112-143941-togo-la-banque-mondiale-envisage-200-millions-pour-lemploi-des-jeunes-filles
+- **Thèmes** : Économie (économique, Banque mondiale) ; Finance (banque)
+- **Résumé (extrait automatique)** : De l'éducation à l'insertion professionnelle, l'institution entend renforcer l'autonomie économique des femmes dans un pays qui a enregistré d'importantes avancées législatives en matière d'égalité des sexes, mais où des disparités persistent dans l'accès à l'emploi.
+La Banque mo...
+- **Statut** : [ ] à trier
+
+### Data centers : le Nigeria et le Togo veulent capter une part du cloud régional
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0112-143937-data-centers-le-nigeria-et-le-togo-veulent-capter-une-part-du-cloud-regional
+- **Thèmes** : Data et IA (data, données, cloud, numérique, data center)
+- **Résumé (extrait automatique)** : Dans le but de développer les capacités africaines en infrastructures numériques, deux pays ouest-africains envisagent de participer à une société de projet commune aux côtés d’entreprises privées. L’objectif est de mettre en place les infrastructures et les conditions nécessaire...
+- **Statut** : [ ] à trier
+
+### BGFI retient 33,6 millions $ de souscriptions excédentaires lors de sa 2e levée de fonds
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0112-143934-bgfi-retient-33-6-millions-de-souscriptions-excedentaires-lors-de-sa-2e-levee-de-fonds
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : La deuxième phase de l’augmentation de capital de BGFI Holding a suscité un intérêt supérieur aux attentes, avec 100,84 milliards FCFA de souscriptions recueillies contre un objectif de 80,56 milliards FCFA. Les actionnaires ont finalement validé la conservation de l’intégralité ...
+- **Statut** : [ ] à trier
+
+### Publicité digitale : Yango Ads, un nouveau levier de croissance pour les entreprises ivoiriennes
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/publicite-digitale-yango-ads-un-nouveau-levier-de-croissance-pour-les-entreprises-ivoiriennes/
+- **Thèmes** : Économie (croissance)
+- **Résumé (extrait automatique)** : Comment les entreprises peuvent-elles développer leurs activités grâce à la publicité mobile ? L’entreprise de services technologiques Yango a présenté, ce jeudi 26 novembre 2026 à Abidjan, les nouveaux formats de Yango Ads, sa régie publicitaire intégrée à sa super app. L’object...
+- **Statut** : [ ] à trier
+
+### Télécom / Sénégal : 600 milliards FCFA distribués à des actionnaires minoritaires locaux par la Sonatel depuis 1998
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/telecom-senegal-600-milliards-fcfa-distribues-a-des-actionnaires-minoritaires-locaux-par-la-sonatel-depuis-1998/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : La Sonatel, filiale du groupe Orange, a organisé un « Pencum Presse » le jeudi 26 novembre 2026, à Dakar. Devant les éditeurs et patrons de médias sénégalais, le groupe a dévoilé l&#8217;étendue de son empreinte financière et technologique, selon Le Quotidien. En l’espace de troi...
+- **Statut** : [ ] à trier
+
+### 👨🏿‍🚀TechCabal Daily – Nigeria’s wireless tax
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/01/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-nigerias-wireless-tax/
+- **Thèmes** : Data et IA (data)
+- **Résumé (extrait automatique)** : In today's edition: Nigeria to tax foreign digital firms &#124;&#124; Kenyans invest $65 million in Dangote IPO &#124;&#124; Ghana caps transfers after cyberattacks &#124;&#124; SADC seeks common data protection rules...
+- **Statut** : [ ] à trier
+
+### Budget 2027 : comment le Bénin compte financer la hausse de ses investissements publics
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-budget-2027-financement-hausse-investissements-publics/
+- **Thèmes** : Économie (budget, FCFA) ; Finance (crédit)
+- **Résumé (extrait automatique)** : Le projet de loi de finances prévoit 233,69 milliards de FCFA de crédits d’investissement supplémentaires. Près des trois quarts de cette hausse reposent sur le financement intérieur....
+- **Statut** : [ ] à trier
+
+### Budget 2027 au Bénin : les recettes du régime de retraite des agents de l’État ne couvriraient que 68 % de ses dépenses
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-budget-2027-retraites-fnrb-deficit-couverture/
+- **Thèmes** : Économie (budget, déficit, FCFA)
+- **Résumé (extrait automatique)** : Le projet de loi de finances prévoit un déficit de 28,64 milliards de FCFA pour le Fonds national des retraites du Bénin, en léger recul par rapport au budget rectificatif de 2026....
+- **Statut** : [ ] à trier
+
+### Budget 2027 au Bénin : la formation technique concentre 81 % des investissements des trois ministères de l’éducation
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/budget-2027-au-benin-la-formation-technique-concentre-81-des-investissements-des-trois-ministeres-de-leducation/
+- **Thèmes** : Économie (budget, FCFA) ; Finance (crédit)
+- **Résumé (extrait automatique)** : Sur les 254,14 milliards de FCFA de crédits d’investissement prévus pour les trois ministères de l’éducation, 206,85 milliards iraient au seul programme de formation technique. Les emprunts et les dons extérieurs en financeraient près de 71 %....
+- **Statut** : [ ] à trier
+
+### Burkina Faso : 10 milliards FCFA de recettes de plus que prévu en novembre
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/burkina-faso-recettes-publiques-novembre-2026/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Les régies financières ont encaissé 290 milliards FCFA en novembre 2026, pour un objectif mensuel fixé à 280 milliards....
+- **Statut** : [ ] à trier
+
+### Gambie : la CEDEAO et le Commonwealth appellent au calme après les violences de Brikama
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/gambie-cedeao-commonwealth-violences-brikama-presidentielle-2026/
+- **Thèmes** : Économie (CEDEAO)
+- **Résumé (extrait automatique)** : À quatre jours de la présidentielle du 5 décembre, la commission électorale gambienne demande également aux partis de respecter leurs engagements en faveur d’une campagne pacifique....
+- **Statut** : [ ] à trier
+
+### Sénégal : la SONACOS a réuni près de 90 milliards FCFA pour acheter les arachides
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-sonacos-financement-collecte-arachide-2026-2027/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : L’entreprise publique vise une collecte de 250 000 tonnes durant la campagne qui s’ouvre jeudi 3 décembre, contre environ 220 000 tonnes la saison précédente....
+- **Statut** : [ ] à trier
+
+### Bourses Erasmus Mundus 2027-2028 : comment postuler depuis le Bénin
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-bourses-erasmus-mundus-2027-2028-comment-postuler/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : Plus de 220 masters figurent au catalogue européen. Les premières échéances de candidature tombent dès décembre 2026....
+- **Statut** : [ ] à trier
+
+### Afrique du Sud : la croissance repart malgré le recul du secteur minier
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/afrique-du-sud-croissance-troisieme-trimestre-2026-mines/
+- **Thèmes** : Économie (croissance, PIB, commerce)
+- **Résumé (extrait automatique)** : Le PIB a progressé de 0,4 % entre juillet et septembre, après un repli de 0,1 % au deuxième trimestre. La finance et le commerce ont soutenu la reprise....
+- **Statut** : [ ] à trier
+
+### Finances publiques: le Bénin projette de porter sa pression fiscale à 16 % du PIB à l’horizon 2029
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/finances-publiques-le-benin-projette-de-porter-sa-pression-fiscale-a-16-du-pib-a-lhorizon-2029/
+- **Thèmes** : Économie (économique, PIB)
+- **Résumé (extrait automatique)** : Au Bénin, l’exécutif ambitionne d’accélérer la mobilisation des ressources intérieures au cours des trois prochaines années afin de consolider le financement autonome des politiques publiques. Selon les projections inscrites dans le Document de programmation budgétaire et économi...
+- **Statut** : [ ] à trier
+
+### UEMOA : Dakar lance le recensement régional des formations en santé
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/uemoa-dakar-recensement-regional-formations-sante/
+- **Thèmes** : Économie (UEMOA)
+- **Résumé (extrait automatique)** : Le chantier, engagé le 30 novembre à l’Université Cheikh Anta Diop, doit aider les huit États membres à mieux orienter leurs investissements dans la formation et la recherche sanitaires....
+- **Statut** : [ ] à trier
+
+### UEMOA : les collectivités locales à Bamako pour préparer 2027
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/uemoa-collectivites-locales-bamako-preparer-2027/
+- **Thèmes** : Économie (UEMOA) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Le Conseil des collectivités territoriales se réunit les 2 et 3 décembre au Mali. Le financement des projets transfrontaliers et la modernisation numérique de l’organe figurent à son agenda....
+- **Statut** : [ ] à trier
+
+### ZLECAf : à Dakar, les chargeurs africains veulent réduire les coûts du transport
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/zlecaf-dakar-forum-chargeurs-africains-couts-transport/
+- **Thèmes** : Économie (ZLECAf)
+- **Résumé (extrait automatique)** : La première édition du Forum international des chargeurs africains se tient du 30 novembre au 2 décembre au Sénégal. La modernisation des corridors et la simplification des formalités sont au cœur des travaux....
+- **Statut** : [ ] à trier
+
+### Burkina Faso : Bobo-Dioulasso lance sa rocade de 31,5 milliards FCFA
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/burkina-faso-315-milliards-fcfa-rocade-bobo-dioulasso/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : La voie de contournement de 12 kilomètres doit notamment faciliter le trafic des poids lourds vers le port sec. Les travaux sont prévus sur 18 mois....
+- **Statut** : [ ] à trier
+
+### Protection des données personnelles : l’APDP défend un budget de 1,08 milliard de FCFA pour 2027 et plaide pour une rallonge
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/protection-des-donnees-personnelles-lapdp-defend-un-budget-de-107-milliard-de-fcfa-pour-2027-et-plaide-pour-une-rallonge/
+- **Thèmes** : Économie (budget, FCFA) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Au Bénin, l’Autorité de protection des données à caractère personnel (APDP) se voit attribuer 1 077 277 000 francs CFA dans le projet de loi de finances pour 2027, soit une hausse de 45,9 % par rapport au budget révisé de 2026. Cette enveloppe financière a été présentée le lundi ...
+- **Statut** : [ ] à trier
+
+### Cadre de Vie et Transports : un projet de budget de 594,08 milliards de FCFA défendu par Georges Alé
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/cadre-de-vie-et-transports-un-projet-de-budget-de-59407-milliards-de-fcfa-defendu-par-georges-ale/
+- **Thèmes** : Économie (budget, FCFA) ; Finance (crédit) ; Finance climatique et durabilité (développement durable)
+- **Résumé (extrait automatique)** : Au Bénin, le projet de budget du ministère du Cadre de Vie et des Transports, chargé du Développement durable, au titre de l’exercice 2027 s’établit à 594,08 milliards de francs CFA selon le tableau des crédits du projet de loi de finances pour 2027. Cette prévision, qui affiche ...
+- **Statut** : [ ] à trier
+
+### Sports et Engagement civique : un projet de budget de 44,83 milliards de FCFA présenté pour 2027
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/sports-et-engagement-civique-un-projet-de-budget-de-4483-milliards-de-fcfa-presente-pour-2027/
+- **Thèmes** : Économie (budget, FCFA) ; Finance (crédit)
+- **Résumé (extrait automatique)** : Au Bénin, le projet de budget du ministère des Sports et de l’Engagement civique au titre de l’exercice 2027 s’établit à 44,83 milliards de francs CFA, en hausse de 23,6 % par rapport aux 36,28 milliards du budget révisé de 2026, selon le tableau des crédits du projet de loi de f...
+- **Statut** : [ ] à trier
+
+### Bourses Erasmus Mundus : plus de 220 masters accessibles aux béninois dans plusieurs domaines
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/bourses-erasmus-mundus-plus-de-220-masters-accessibles-aux-beninois-dans-plusieurs-domaines/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : Plus de 220 programmes de master sont accessibles aux étudiants béninois pour la rentrée universitaire 2027-2028 dans le cadre des bourses Erasmus Mundus. L’information a été publiée par la Direction des Bourses et Aides Universitaires (DBAU) le 1er décembre 2026. Les titulaires ...
+- **Statut** : [ ] à trier
+
+### Le Bénin veut construire de nouveaux stades avec un budget en hausse de 23,6 % en 2027
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/le-benin-veut-construire-de-nouveaux-stades-avec-un-budget-en-hausse-de-236-en-2027/
+- **Thèmes** : Économie (budget)
+- **Résumé (extrait automatique)** : Le Bénin financera en 2027 la construction de stades modernes et la rénovation de centres de jeunes grâce à un budget de 44,83 milliards de francs CFA pour son Ministère des Sports et de l&#8217;Engagement civique (MSEC). Le ministre Benoît Dato a détaillé cette programmation dev...
+- **Statut** : [ ] à trier
+
+### Dette cachée du Sénégal : après la déclaration d'Amadou Ba, un jeu de ping-pong en vue
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/dette-cachee-du-senegal-apres-la-declaration-damadou-ba-un-jeu-de-ping-pong-en-vue/
+- **Thèmes** : Économie (dette)
+- **Résumé (extrait automatique)** : L&#8217;ancien Premier ministre se dit étranger aux comptes de 2019-2024. Pourtant, entre l&#8217;ex-régime, Pastef brouillé avec le chef de l&#8217;État et un gouvernement qui hérite du dossier, chacun renvoie la balle. Un an après les premières révélations, la question des resp...
+- **Statut** : [ ] à trier
+
+### Sport au Bénin : Benoît Dato dévoile les priorités derrière les 44,83 milliards FCFA prévus pour 2027
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/11/sport-au-benin-benoit-dato-devoile-les-priorites-derriere-les-4483-milliards-fcfa-prevus-pour-2027/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Lundi 30 novembre 2026, devant la commission budgétaire de l&#8217;Assemblée nationale, le ministre des Sports et de l&#8217;Engagement civique Benoît Dato, a détaillé ce que son département compte faire de l&#8217;enveloppe demandée pour 2027. Ses priorités tournent autour de tr...
+- **Statut** : [ ] à trier
+
+### CEDEAO : cinq députés béninois à Abuja pour la 2e session du Parlement jusqu'au 9 décembre
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/11/cedeao-cinq-deputes-beninois-a-abuja-pour-la-2e-session-du-parlement-jusquau-9-decembre/
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Résumé (extrait automatique)** : Cinq députés béninois participent à la deuxième session ordinaire de 2026 du Parlement de la Communauté économique des États de l’Afrique de l’Ouest (CEDEAO), ouverte le 27 novembre à Abuja, au Nigeria. La délégation est conduite par Barthélémy Kassa, premier vice-président de l’...
+- **Statut** : [ ] à trier
+
+### CEDEAO : Dangote lance un projet énergétique ambitieux pour les usines
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/11/cedeao-dangote-lance-un-projet-energetique-ambitieux-pour-les-usines/
+- **Thèmes** : Économie (CEDEAO)
+- **Résumé (extrait automatique)** : Aliko Dangote s&#8217;est engagé à conduire les investissements d&#8217;un corridor régional d&#8217;électricité pour les usines d&#8217;Afrique de l&#8217;Ouest, a rapporté BusinessDay. Le patron de Dangote Industries l&#8217;a annoncé vendredi 27 novembre 2026 à Lagos, au Niger...
+- **Statut** : [ ] à trier
+
+### Afrique : top 5 des pays qui doivent le plus d'argent au FMI (novembre 2026)
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/11/afrique-top-5-des-pays-qui-doivent-le-plus-dargent-au-fmi-novembre-2026/
+- **Thèmes** : Économie (FMI) ; Finance (crédit)
+- **Résumé (extrait automatique)** : Alors que l’année 2026 tire vers sa fin, de nombreuses nations africaines restent fortement engagées auprès du Fonds Monétaire International (FMI). Les encours de crédit atteignent plusieurs milliards de droits de tirage spéciaux (DTS). D’après Business Insider Africa, à la date ...
+- **Statut** : [ ] à trier
+
+### Bénin : un homme accuse son cousin d’avoir vidé son compte Mobile Money
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/11/benin-un-homme-accuse-son-cousin-davoir-vide-son-compte-mobile-money/
+- **Thèmes** : Finance (mobile money)
+- **Résumé (extrait automatique)** : Un déclarant en douane accuse son cousin d&#8217;avoir emporté son téléphone portable et retiré plus de 1,5 million de francs CFA de son compte Mobile Money lors d&#8217;une visite à son domicile. Le mis en cause, qui reconnaît s&#8217;être rendu chez son parent, conteste les fai...
+- **Statut** : [ ] à trier
+
+### Budget du ministère de l’agriculture au Bénin : les députés fixés sur les mesures de soutien de l’horizon 2027-2028
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/11/budget-du-ministere-de-lagriculture-au-benin-les-deputes-fixes-sur-les-mesures-de-soutien-de-lhorizon-2027-2028/
+- **Thèmes** : Économie (budget)
+- **Résumé (extrait automatique)** : Le ministre de l’élevage, de l’agriculture et de la pêche, Adin Yeton Bloukounon Goubalan a défendu devant les députés dans le cadre des travaux budgétaires , le projet d’insertion des jeunes et des femmes et celui du développement agricole orienté vers les filières prioritaires....
+- **Statut** : [ ] à trier
+
