@@ -3491,3 +3491,250 @@ La Banque mo...
 - **Résumé (extrait automatique)** : Le ministre de l’élevage, de l’agriculture et de la pêche, Adin Yeton Bloukounon Goubalan a défendu devant les députés dans le cadre des travaux budgétaires , le projet d’insertion des jeunes et des femmes et celui du développement agricole orienté vers les filières prioritaires....
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-03
+
+### Esclavage : la France face à la dette historique d’Haïti
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/03/esclavage-la-france-face-a-la-dette-historique-dhaiti/
+- **Thèmes** : Économie (dette)
+- **Résumé (extrait automatique)** : Deux siècles après avoir imposé à Haïti une indemnité de 150 millions de francs-or en contrepartie de la reconnaissance de son indépendance, la France pourrait ouvrir la voie à une restitution financière. L’Assemblée nationale française doit examiner, ce jeudi 3 décembre 2026, un...
+- **Statut** : [ ] à trier
+
+### Sénégal : un comité de créanciers ouvre la voie à un financement de 2,2 milliards de dollars du FMI
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/03/senegal-un-comite-de-creanciers-ouvre-la-voie-a-un-financement-de-22-milliards-de-dollars-du-fmi/
+- **Thèmes** : Économie (FMI, FCFA)
+- **Résumé (extrait automatique)** : Les créanciers bilatéraux du Sénégal ont constitué un comité officiel, une étape déterminante dans les négociations susceptibles de déboucher sur un nouveau programme de financement du Fonds monétaire international (FMI) de quelque 1 250 milliards de FCFA (2,2 milliards de dollar...
+- **Statut** : [ ] à trier
+
+### Cameroun : 26 projets de 6,5 milliards de dollars cherchent leurs financeurs
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/02/cameroun-26-projets-de-65-milliards-de-dollars-cherchent-leurs-financeurs/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : À l’issue du Cameroon Investment Forum (CIF), tenu du 18 au 20 novembre 2026 à Yaoundé, 26 projets représentant 3 928,3 milliards de FCFA (environ 6,5 milliards de dollars) ont été retenus pour un accompagnement destiné à faciliter leur financement. Présenté le 26 novembre 2026 p...
+- **Statut** : [ ] à trier
+
+### Ghana : trois jours de pannes de paiement, 17,6 millions de dollars de pertes cyber
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/02/ghana-trois-jours-de-pannes-de-paiement-176-millions-de-dollars-de-pertes-cyber/
+- **Thèmes** : Finance (banque, paiement)
+- **Résumé (extrait automatique)** : Les premiers signes sont apparus le vendredi 27 novembre. Des clients de plusieurs banques ghanéennes voyaient leurs virements bloqués, leurs portefeuilles de monnaie mobile figés, leurs paiements par QR code refusés. Trois jours plus tard, le 29 novembre, la Banque du Ghana (BoG...
+- **Statut** : [ ] à trier
+
+### Cameroun : un écart inexpliqué d’environ 14 millions USD dans la monétisation de l’or public
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/02/cameroun-un-ecart-inexplique-denviron-14-millions-usd-dans-la-monetisation-de-lor-public/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Dans son rapport de certification des comptes de l’État pour l’exercice 2025, la Chambre des comptes de la Cour suprême relève un écart inexpliqué de 8,515 milliards de FCFA (environ 14 millions de dollars) entre les sorties de stocks d’or effectuées en 2024 au titre de la monéti...
+- **Statut** : [ ] à trier
+
+### Au Gabon, le budget 2027 devra rendre des comptes tous les mois
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/02/au-gabon-le-budget-2027-devra-rendre-des-comptes-tous-les-mois/
+- **Thèmes** : Économie (économie, dette, budget)
+- **Résumé (extrait automatique)** : Au terme d’une audience accordée au ministre de l’Économie, des Finances, de la Dette et des Participations, chargé de la Lutte contre la vie chère, Thierry Minko, et au ministre des Mines et des Ressources géologiques, Sosthène Nguema Nguema, en présence des responsables des rég...
+- **Statut** : [ ] à trier
+
+### Le Barreau du Sénégal contre Gide : la tentation protectionniste
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/02/le-barreau-du-senegal-contre-gide-la-tentation-protectionniste/
+- **Thèmes** : Économie (économie, économique, UEMOA)
+- **Résumé (extrait automatique)** : Avec à peine 500 avocats pour près de 20 millions d’habitants, le Sénégal engage une bataille judiciaire contre l’implantation du cabinet français Gide Loyrette Nouel. Soutenue par les barreaux de l’UEMOA, cette offensive soulève un débat économique de fond : la protection des pr...
+- **Statut** : [ ] à trier
+
+### Bénin : Lionel Zinsou nommé conseiller du président de la République à la stratégie internationale
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/02/benin-lionel-zinsou-nomme-conseiller-du-president-de-la-republique-a-la-strategie-internationale/
+- **Thèmes** : Finance (capital-investissement)
+- **Résumé (extrait automatique)** : Ancien Premier ministre du Bénin, banquier d’affaires et figure du capital-investissement européen et africain, Lionel Zinsou a été nommé conseiller du président de la République du Bénin en charge de la stratégie internationale, à l’issue du Conseil des ministres de ce mercredi ...
+- **Statut** : [ ] à trier
+
+### AFINHAB mobilise 40 milliards de FCFA sur le marché obligataire et renforce son accès aux investisseurs internationaux
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/02/afinhab-mobilise-40-milliards-de-fcfa-sur-le-marche-obligataire-et-renforce-son-acces-aux-investisseurs-internationaux/
+- **Thèmes** : Économie (FCFA) ; Finance (BRVM, bourse)
+- **Résumé (extrait automatique)** : AFINHAB franchit une nouvelle étape avec la double opération de cotation de son deuxième Social Bond, célébrée à Abidjan, au siège de la Bourse régionale des valeurs mobilières (BRVM), avec une admission simultanée sur le Luxembourg Green Exchange (LGX), la plateforme de la Bours...
+- **Statut** : [ ] à trier
+
+### UEMOA : la BCEAO maintient son taux directeur à 3%
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/02/uemoa-la-bceao-maintient-son-taux-directeur-a-3/
+- **Thèmes** : Économie (UEMOA, BCEAO, taux directeur, politique monétaire) ; Finance (banque)
+- **Résumé (extrait automatique)** : La Banque centrale des États de l’Afrique de l’Ouest (BCEAO) opte pour le statu quo monétaire. Réuni ce mercredi 2 décembre 2026 à Dakar, son Comité de politique monétaire (CPM) a décidé de maintenir son principal taux directeur à 3 % et celui du guichet de prêt marginal à 5 %, e...
+- **Statut** : [ ] à trier
+
+### RDC : Félix Tshisekedi lance une table ronde internationale pour refonder le système fiscal
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/02/rdc-felix-tshisekedi-lance-une-table-ronde-internationale-pour-refonder-le-systeme-fiscal/
+- **Thèmes** : Finance climatique et durabilité (climat)
+- **Résumé (extrait automatique)** : La réforme du système fiscal constitue un enjeu majeur pour la mobilisation des ressources publiques, l’amélioration du climat des affaires et le financement du développement. C’est autour de ces priorités que se tient, du 30 novembre au 3 décembre 2026, au Centre financier de Ki...
+- **Statut** : [ ] à trier
+
+### Sénégal : avec huit pôles économiques, l’APIX veut changer la carte des investissements
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0312-144016-senegal-avec-huit-poles-economiques-l-apix-veut-changer-la-carte-des-investissements
+- **Thèmes** : Économie (économique, PIB)
+- **Résumé (extrait automatique)** : Alors que Dakar concentre près de la moitié de la richesse produite dans le pays, le Sénégal veut faire émerger de nouveaux bassins industriels. Des zones économiques déjà actives aux projets agro-industriels du Sud, l’APIX cherche à rapprocher les usines des ressources et des ma...
+- **Statut** : [ ] à trier
+
+### En Afrique, le marché des smartphones d'occasion confronté au défi de l'authenticité
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0312-144015-en-afrique-le-marche-des-smartphones-doccasion-confronte-au-defi-de-lauthenticite
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : Le marché des smartphones d’occasion occupe une place croissante dans l’accès aux équipements numériques en Afrique. Son développement soulève toutefois des enjeux de confiance pour les consommateurs et les professionnels du secteur.
+Au Nigeria, la Commission des communications (...
+- **Statut** : [ ] à trier
+
+### Gold Fields renchérit pour créer le 2ème producteur mondial d’or, mais le plus dur reste à faire
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0312-144013-gold-fields-rencherit-pour-creer-le-2eme-producteur-mondial-d-or-mais-le-plus-dur-reste-a-faire
+- **Thèmes** : Économie (croissance)
+- **Résumé (extrait automatique)** : Bien qu’il conserve une présence en Afrique, avec ses mines au Ghana et en Afrique du Sud, Gold Fields oriente de plus en plus sa croissance hors du continent. L’Australie s’impose ainsi comme un terrain stratégique pour le groupe sud-africain.
+Mercredi 2 décembre, le groupe sud-...
+- **Statut** : [ ] à trier
+
+### Burkina Faso : 42,5 millions $ pour produire localement des équipements hydrauliques
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0212-144008-burkina-faso-42-5-millions-pour-produire-localement-des-equipements-hydrauliques
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le Burkina Faso mise sur la production locale d’équipements hydrauliques pour réduire sa dépendance aux importations. Le futur complexe de la SOCIMAH entend notamment approvisionner le marché en compteurs d’eau et en tubes plastiques, tout en accompagnant l’extension des réseaux ...
+- **Statut** : [ ] à trier
+
+### Hossein Shekarchi (Africa Club) : « Quand la confiance est créée, derrière, il y a le business »
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0212-144003-hossein-shekarchi-africa-club-il-est-parfois-plus-simple-de-faire-un-virement-vers-la-chine-qu-entre-le-mali-et-l-ethiopie
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Un club pour rapprocher les entrepreneurs africains, mais un siège à Dubaï&nbsp;: le paradoxe n’embarrasse pas Hossein Shekarchi. Docteur en droit des affaires et de la technologie à l’université Paris-Saclay, où il enseigne et codirige un master, il a cofondé en 2024 Africa Club...
+- **Statut** : [ ] à trier
+
+### Ghana-Barbade : l’agriculture et la santé au cœur de nouveaux accords
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0212-143999-ghana-barbade-l-agriculture-et-la-sante-au-c-ur-de-nouveaux-accords
+- **Thèmes** : Économie (économique, commerce, ZLECAf)
+- **Résumé (extrait automatique)** : Avec des échanges commerciaux encore limités, le Ghana et la Barbade souhaitent approfondir leur coopération économique. Pour stimuler le commerce, ils ont convenu de renforcer les échanges en rapprochant la ZLECAf et la Communauté caribéenne (CARICOM), en vue de constituer un pô...
+- **Statut** : [ ] à trier
+
+### Cameroun : le trafic data quadruple, le régulateur renforce la surveillance des réseaux
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0212-143998-cameroun-le-trafic-data-quadruple-le-regulateur-renforce-la-surveillance-des-reseaux
+- **Thèmes** : Économie (FCFA) ; Data et IA (data, données, numérique)
+- **Résumé (extrait automatique)** : Avec la progression des usages numériques et l’arrivée de nouvelles technologies, le contrôle du secteur télécoms devient plus exigeant. L’ART prévoit notamment de moderniser ses équipements et de renforcer la surveillance des réseaux et des fréquences.
+Le nombre d’abonnements mo...
+- **Statut** : [ ] à trier
+
+### L’UE mobilise 470 millions $ pour étendre la connectivité numérique dans cinq pays africains
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0212-143995-l-ue-mobilise-470-millions-pour-etendre-la-connectivite-numerique-dans-cinq-pays-africains
+- **Thèmes** : Finance (banque) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Alors qu’environ 36&nbsp;% de la population africaine utilisait Internet en 2025, un programme européen prévoit d’étendre les réseaux télécoms et de raccorder de nouveaux ménages en Égypte, en Éthiopie, au Mozambique, en Afrique du Sud et en Tanzanie. Ce programme devrait permett...
+- **Statut** : [ ] à trier
+
+### Cybersécurité au Sénégal : ce que la loi impose désormais aux opérateurs numériques
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0212-143991-cybersecurite-au-senegal-ce-que-la-loi-impose-desormais-aux-operateurs-numeriques
+- **Thèmes** : Finance (obligation) ; Data et IA (cybersécurité, numérique)
+- **Résumé (extrait automatique)** : Audits de sécurité, signalement des incidents et agrément de certains prestataires&nbsp;: la loi sénégalaise sur la cybersécurité renforce les obligations des acteurs numériques. Son application devra toutefois s’accompagner de moyens de contrôle et de compétences suffisants.
+Le ...
+- **Statut** : [ ] à trier
+
+### Mali : le potentiel de la mine d’or Kobada se renforce avant sa mise en production en 2027
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0212-143990-mali-le-potentiel-de-la-mine-d-or-kobada-se-renforce-avant-sa-mise-en-production-en-2027
+- **Thèmes** : Économie (croissance)
+- **Résumé (extrait automatique)** : Dans un secteur aurifère malien en cours de redressement après plusieurs baisses de production, Kobada figure parmi les projets susceptibles de soutenir la croissance de l’activité. Développé par la société australienne Toubani Resources, le projet est destiné à entrer en product...
+- **Statut** : [ ] à trier
+
+### Bénin : les transports et l'aménagement urbain au cœur du budget 2027
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/0212-143989-benin-les-transports-et-lamenagement-urbain-au-c-ur-du-budget-2027
+- **Thèmes** : Économie (économique, budget)
+- **Résumé (extrait automatique)** : Au Bénin, les besoins croissants d'aménagement des villes et la pression sur les réseaux de transport placent les infrastructures en bonne place parmi les projets publics. Le budget 2027 survient dans un contexte où la connectivité devient un enjeu de compétitivité économique.
+Le...
+- **Statut** : [ ] à trier
+
+### Agriculture : l'Ukraine accélère son rapprochement commercial avec l'Afrique de l'Ouest
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0212-143981-agriculture-lukraine-accelere-son-rapprochement-commercial-avec-lafrique-de-louest
+- **Thèmes** : Économie (commerce)
+- **Résumé (extrait automatique)** : L’Afrique de l’Ouest constitue un important marché d’importation de produits alimentaires. Acteur majeur du commerce mondial des produits agricoles et alimentaires, l’Ukraine mise sur ses relations diplomatiques pour renforcer sa présence commerciale dans la région.
+L’Ukraine pou...
+- **Statut** : [ ] à trier
+
+### Cybersécurité : Les cyber-arnaques ont coûté 2,49 milliards de FCFA aux usagers burkinabè en 2026
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/cybersecurite-les-cyber-arnaques-ont-coute-249-milliards-de-fcfa-aux-usagers-burkinabe-en-2026/
+- **Thèmes** : Économie (FCFA) ; Data et IA (données, cybersécurité)
+- **Résumé (extrait automatique)** : Les cyber-arnaques ont coûté 2,49 milliards FCFA aux usagers burkinabè entre janvier et octobre 2026, selon les données officielles du ministère de la Sécurité et de la Brigade centrale de lutte contre la cybercriminalité (BCLCC). Ce préjudice cumulé sur 10 mois dépasse déjà le b...
+- **Statut** : [ ] à trier
+
+### CAF 2026 / Souveraineté numérique : Protéger les données critiques sans freiner l’économie africaine
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/caf-2026-souverainete-numerique-proteger-les-donnees-critiques-sans-freiner-leconomie-africaine/
+- **Thèmes** : Économie (économie, économique) ; Data et IA (données, numérique)
+- **Résumé (extrait automatique)** : Imposer le stockage de toutes les données sur le territoire national peut renchérir les coûts pour les entreprises sans garantir leur sécurité. Au Cyber Africa Forum 2026, à Cotonou, plusieurs experts ont défendu une approche fondée sur le niveau de criticité, afin de concilier s...
+- **Statut** : [ ] à trier
+
+### Bénin : l’INF recense 127 cas de violences numériques
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-inf-127-cas-violences-numeriques/
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : La présidente de l’Institut national de la femme a évoqué une réforme législative lors d’un salon consacré à la protection des femmes en ligne, ouvert mercredi à Cotonou....
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : 350 milliards FCFA pour la lutte contre le VIH d’ici 2030
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/cote-ivoire-vih-350-milliards-fcfa-2030/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : L’État ivoirien prévoit de couvrir 70 % des besoins de financement du plan quinquennal, qui vise notamment à réduire la transmission du virus de la mère à l’enfant....
+- **Statut** : [ ] à trier
+
+### Blanchiment de capitaux : le Bénin engage une révision de sa loi de 2024
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-blanchiment-revision-loi-2024-decembre-2026/
+- **Thèmes** : Finance (blanchiment)
+- **Résumé (extrait automatique)** : Le gouvernement a aussi adopté deux décrets relatifs à la coordination nationale et aux sanctions financières ciblées, un mois après l’adoption de sa stratégie pour 2026-2030....
+- **Statut** : [ ] à trier
+
+### Financement climatique : les quatre leviers sur lesquels mise le Bénin pour attirer les investisseurs privés
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-financement-climatique-quatre-leviers-investissements-prives/
+- **Thèmes** : Finance climatique et durabilité (climat, financement climatique)
+- **Résumé (extrait automatique)** : Réunis à Cotonou du 1er au 3 décembre, acteurs publics et investisseurs cherchent à financer une feuille de route climatique évaluée à 14,5 milliards de dollars sur dix ans....
+- **Statut** : [ ] à trier
+
+### Transformation digitale au Bénin: le gouvernement institue le principe de collecte unique des données administratives « Dites-le nous une fois »
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/transformation-digitale-au-benin-le-gouvernement-institue-le-principe-de-collecte-unique-des-donnees-administratives-dites-le-nous-une-fois/
+- **Thèmes** : Data et IA (données)
+- **Résumé (extrait automatique)** : Au Bénin, l’exécutif franchit une nouvelle étape dans la dématérialisation et la simplification des démarches publiques en adoptant, lors du Conseil des ministres du mercredi 2 décembre 2026, un décret instituant le principe de la « collecte unique et de réutilisation des données...
+- **Statut** : [ ] à trier
+
+### UEMOA : la BCEAO maintient ses taux directeurs malgré une inflation à 1,5 %
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/uemoa-bceao-taux-directeurs-inflation-decembre-2026/
+- **Thèmes** : Économie (croissance, inflation, UEMOA, BCEAO, taux directeur) ; Finance (banque)
+- **Résumé (extrait automatique)** : La croissance de l’Union est désormais attendue à 6 % en 2026. Les conditions de refinancement des banques restent inchangées depuis le 16 mars....
+- **Statut** : [ ] à trier
+
+### Budget 2027 : Djogbénou veut que chaque milliard améliore la vie des Béninois
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/budget-2027-djogbenou-veut-que-chaque-milliard-ameliore-la-vie-des-beninois/
+- **Thèmes** : Économie (budget)
+- **Résumé (extrait automatique)** : Depuis le 9 novembre 2026, la commission budgétaire de l’Assemblée nationale examine les prévisions des ministères, des institutions et des autres structures de l’État. Sous la présidence de Joseph Fifamin Djogbénou, cet exercice entend dépasser la lecture des chiffres pour appré...
+- **Statut** : [ ] à trier
+
+### Bénin : le secteur privé mobilisé pour accélérer la finance verte à Cotonou
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/benin-le-secteur-prive-mobilise-pour-accelerer-la-finance-verte-a-cotonou/
+- **Thèmes** : Économie (économie) ; Finance climatique et durabilité (climat, finance verte)
+- **Résumé (extrait automatique)** : Depuis le mardi 1er décembre 2026, Cotonou accueille la première édition de la Semaine de l’Investissement Vert. Prévue jusqu’au 3 décembre autour du thème « Accélérer les investissements verts et climatiques : le rôle du secteur privé », cette rencontre stratégique vise à mobili...
+- **Statut** : [ ] à trier
+
+### Laboratoire ADN : le Bénin obtient 3,54 milliards FCFA de Bpifrance pour son projet
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/laboratoire-adn-le-benin-obtient-354-milliards-fcfa-de-bpifrance-pour-son-projet/
+- **Thèmes** : Économie (dette, FCFA)
+- **Résumé (extrait automatique)** : Bientôt, le Bénin disposera de sa première capacité nationale d&#8217;expertise ADN, grâce à une convention de 5,4 millions d&#8217;euros signée à Cotonou. En marge du forum d&#8217;affaires « Investir, Produire, Construire » le 1er décembre 2026, le ministre délégué chargé de la...
+- **Statut** : [ ] à trier
+
