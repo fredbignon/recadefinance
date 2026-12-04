@@ -3738,3 +3738,202 @@ L’Ukraine pou...
 - **Résumé (extrait automatique)** : Bientôt, le Bénin disposera de sa première capacité nationale d&#8217;expertise ADN, grâce à une convention de 5,4 millions d&#8217;euros signée à Cotonou. En marge du forum d&#8217;affaires « Investir, Produire, Construire » le 1er décembre 2026, le ministre délégué chargé de la...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-04
+
+### Addis-Abeba: Treizième session du Forum régional africain sur le développement durable (ARFSD-13)
+- **Source** : Financial Afrik, agenda
+- **Lien** : https://www.financialafrik.com/agenda/addis-abeba-treizieme-session-du-forum-regional-africain-sur-le-developpement-durable-arfsd-13/
+- **Thèmes** : Finance climatique et durabilité (développement durable)
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Statut** : [ ] à trier
+
+### UMOA : la nouvelle réglementation sur la cybersécurité bancaire entre en vigueur en janvier 2027
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0412-144110-umoa-la-nouvelle-reglementation-sur-la-cybersecurite-bancaire-entre-en-vigueur-en-janvier-2027
+- **Thèmes** : Économie (UMOA) ; Finance (banque, bancaire, crédit, paiement, monnaie électronique, Commission bancaire) ; Data et IA (cybersécurité)
+- **Résumé (extrait automatique)** : Face à la multiplication des cybermenaces visant les systèmes financiers, l’UMOA renforce les exigences imposées aux établissements financiers. La nouvelle réglementation encadre notamment la détection des incidents, leur signalement aux autorités monétaires et l’organisation des...
+- **Statut** : [ ] à trier
+
+### Le Niger engage une réforme majeure pour moderniser la sécurité sociale
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0412-144107-le-niger-engage-une-reforme-majeure-pour-moderniser-la-securite-sociale
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : Face aux limites d’un cadre juridique jugé vieillissant, le Niger entend adapter son système de sécurité sociale aux mutations du monde du travail et aux nouveaux besoins des populations. Un projet de Code de sécurité sociale prévoit notamment d’élargir l’accès à l’assurance volo...
+- **Statut** : [ ] à trier
+
+### Afrique de l’Ouest : « Les PME peuvent servir de porte d’entrée pour attaquer les grandes entreprises », Pierre Samba Ndiaye (Kaspersky)
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0412-144106-afrique-de-l-ouest-les-pme-peuvent-servir-de-porte-d-entree-pour-attaquer-les-grandes-entreprises-pierre-samba-ndiaye-kaspersky
+- **Thèmes** : Économie (économique) ; Data et IA (données)
+- **Résumé (extrait automatique)** : La multiplication des cyberattaques expose les entreprises ouest-africaines à des risques croissants, qu’il s’agisse de vols de données, de pertes financières ou d’interruptions d’activité. Si les grandes organisations renforcent progressivement leurs dispositifs de protection, l...
+- **Statut** : [ ] à trier
+
+### Côte d'Ivoire : 97,2 millions $ de l'AFD pour la mobilité urbaine et le climat
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0412-144105-cote-divoire-97-2-millions-de-lafd-pour-la-mobilite-urbaine-et-le-climat
+- **Thèmes** : Finance climatique et durabilité (climat, résilience)
+- **Résumé (extrait automatique)** : Entre modernisation des infrastructures urbaines et résilience climatique, la Côte d'Ivoire poursuit ses investissements dans des secteurs stratégiques. Les projets MAMBO et VIGICLIMM 2 prévoient respectivement des investissements dans les transports urbains à Bouaké et dans les ...
+- **Statut** : [ ] à trier
+
+### Gallium : le Mozambique pour accroître le potentiel africain d’un métal rare dominé par la Chine
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0412-144104-gallium-le-mozambique-pour-accroitre-le-potentiel-africain-d-un-metal-rare-domine-par-la-chine
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Des terres rares au graphite, en passant par des métaux rares comme le gallium, le Mozambique s’affirme comme un pôle émergent des minerais critiques en Afrique. Le développement de cette filière ouvre aussi pour le pays des perspectives de diversification économique au-delà des ...
+- **Statut** : [ ] à trier
+
+### Afrique du Sud : Google investit dans la formation aux métiers du numérique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/0412-144103-afrique-du-sud-google-investit-dans-la-formation-aux-metiers-du-numerique
+- **Thèmes** : Économie (économie) ; Data et IA (transformation numérique, numérique)
+- **Résumé (extrait automatique)** : Alors que la transformation numérique de l’économie fait émerger de nouveaux besoins de recrutement, les systèmes de formation sont appelés à adapter leurs enseignements. Pour les jeunes en quête d’emploi, l’accès aux compétences recherchées par les entreprises devient déterminan...
+- **Statut** : [ ] à trier
+
+### Nigeria : les défaillances du réseau électrique menacent sa viabilité commerciale
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0412-144095-nigeria-les-defaillances-du-reseau-electrique-menacent-sa-viabilite-commerciale
+- **Thèmes** : Économie (Banque mondiale) ; Finance (banque)
+- **Résumé (extrait automatique)** : Au Nigeria, les entreprises subissent en moyenne huit heures de coupures d’électricité par jour, selon une étude publiée en 2025 par la Banque mondiale. Ces perturbations affectent particulièrement les petites et moyennes entreprises.
+Le régulateur nigérian de l’électricité (NERC...
+- **Statut** : [ ] à trier
+
+### Numérique : la Côte d'Ivoire vise 500 entreprises et 4000 emplois d'ici 2031
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0412-144094-numerique-la-cote-divoire-vise-500-entreprises-et-4000-emplois-dici-2031
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : Face à la pression démographique et aux difficultés d'insertion professionnelle, les gouvernements africains voient dans le numérique un levier de création d'activités et de développement de nouvelles compétences.
+La Côte d’Ivoire ambitionne de faire émerger près de 500 entrepris...
+- **Statut** : [ ] à trier
+
+### Cacao : l’excédent sur le marché mondial a atteint 550 000 tonnes en 2025/2026 (ICCO)
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-agro/0412-144093-cacao-l-excedent-sur-le-marche-mondial-a-atteint-550-000-tonnes-en-2025/2026-icco
+- **Thèmes** : Économie (déficit) ; Finance climatique et durabilité (climat)
+- **Résumé (extrait automatique)** : Après deux saisons de déficit et un pic historique des cours, le marché mondial du cacao est entré dans une phase d’abondance relative en 2025/2026. Toutefois, les risques climatiques et la fragilité de la demande laissent ouverte la question de la durée de ce retournement. &nbsp...
+- **Statut** : [ ] à trier
+
+### En Afrique, l'IA vocale ouvre de nouvelles voies pour apprendre sans Internet
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0412-144092-en-afrique-lia-vocale-ouvre-de-nouvelles-voies-pour-apprendre-sans-internet
+- **Thèmes** : Économie (UEMOA) ; Data et IA (IA)
+- **Résumé (extrait automatique)** : Le secteur des technologies éducatives prend progressivement de l'ampleur en Afrique, porté par l'intérêt croissant des acteurs publics et privés. Son développement soulève des questions sur les conditions nécessaires à l'émergence d'un marché adapté aux réalités du continent.
+Ré...
+- **Statut** : [ ] à trier
+
+### Face aux piratages financiers, le Ghana lance une enquête nationale et renforce ses contrôles
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0412-144088-face-aux-piratages-financiers-le-ghana-lance-une-enquete-nationale-et-renforce-ses-controles
+- **Thèmes** : Finance (banque, bancaire, paiement) ; Data et IA (cybersécurité, numérique)
+- **Résumé (extrait automatique)** : Les paiements numériques et les services en ligne sont en pleine essor en Afrique. Les banques et plateformes financières sont de plus en plus exposées aux piratages et les autorités prennent des mesures dans ce cadre.
+Le Ghana met en place une task force chargée d'enquêter sur l...
+- **Statut** : [ ] à trier
+
+### Nigeria : le budget fédéral 2026 ramené à 48 milliards $
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0412-144084-nigeria-le-budget-federal-2026-ramene-a-48-milliards
+- **Thèmes** : Économie (dette, budget)
+- **Résumé (extrait automatique)** : Le service de la dette absorbe près d’un tiers des dépenses prévues, tandis que les investissements publics représentent 38,3&nbsp;% de la nouvelle enveloppe. Le gouvernement devra notamment veiller à mobiliser les recettes nécessaires pour financer ces engagements.
+Le Sénat nigé...
+- **Statut** : [ ] à trier
+
+### Gabon : un pôle d'excellence en vue pour renforcer la formation aux métiers du numérique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0412-144083-gabon-un-pole-dexcellence-en-vue-pour-renforcer-la-formation-aux-metiers-du-numerique
+- **Thèmes** : Économie (économie, Banque mondiale) ; Finance (banque) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Face aux défis de l'emploi, les gouvernements africains misent de plus en plus sur le numérique. Selon la Banque mondiale, plus de 230 millions d'emplois en Afrique subsaharienne nécessiteront des compétences numériques d'ici 2030.
+Le Gabon veut renforcer ses capacités nationales...
+- **Statut** : [ ] à trier
+
+### Sénégal : le projet ferroviaire Dakar - Tambacounda vise à renforcer le corridor commercial vers le Mali
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/0412-144076-senegal-le-projet-ferroviaire-dakar-tambacounda-vise-a-renforcer-le-corridor-commercial-vers-le-mali
+- **Thèmes** : Économie (économie, commerce)
+- **Résumé (extrait automatique)** : Face à la concurrence croissante des corridors ouest-africains pour desservir les économies enclavées, Dakar cherche à consolider ses atouts logistiques. La relance du rail figure parmi les leviers mobilisés pour renforcer son attractivité auprès des opérateurs de transport et de...
+- **Statut** : [ ] à trier
+
+### Ghana : 60 % de la population adulte couverte par les bureaux de crédit à fin 2025
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0412-144075-ghana-60-de-la-population-adulte-couverte-par-les-bureaux-de-credit-a-fin-2025
+- **Thèmes** : Finance (banque, bancaire, crédit) ; Data et IA (données)
+- **Résumé (extrait automatique)** : La couverture de la population adulte par les bureaux de crédit a progressé de 26,8 points en 6 ans au Ghana. Cette évolution ne garantit toutefois pas un meilleur accès au financement. La Banque centrale veut désormais diversifier les informations exploitées par les prêteurs pou...
+- **Statut** : [ ] à trier
+
+### Le Sénégal mise sur le dessalement pour diversifier ses sources d’approvisionnement en eau
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0412-144073-le-senegal-mise-sur-le-dessalement-pour-diversifier-ses-sources-d-approvisionnement-en-eau
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Financée par le Japon à hauteur de 225,8 millions&nbsp;$ à travers la JICA, l’usine des Mamelles produira 50&nbsp;000 m³ d’eau potable par jour pour renforcer l’approvisionnement de Dakar. Sa mise en service s’accompagne de nouveaux engagements publics pour généraliser l’accès à ...
+- **Statut** : [ ] à trier
+
+### Innovation : Les grands pays africains d’IA, les usages et les défis par pays
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/innovation-les-grands-pays-africains-dia-les-usages-et-les-defis-par-pays/
+- **Thèmes** : Data et IA (IA)
+- **Résumé (extrait automatique)** : L’Afrique crée de plus en plus ses solutions d’IA pour répondre à ses besoins. Le rapport « AI Made in Africa: Voices from AI Businesses Across Africa », publié par la GIZ avec Briter et l’Union africaine, dresse la liste des pays qui hébergent les entreprises créant ces solution...
+- **Statut** : [ ] à trier
+
+### 👨🏿‍🚀TechCabal Daily – ‘May the forex be with you’
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/04/%f0%9f%91%a8%f0%9f%8f%bf%f0%9f%9a%80techcabal-daily-may-the-forex-be-with-you/
+- **Thèmes** : Finance (fintech) ; Data et IA (data)
+- **Résumé (extrait automatique)** : In today's edition: Valternative raises $42 million &#124;&#124; Nigeria opens FX market to fintechs &#124;&#124; Kenya gets a new Data Commissioner &#124;&#124; Who secured the bag? 💰...
+- **Statut** : [ ] à trier
+
+### Burkina Faso : un excédent budgétaire de 210 milliards FCFA à fin septembre
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/burkina-faso-excedent-budgetaire-septembre-2026/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le rapport présenté au Conseil des ministres du 3 décembre fait état de ressources supérieures aux prévisions sur les neuf premiers mois de 2026....
+- **Statut** : [ ] à trier
+
+### Bénin: les Journées scientifiques de l’économie béninoise lancées à Cotonou
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-les-journees-scientifiques-de-leconomie-beninoise-lancees-a-cotonou/
+- **Thèmes** : Économie (économie, croissance)
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Résumé (extrait automatique)** : Mettre l’expertise académique et la recherche au cœur de la décision publique constitue l’ambition centrale des Journées scientifiques de l’économie béninoise (JSEB) 2026, officiellement ouvertes le jeudi 3 décembre 2026 à Cotonou. Initiées par la Direction générale de l’Économie...
+- **Statut** : [ ] à trier
+
+### Parakou consacre près de 65 millions FCFA à la rénovation de cinq écoles
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/parakou-rehabilitation-cinq-ecoles-65-millions-decembre-2026/
+- **Thèmes** : Économie (budget, FCFA)
+- **Résumé (extrait automatique)** : Financés par le budget communal de 2026, les travaux doivent durer deux mois. Quinze salles de classe sont concernées, ainsi que du mobilier à Titirou....
+- **Statut** : [ ] à trier
+
+### Corruption numérique : la Déclaration de Cotonou préconise des plateformes sécurisées de signalement
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-declaration-cotonou-corruption-numerique-signalement/
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : À l’issue de trois jours de travaux au Bénin, les participants à une conférence internationale recommandent de renforcer la protection juridique des lanceurs d’alerte et les échanges d’informations entre institutions anticorruption....
+- **Statut** : [ ] à trier
+
+### Sénégal : un projet ferroviaire de 1 500 milliards FCFA entre Dakar et Tambacounda
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-dakar-tambacounda-chemin-fer-1500-milliards/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le tracé présenté le 3 décembre prévoit 467 kilomètres de voie principale, 26 gares et haltes, ainsi que des raccordements vers deux ports et plusieurs villes de l’intérieur....
+- **Statut** : [ ] à trier
+
+### La CEDEAO recommande de plafonner les dépenses fiscales à 2 % du PIB
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/cedeao-transition-fiscale-plafond-depenses-fiscales-benin/
+- **Thèmes** : Économie (PIB, CEDEAO)
+- **Résumé (extrait automatique)** : Le premier rapport régional sur la transition fiscale, publié le 3 décembre, porte sur dix États dont le Bénin. Il préconise aussi un programme d’amélioration du rendement de la TVA....
+- **Statut** : [ ] à trier
+
+### Bénin : le coton représente 60,2 milliards FCFA d'exportations au troisième trimestre 2026
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/benin-le-coton-represente-602-milliards-fcfa-dexportations-au-troisieme-trimestre-2026/
+- **Thèmes** : Économie (exportations, FCFA) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Le coton a pesé 60,2 milliards de FCFA dans les ventes extérieures du Bénin au troisième trimestre 2026, soit plus d&#8217;un tiers des exportations totales de marchandises. Les données ont été publiées le jeudi 3 décembre par l&#8217;Institut national de la statistique et de la ...
+- **Statut** : [ ] à trier
+
+### Agriculture au Bénin : le FNDA fait passer les financements de 13 à 94 milliards FCFA en quatre ans
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/agriculture-au-benin-le-fnda-fait-passer-les-financements-de-13-a-94-milliards-fcfa-en-quatre-ans/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Les financements facilités par le Fonds national de développement agricole (FNDA) sont passés de 13,37 milliards FCFA en 2022 à plus de 94 milliards en septembre 2026 pour 12 156 projets agricoles au Bénin. Le bilan a été présenté jeudi 3 décembre à Cotonou par le directeur génér...
+- **Statut** : [ ] à trier
+
