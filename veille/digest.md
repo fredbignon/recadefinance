@@ -3937,3 +3937,140 @@ Le Gabon veut renforcer ses capacités nationales...
 - **Résumé (extrait automatique)** : Les financements facilités par le Fonds national de développement agricole (FNDA) sont passés de 13,37 milliards FCFA en 2022 à plus de 94 milliards en septembre 2026 pour 12 156 projets agricoles au Bénin. Le bilan a été présenté jeudi 3 décembre à Cotonou par le directeur génér...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-05
+
+### FANAF 2027, Kigali (Rwanda) : l’assurance africaine à l’épreuve de l’intelligence artificielle
+- **Source** : Financial Afrik, agenda
+- **Lien** : https://www.financialafrik.com/agenda/fanaf-2027-kigali-rwanda-lassurance-africaine-a-lepreuve-de-lintelligence-artificielle/
+- **Thèmes** : Finance (assurance) ; Data et IA (intelligence artificielle)
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Résumé (extrait automatique)** : La Fédération des sociétés d’assurances de droit national africaines (FANAF) tiendra sa 51ᵉ Assemblée générale du 15 au 17 février 2027 à Kigali, au Rwanda, autour du thème central : « L’assurance africaine à l’ère de l’intelligence artificielle : rattraper, innover, dépasser ». ...
+- **Statut** : [ ] à trier
+
+### Accra: Africa Energy Technology Conference 2027
+- **Source** : Financial Afrik, agenda
+- **Lien** : https://www.financialafrik.com/agenda/accra-africa-energy-technology-conference-2027/
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Statut** : [ ] à trier
+
+### Mines : pourquoi les retombées sociales demeurent un chantier ouvert en Afrique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0512-144119-mines-pourquoi-les-retombees-sociales-demeurent-un-chantier-ouvert-en-afrique
+- **Thèmes** : Économie (économie)
+- **Résumé (extrait automatique)** : Sur un continent où les mines constituent le pilier de plusieurs économies, la gestion de la rente qu’elles génèrent retient depuis longtemps l’attention. Alors que les pays entendent peser davantage dans la gouvernance du secteur, sa contribution au développement inclusif reste ...
+- **Statut** : [ ] à trier
+
+### Burkina Faso : Sahal Tech Innovation Labs développe une expertise multisectorielle en IA au Sahel
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0412-144117-burkina-faso-sahal-tech-innovation-labs-developpe-une-expertise-multisectorielle-en-ia-au-sahel
+- **Thèmes** : Data et IA (IA, numérique)
+- **Résumé (extrait automatique)** : Basée à Ouagadougou, Sahal Tech Innovation Labs développe des solutions numériques, des ressources linguistiques et des programmes de formation pour contribuer à la souveraineté technologique africaine. L’entreprise compte plus de 20 collaborateurs et développe 9 plateformes numé...
+- **Statut** : [ ] à trier
+
+### Niger : à peine l’ancien bouclé, le FMI prépare un nouveau programme de 203 millions $
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0412-144116-niger-a-peine-l-ancien-boucle-le-fmi-prepare-un-nouveau-programme-de-203-millions
+- **Thèmes** : Économie (économie, économique, croissance, FMI) ; Finance (bancaire)
+- **Résumé (extrait automatique)** : Portée par la montée en puissance de sa production pétrolière, l’économie nigérienne devrait enregistrer une croissance de 7&nbsp;% en 2026. Mais derrière cette performance, Niamey reste confronté à d’importants besoins de financement, à des fragilités bancaires et à la nécessité...
+- **Statut** : [ ] à trier
+
+### L’industrie sud-africaine du platine se tourne vers les énergies renouvelables
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0412-144114-l-industrie-sud-africaine-du-platine-se-tourne-vers-les-energies-renouvelables
+- **Thèmes** : Finance climatique et durabilité (carbone, énergies renouvelables)
+- **Résumé (extrait automatique)** : L’Afrique du Sud assure plus des deux tiers de la production mondiale de platine. Plusieurs acteurs de cette industrie énergivore se tournent desormais vers le renouvelable pour réduire leur empreinte carbone, mais aussi préserver leur compétitivité.&nbsp;
+La décarbonation de l’i...
+- **Statut** : [ ] à trier
+
+### Djougou : plus de 2 milliards FCFA de travaux urbains et de nouveaux investissements scolaires
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/djougou-bric-2-milliards-travaux-urbains-ecoles/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le programme BRIC prévoit de nouveaux investissements dans les écoles de Djougou, parallèlement à quatre lots d’aménagement urbain proposés à l’attribution....
+- **Statut** : [ ] à trier
+
+### Au Bénin, les créances bancaires en souffrance dépassent 204 milliards FCFA
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-creances-bancaires-souffrance-octobre-2026/
+- **Thèmes** : Économie (UEMOA, FCFA) ; Finance (banque, bancaire, crédit)
+- **Résumé (extrait automatique)** : Le montant des crédits en difficulté a augmenté de près de 25 % en un an, malgré un recul entre septembre et octobre 2026. Les banques béninoises affichent le taux brut de dégradation le plus faible de l’UEMOA....
+- **Statut** : [ ] à trier
+
+### Sèmè-Podji: un investissement italien de près de 4 milliards FCFA annoncé dans l’aviculture
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/seme-podji-un-investissement-italien-de-pres-de-4-milliards-fcfa-annonce-dans-laviculture/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Un projet agro-industriel d’envergure se profile à Sèmè-Podji. Le maire Thomas Singbo a annoncé des échanges avancés avec la société italienne Delta Group Agro-Alimentaire. L’entreprise prévoit d’implanter une unité intégrée d’élevage, d’abattage et de distribution de volailles d...
+- **Statut** : [ ] à trier
+
+### Stages rémunérés à la BCEAO en 2027 : qui peut candidater et comment ?
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/bceao-stages-remuneres-2027-conditions-dossier/
+- **Thèmes** : Économie (UMOA, BCEAO) ; Finance (banque)
+- **Résumé (extrait automatique)** : Les étudiants des huit pays de l’UMOA ont jusqu’au 31 décembre 2026 pour déposer leur dossier auprès de la Banque centrale....
+- **Statut** : [ ] à trier
+
+### Bénin: le coton propulse les exportations en hausse de 76,8 % sur un an
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-le-coton-propulse-les-exportations-en-hausse-de-768-sur-un-an/
+- **Thèmes** : Économie (économie, exportations, FCFA)
+- **Résumé (extrait automatique)** : Le coton confirme son statut de poumon de l’économie béninoise. Portées par les ventes de fibre, les exportations totales du pays ont bondi de 76,8 % sur un an au troisième trimestre 2026. Selon l’Institut national de la statistique et de la démographie (INStaD), elles atteignent...
+- **Statut** : [ ] à trier
+
+### Cameroun : un budget de 9 732 milliards FCFA pour soutenir une croissance de 3,6 % en 2027
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/cameroun-budget-2027-croissance-3-6-programme-gouvernement/
+- **Thèmes** : Économie (économique, croissance, budget, FCFA)
+- **Résumé (extrait automatique)** : Le Premier ministre Joseph Dion Ngute a présenté aux députés un programme économique qui privilégie les infrastructures et la production locale, avec un budget en hausse de 10,4 %....
+- **Statut** : [ ] à trier
+
+### PI-SPI : plus de 13 milliards FCFA de paiements instantanés par jour dans l’UEMOA
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/pi-spi-13-milliards-fcfa-paiements-instantanes-uemoa-decembre-2026/
+- **Thèmes** : Économie (UEMOA, BCEAO, FCFA) ; Finance (paiement, monnaie électronique, PI-SPI)
+- **Résumé (extrait automatique)** : Un mois après la réforme des tarifs de la monnaie électronique, la BCEAO dénombre 175 établissements participants. Au Bénin, Ecobank reste le seul établissement doté d’une API Business homologuée....
+- **Statut** : [ ] à trier
+
+### UMOA : les banques ont 18 mois pour renforcer leur cybersécurité
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/umoa-banques-nouvelles-obligations-cybersecurite-2027/
+- **Thèmes** : Économie (UMOA) ; Finance (banque, bancaire) ; Data et IA (cybersécurité)
+- **Résumé (extrait automatique)** : À partir du 1er janvier 2027, le superviseur bancaire ouest-africain impose de nouvelles exigences de sécurité, notamment pour le signalement des incidents informatiques majeurs....
+- **Statut** : [ ] à trier
+
+### Niger : le FMI autorise un décaissement de 33 millions de dollars
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/niger-fmi-decaissement-33-millions-dollars-decembre-2026/
+- **Thèmes** : Économie (FMI)
+- **Résumé (extrait automatique)** : Le conseil d’administration du Fonds a achevé la dernière revue du programme 2021-2026 et examiné un nouvel accord de 203 millions de dollars sur 38 mois....
+- **Statut** : [ ] à trier
+
+### Burkina Faso : le nouveau régulateur des médias et des données personnelles entre en fonction
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/burkina-faso-arcod-regulation-medias-donnees-personnelles/
+- **Thèmes** : Data et IA (données)
+- **Résumé (extrait automatique)** : Issue de la fusion de deux institutions, l’ARCOD doit désormais réorganiser ses services avant de reprendre les dossiers des anciens régulateurs....
+- **Statut** : [ ] à trier
+
+### En Côte d’Ivoire, les banques appelées à mieux financer les entrepreneures
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/cote-divoire-investissement-feminin-wic-financement-entreprises/
+- **Thèmes** : Finance (banque, crédit)
+- **Résumé (extrait automatique)** : La quatrième Journée de l’investissement au féminin a réuni vendredi à Abidjan les acteurs du financement des entreprises. Les conditions d’accès au crédit étaient au cœur des échanges....
+- **Statut** : [ ] à trier
+
+### Au Bénin, l’inflation atteint 2,5 % en octobre
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-inflation-octobre-2026-bceao/
+- **Thèmes** : Économie (inflation, BCEAO)
+- **Résumé (extrait automatique)** : La BCEAO relève une accélération de la hausse annuelle des prix depuis l’été. Les tarifs à la pompe de l’essence et du gasoil ont également progressé en octobre....
+- **Statut** : [ ] à trier
+
+### JIV 2026 : Le Canada et le Bénin réaffirment leur engagement en faveur du développement durable
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/journee-internationale-des-volontaires-2026-le-canada-et-le-benin-reaffirment-leur-engagement-en-faveur-du-developpement-durable/
+- **Thèmes** : Finance climatique et durabilité (développement durable)
+- **Résumé (extrait automatique)** : Réunis le vendredi 4 décembre 2026 à l’hôtel Azalaï de Cotonou, les acteurs de la coopération volontaire ont célébré la Journée internationale des volontaires autour du thème « Chaque contribution compte : le volontariat en action pour un développement durable ». Une rencontre ma...
+- **Statut** : [ ] à trier
+
