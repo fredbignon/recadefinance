@@ -4074,3 +4074,49 @@ La décarbonation de l’i...
 - **Résumé (extrait automatique)** : Réunis le vendredi 4 décembre 2026 à l’hôtel Azalaï de Cotonou, les acteurs de la coopération volontaire ont célébré la Journée internationale des volontaires autour du thème « Chaque contribution compte : le volontariat en action pour un développement durable ». Une rencontre ma...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-06
+
+### Un financement de 870 millions $ pour stimuler le fret ferroviaire entre l'Afrique du Sud et le Zimbabwe
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/0612-144123-un-financement-de-870-millions-pour-stimuler-le-fret-ferroviaire-entre-lafrique-du-sud-et-le-zimbabwe
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : Le financement devrait soutenir&nbsp; la récente ouverture du réseau ferroviaire sud-africain aux opérateurs logistiques privés, tout en renforçant les échanges commerciaux entre les deux pays.
+La Banque de développement de l'Afrique australe (DBSA) a approuvé, le jeudi 3 décembr...
+- **Statut** : [ ] à trier
+
+### Arachides : les 4 principaux pays exportateurs en Afrique de l’Ouest
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-agro/0612-144122-arachides-les-4-principaux-pays-exportateurs-en-afrique-de-l-ouest
+- **Thèmes** : Économie (exportations)
+- **Résumé (extrait automatique)** : L’arachide figure parmi les principales cultures oléagineuses en Afrique de l’Ouest, aux côtés du soja, du sésame et du palmier à huile. Une part importante de la production approvisionne les marchés locaux, tandis que certains pays se distinguent par leur présence sur les marché...
+- **Statut** : [ ] à trier
+
+### Sénégal : comment la technologie et les drones peuvent-ils lutter contre la migration irrégulière ?
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/senegal-comment-la-technologie-et-les-drones-peuvent-ils-lutter-contre-la-migration-irreguliere/
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : L&#8217;ancien ministre sénégalais de la Communication, des Télécommunications et du Numérique, Alioune Sall, propose une réponse technologique aux naufrages de pirogues. Publiée ce 02 décembre 2026, la tribune est intitulée : «Émigration clandestine : le Sénégal doit voir sa mer...
+- **Statut** : [ ] à trier
+
+### Banque islamique dans l’UMOA : la BCEAO fixe de nouvelles règles pour janvier 2027
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/umoa-bceao-banque-islamique-nouvelles-regles-janvier-2027/
+- **Thèmes** : Économie (UMOA, BCEAO) ; Finance (banque, obligation)
+- **Résumé (extrait automatique)** : Quatre instructions publiées le 4 décembre encadrent les autorisations, les produits et les obligations comptables des établissements concernés, notamment au Bénin....
+- **Statut** : [ ] à trier
+
+### Au Bénin, Claudine Prudencio alerte sur les violences économiques faites aux femmes
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-violences-economiques-femmes-droits-recours/
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Claudine Prudencio consacre sa réflexion du 5 décembre à la privation de ressources. L’Institut national de la femme prend en charge cette forme de violence....
+- **Statut** : [ ] à trier
+
+### CEDEAO : les exportations du Bénin atteignent 16,8 milliards FCFA au troisième trimestre 2026
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/cedeao-les-exportations-du-benin-atteignent-168-milliards-fcfa-au-troisieme-trimestre-2026/
+- **Thèmes** : Économie (exportations, CEDEAO, FCFA)
+- **Résumé (extrait automatique)** : Les exportations du Bénin vers les autres pays de la CEDEAO ont atteint 16,8 milliards FCFA au troisième trimestre 2026. Selon les statistiques publiées le 3 décembre 2026 par l&#8217;Institut national de la statistique et de la démographie (INStaD), ce montant représente 10,4 % ...
+- **Statut** : [ ] à trier
+
