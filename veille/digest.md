@@ -4120,3 +4120,256 @@ La Banque de développement de l'Afrique australe (DBSA) a approuvé, le jeudi 3
 - **Résumé (extrait automatique)** : Les exportations du Bénin vers les autres pays de la CEDEAO ont atteint 16,8 milliards FCFA au troisième trimestre 2026. Selon les statistiques publiées le 3 décembre 2026 par l&#8217;Institut national de la statistique et de la démographie (INStaD), ce montant représente 10,4 % ...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-07
+
+### Sénégal : SunuChampions lance la sélection de 15 futurs champions de l’économie nationale
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/07/senegal-sunuchampions-lance-la-selection-de-15-futurs-champions-de-leconomie-nationale/
+- **Thèmes** : Économie (économie, économique)
+- **Résumé (extrait automatique)** : ‎La plateforme de candidature à l’Initiative présidentielle SunuChampions a été officiellement lancée ce lundi 7 décembre 2026 à Dakar. Institué par arrêté n° 000707 du 7 janvier 2026, ce programme vise à renforcer la souveraineté économique du Sénégal en faisant émerger des entr...
+- **Statut** : [ ] à trier
+
+### L’UEMOA finalise la mise en place du dispositif d’encadrement juridique de l’activité bancaire dans ses Etats membres
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/07/luemoa-finalise-la-mise-en-place-du-dispositif-dencadrement-juridique-de-lactivite-bancaire-dans-ses-etats-membres/
+- **Thèmes** : Économie (UEMOA, UMOA, BCEAO) ; Finance (bancaire, Commission bancaire)
+- **Résumé (extrait automatique)** : Par Dramane SANOU, Docteur en Droit-Université Paris 1 Panthéon Sorbonne, Avocat aux Barreaux du Burkina Faso et de Paris. Par une série de circulaires (12) et d’instructions (10), applicables pour compter du 1er janvier 2027 (ci-après les « textes »), la Commission Bancaire de l...
+- **Statut** : [ ] à trier
+
+### Qatar–BAD : un partenariat pour financer les priorités de développement en Afrique
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/07/qatar-bad-un-partenariat-pour-financer-les-priorites-de-developpement-en-afrique/
+- **Thèmes** : Finance (banque, BAD)
+- **Résumé (extrait automatique)** : Le Fonds du Qatar pour le développement (QFFD) et le Groupe de la Banque africaine de développement (BAD) ont signé, samedi 5 décembre à Doha, un protocole d’accord destiné à mobiliser davantage de financements pour des projets de développement en Afrique. La coopération portera ...
+- **Statut** : [ ] à trier
+
+### Raffinerie Dangote : 1,9 million USD de dividendes pour les investisseurs kényans
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/07/raffinerie-dangote-19-million-usd-de-dividendes-pour-les-investisseurs-kenyans/
+- **Thèmes** : Finance (paiement)
+- **Résumé (extrait automatique)** : Les investisseurs kényans détenant des titres de Dangote Petroleum Refinery &#38; Petrochemicals FZE vont se partager 241 millions de shillings kényans (1,9 million USD) au titre du dividende intérimaire de la raffinerie nigériane. Le paiement est attendu autour du 5 février 2027...
+- **Statut** : [ ] à trier
+
+### Afrique du Sud : les régulateurs veulent encadrer davantage l’intelligence artificielle dans la banque et l’assurance
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/07/afrique-du-sud-les-regulateurs-veulent-encadrer-davantage-lintelligence-artificielle-dans-la-banque-et-lassurance/
+- **Thèmes** : Finance (banque, assurance) ; Data et IA (intelligence artificielle, IA)
+- **Résumé (extrait automatique)** : ‎Les autorités financières sud-africaines ont ouvert une consultation publique sur l&#8217;utilisation de l&#8217;intelligence artificielle (IA) dans les services financiers. Au cœur des discussions : la transparence des décisions automatisées, la protection des consommateurs et ...
+- **Statut** : [ ] à trier
+
+### Afrique du Sud : S&P relève la note de Nedbank à BB+ après la révision de la note souveraine
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/07/afrique-du-sud-sp-releve-la-note-de-nedbank-a-bb-apres-le-relevement-de-la-note-souveraine/
+- **Thèmes** : Économie (notation, S&P) ; Finance (crédit)
+- **Résumé (extrait automatique)** : S&#38;P Global Ratings a relevé, le 1er décembre 2026, la note de crédit à long terme de Nedbank Limited de BB à BB+, à la suite du relèvement, le 27 novembre 2026, de la notation souveraine de l’Afrique du Sud en devises (BB+ contre BB auparavant). La perspective associée reste ...
+- **Statut** : [ ] à trier
+
+### Ghana : l’Autorité de régulation agrée 27 organismes privés d’assurance maladie
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/07/ghana-lautorite-de-regulation-agree-27-organismes-prives-dassurance-maladie/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : L’Autorité nationale d’assurance maladie du Ghana (NHIA) a accordé de nouveaux agréments à 27 organismes privés d’assurance maladie. Cette décision a été annoncée le 1er décembre 2026, à Accra, lors d’une première cérémonie de remise de licences et d’un forum de parties prenantes...
+- **Statut** : [ ] à trier
+
+### Rwanda : la Banque centrale recadre MTN sur les frais supplémentaires sur eKash
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/07/rwanda-la-banque-centrale-recadre-mtn-sur-les-frais-supplementaires-sur-ekash/
+- **Thèmes** : Finance (banque, paiement, mobile money)
+- **Résumé (extrait automatique)** : La Banque nationale du Rwanda (BNR) a demandé à Mobile Money Rwanda Ltd (MMRL), filiale de MTN Rwanda, de mettre fin à la facturation de frais additionnels sur les transactions effectuées via eKash, le système national de paiement instantané. Cette décision, annoncée le 6 décembr...
+- **Statut** : [ ] à trier
+
+### Cameroun : Socadel face à une dette de près de 2 milliards USD
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/07/cameroun-socadel-face-a-une-dette-de-pres-de-2-milliards-usd/
+- **Thèmes** : Économie (dette, déficit, FCFA)
+- **Résumé (extrait automatique)** : Dans une présentation de l’entreprise du 4 décembre 2026, l’on apprend que « l’endettement global de la Société camerounaise d’électricité (Socadel) atteignait 1.182 milliards de FCFA (près de 2 milliards USD) ». L’entreprise publique accuse également un déficit mensuel de trésor...
+- **Statut** : [ ] à trier
+
+### Coris Bank Bénin vers la BRVM : les souscriptions à l’OPV sont ouvertes
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/07/coris-bank-benin-vers-la-brvm-les-souscriptions-a-lopv-sont-ouvertes/
+- **Thèmes** : Économie (FCFA) ; Finance (banque, BRVM)
+- **Résumé (extrait automatique)** : Les souscriptions à l’offre publique de vente (OPV) de Coris Bank International Bénin sont ouvertes depuis ce lundi 7 décembre. Coris Holding met en vente 4,1 millions d’actions, soit 20 % du capital de la banque. Le prix est fixé à 4 700 FCFA par action pour le public et à 3 760...
+- **Statut** : [ ] à trier
+
+### Tribunal de commerce de Cotonou : vers une justice plus rapide et mieux armée face aux litiges internationaux
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/07/tribunal-de-commerce-de-cotonou-vers-une-justice-plus-rapide-et-mieux-armee-face-aux-litiges-internationaux/
+- **Thèmes** : Économie (commerce)
+- **Résumé (extrait automatique)** : Le Tribunal de commerce de Cotonou connaît des évolutions notables visant à moderniser la justice commerciale et à améliorer le traitement des litiges. La création, en septembre 2026, d’une Chambre des contentieux de commerce international et l’accélération de la dématérialisatio...
+- **Statut** : [ ] à trier
+
+### Ghana : les créances douteuses reculent, mais restent au-dessus du seuil réglementaire
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/07/ghana-les-creances-douteuses-reculent-mais-restent-au-dessus-du-seuil-reglementaire/
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : Le ratio des prêts non performants des banques ghanéennes est ressorti à 15,4 % au troisième trimestre 2026, contre 18,8 % au trimestre précédent. Cette baisse de 3,4 points ne suffit toutefois pas à ramener le secteur sous le plafond de 10 % fixé par la Banque du Ghana à fin déc...
+- **Statut** : [ ] à trier
+
+### Cameroun : 497 millions $ prévus pour maintenir les prix du carburant en 2027
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0712-144168-cameroun-497-millions-prevus-pour-maintenir-les-prix-du-carburant-en-2027
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le mécanisme permet à l’État de compenser une partie de l’écart entre les coûts d’approvisionnement des opérateurs et les prix réglementés à la pompe. Il constitue ainsi un amortisseur pour les consommateurs, mais représente également une charge pour les finances publiques.
+Le Ca...
+- **Statut** : [ ] à trier
+
+### La Côte d’Ivoire valide l’avant-projet du futur pôle logistique et industriel de Bouaké
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/0712-144167-la-cote-d-ivoire-valide-l-avant-projet-du-futur-pole-logistique-et-industriel-de-bouake
+- **Thèmes** : Économie (économique, croissance)
+- **Résumé (extrait automatique)** : Longtemps concentrée autour d’Abidjan, l’activité industrielle ivoirienne pourrait progressivement trouver de nouveaux relais de croissance à l’intérieur du pays. Une évolution qui pose la question de l’attractivité économique des villes secondaires et de leur intégration aux gra...
+- **Statut** : [ ] à trier
+
+### Bénin : Coris Bank International clôture son OPV quelques heures après son ouverture
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0712-144165-benin-coris-bank-international-cloture-son-opv-quelques-heures-apres-son-ouverture
+- **Thèmes** : Économie (FCFA) ; Finance (banque, BRVM, bourse)
+- **Résumé (extrait automatique)** : Clôturée dès le premier jour, l’offre publique de vente de Coris Bank International Bénin a pris fin avant la date initialement prévue. Les résultats attendus permettront de mesurer l’intérêt des investisseurs pour cette opération de 19,19 milliards FCFA (31,7 millions&nbsp;$), o...
+- **Statut** : [ ] à trier
+
+### Guinée : la BCRG prépare les étapes préalables à la création d’une Bourse des valeurs
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0712-144163-guinee-la-bcrg-prepare-les-etapes-prealables-a-la-creation-d-une-bourse-des-valeurs
+- **Thèmes** : Économie (FMI) ; Finance (banque, bourse)
+- **Résumé (extrait automatique)** : Le gouverneur de la Banque centrale, Karamo Kaba, a annoncé la poursuite des travaux en vue de la création d’une Bourse des valeurs mobilières en Guinée. L’institution prévoit d’abord d’allonger les maturités des titres publics afin de construire une courbe des taux, avant de met...
+- **Statut** : [ ] à trier
+
+### Mécanisation agricole : les fabricants italiens lorgnent sur le marché nigérian
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-agro/0712-144160-mecanisation-agricole-les-fabricants-italiens-lorgnent-sur-le-marche-nigerian
+- **Thèmes** : Économie (PIB)
+- **Résumé (extrait automatique)** : Au Nigeria, l’agriculture représente 23&nbsp;% du PIB et emploie environ 34&nbsp;% de la population active. Face à la volonté d’Abuja d’accélérer la mécanisation du secteur pour améliorer sa productivité, de nouvelles perspectives commerciales se dessinent pour les fabricants étr...
+- **Statut** : [ ] à trier
+
+### Coris Bank CI en passe de mobiliser 32,6 millions $ auprès de la BERD et du Fonds de l’OPEP
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0712-144153-coris-bank-ci-en-passe-de-mobiliser-32-6-millions-aupres-de-la-berd-et-du-fonds-de-l-opep
+- **Thèmes** : Économie (FCFA) ; Finance (banque, BRVM)
+- **Résumé (extrait automatique)** : Après le succès de son offre publique de vente de 62,7 milliards FCFA (103,7 millions&nbsp;$) et à quelques semaines de sa première cotation à la BRVM, prévue le 15 janvier 2027, Coris Bank Côte d’Ivoire poursuit la diversification de ses sources de financement pour soutenir le d...
+- **Statut** : [ ] à trier
+
+### Bénin : en plus d’une centrale électrique de 40 MW, l’Algérie prépare une usine de compteurs
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0712-144152-benin-en-plus-d-une-centrale-electrique-de-40-mw-l-algerie-prepare-une-usine-de-compteurs
+- **Thèmes** : Finance climatique et durabilité (énergies renouvelables)
+- **Résumé (extrait automatique)** : Le développement du secteur électrique béninois nécessite des investissements qui dépassent le seul renforcement des capacités de production. La modernisation des équipements de distribution constitue également une priorité nationale.
+L’Algérie prévoit d’expédier au Bénin des équ...
+- **Statut** : [ ] à trier
+
+### Congo : 5 banques prêtent 99,3 millions $ à la compagnie nationale d’électricité
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0712-144151-congo-5-banques-pretent-99-3-millions-a-la-compagnie-nationale-d-electricite
+- **Thèmes** : Économie (FCFA) ; Finance (banque, bancaire)
+- **Résumé (extrait automatique)** : Confrontée à des difficultés opérationnelles et financières, Énergie électrique du Congo sollicite les banques locales pour moderniser ses infrastructures. Le financement, structuré sur dix ans, devrait également contribuer à améliorer le recouvrement des recettes de l’entreprise...
+- **Statut** : [ ] à trier
+
+### Afrique du Sud : un incident informatique perturbe 5 terminaux à conteneurs de Transnet
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0712-144145-afrique-du-sud-un-incident-informatique-perturbe-5-terminaux-a-conteneurs-de-transnet
+- **Thèmes** : Économie (commerce) ; Data et IA (cybersécurité)
+- **Résumé (extrait automatique)** : Essentiels au commerce extérieur, les ports sud-africains assurent chaque année la circulation de plusieurs millions de tonnes de marchandises. Les perturbations informatiques chez Transnet ajoutent une contrainte à un ecosytème dont la fluidité opérationnelle est déjà mise à l’é...
+- **Statut** : [ ] à trier
+
+### Ghana : la demande intérieure contraint Accra à réduire ses exportations électriques
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0712-144143-ghana-la-demande-interieure-contraint-accra-a-reduire-ses-exportations-electriques
+- **Thèmes** : Économie (exportations)
+- **Résumé (extrait automatique)** : Le Ghana doit adapter ses capacités de production électrique à une demande intérieure en constante progression. À cet enjeu national s’ajoutent les besoins d’approvisionnement de plusieurs pays ouest-africains.
+Le Ghana a réduit ses livraisons d’électricité au Burkina Faso, à la ...
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : Fitch maintient la note « BB » malgré un relâchement de la discipline budgétaire
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0712-144141-cote-d-ivoire-fitch-maintient-la-note-bb-malgre-un-relachement-de-la-discipline-budgetaire
+- **Thèmes** : Économie (croissance, dette, Fitch, UEMOA) ; Finance (crédit)
+- **Résumé (extrait automatique)** : La solidité de la croissance ivoirienne et le renforcement des réserves de change de l’UEMOA confortent la qualité de crédit du pays. Mais le ralentissement des investissements publics, les conséquences du choc énergétique et le poids des intérêts de la dette réduisent les marges...
+- **Statut** : [ ] à trier
+
+### IA à l'université : face aux usages des étudiants, l'Afrique centrale pose ses premières règles
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0712-144140-ia-a-luniversite-face-aux-usages-des-etudiants-lafrique-centrale-pose-ses-premieres-regles
+- **Thèmes** : Data et IA (IA)
+- **Résumé (extrait automatique)** : Dans l’enquête francophone de l’UNESCO-ICHEI et de l’UNESCO-IICBA, 64&nbsp;% des répondants indiquent que les étudiants utilisent l’IA, contre 44&nbsp;% pour les enseignants et 26&nbsp;% pour les institutions elles-mêmes. Pourtant, seuls 6 à 21&nbsp;% des établissements interrogé...
+- **Statut** : [ ] à trier
+
+### Au Niger, le redressement de l’opérateur historique reste un chantier ouvert
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0712-144137-au-niger-le-redressement-de-l-operateur-historique-reste-un-chantier-ouvert
+- **Thèmes** : Data et IA (transformation numérique, numérique)
+- **Résumé (extrait automatique)** : Après avoir longtemps dominé les télécommunications, les opérateurs historiques africains ont connu des fortunes diverses&nbsp;: certains ont disparu, d’autres ont été privatisés. Plusieurs États cherchent aujourd’hui à relancer les leurs pour soutenir la transformation numérique...
+- **Statut** : [ ] à trier
+
+### La Côte d’Ivoire mise sur son boom aurifère pour faire émerger des champions locaux
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0712-144135-la-cote-d-ivoire-mise-sur-son-boom-aurifere-pour-faire-emerger-des-champions-locaux
+- **Thèmes** : Économie (croissance)
+- **Résumé (extrait automatique)** : La multiplication des projets aurifères en Côte d’Ivoire ouvre des perspectives de croissance aux entreprises nationales. Abidjan veut leur permettre de décrocher davantage de marchés auprès des compagnies minières.
+Spécialisé notamment dans l’immobilier et les infrastructures de...
+- **Statut** : [ ] à trier
+
+### En Afrique, l’OIT veut faire de la protection sociale un levier de formalisation
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/0712-144133-en-afrique-l-oit-veut-faire-de-la-protection-sociale-un-levier-de-formalisation
+- **Thèmes** : Économie (économie, économique)
+- **Résumé (extrait automatique)** : Alors que plus de huit travailleurs africains sur dix évoluent dans le secteur informel, les États et les partenaires sociaux cherchent à étendre la protection sociale afin de rendre les activités économiques plus attractives et viables dans le secteur formel.
+Les représentants d...
+- **Statut** : [ ] à trier
+
+### RECAP de l’actualité numérique de la semaine en Côte d’Ivoire (30 novembre-6 décembre 2026)
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/recap-de-lactualite-numerique-de-la-semaine-en-cote-divoire-30-novembre-6-decembre-2026/
+- **Thèmes** : Économie (BCEAO) ; Finance (PI-SPI) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : La BCEAO qui fait le bilan de PI-SPI un mois après son déploiement, les états généraux de l’espace ivoirien, la réforme du BTS dans ses filières technologiques, l’ouverture de centres d’innovation dans les établissements scolaires et le voyage d’immersion des start-ups ivoirienne...
+- **Statut** : [ ] à trier
+
+### What it costs Nigerian businesses to build around infrastructure gaps
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/07/nigerian-businesses-infrastructure-gaps/
+- **Thèmes** : Économie (inflation)
+- **Résumé (extrait automatique)** : At a convening of Nigerian business executives, faster growth and cooling inflation showed that Nigeria’s reforms were beginning to work, but businesses still faced high operating costs and unreliable infrastructure....
+- **Statut** : [ ] à trier
+
+### Sénégal : le Trésor retient 80 milliards FCFA et rachète des titres à échéance
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-tresor-emission-rachat-titres-decembre-2026/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Les résultats du 4 décembre fixent les rendements des nouveaux emprunts entre 7,97 % et 8,41 %. Le rachat de 8 milliards de nominal a pour date de valeur ce lundi....
+- **Statut** : [ ] à trier
+
+### CEDEAO : une réduction de 25 % des budgets institutionnels proposée pour 2027
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/cedeao-reduction-budgets-institutionnels-25-pour-cent-2027/
+- **Thèmes** : Économie (économie, budget, CEDEAO)
+- **Résumé (extrait automatique)** : La Commission veut réorienter les économies vers des programmes destinés aux populations, alors que les arriérés du prélèvement communautaire avoisinent 873 millions de dollars....
+- **Statut** : [ ] à trier
+
+### Conseil de l’Entente : 3,51 milliards FCFA de budget pour 2027
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/conseil-entente-budget-2027-financement-arrieres/
+- **Thèmes** : Économie (budget, déficit, FCFA)
+- **Résumé (extrait automatique)** : Les cinq États membres sont appelés à régulariser leurs contributions. Les comptes de 2025 font ressortir un déficit de près de 100 millions de francs CFA....
+- **Statut** : [ ] à trier
+
+### Commerce extérieur: les exportations du Bénin vers la CEDEAO atteignent 16,8 milliards FCFA au 3e trimestre 2026
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/commerce-exterieur-les-exportations-du-benin-vers-la-cedeao-atteignent-168-milliards-fcfa-au-3e-trimestre-2026/
+- **Thèmes** : Économie (exportations, commerce, CEDEAO, FCFA) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Les échanges commerciaux du Bénin avec son espace communautaire affichent une dynamique ciblée au troisième trimestre 2026. Selon les données publiées le 3 décembre 2026 par l’Institut national de la statistique et de la démographie (INStaD), les exportations béninoises vers les ...
+- **Statut** : [ ] à trier
+
+### Assemblée nationale: le projet de budget 2027 examiné en plénière ce mardi
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/assemblee-nationale-le-projet-de-budget-2027-examine-en-pleniere-ce-mardi/
+- **Thèmes** : Économie (budget)
+- **Résumé (extrait automatique)** : Les députés béninois passent à l’étape décisive de l’examen budgétaire. La représentation nationale se réunit en séance plénière ce mardi 8 décembre 2026 pour étudier le projet de loi de finances, exercice 2027. Cette session s’ouvre au terme d’environ trois semaines de travaux a...
+- **Statut** : [ ] à trier
+
+### Togo : 1 730 tracteurs pour lancer un programme agricole de 105,75 milliards FCFA
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/togo-promai-1730-tracteurs-mecanisation-irrigation/
+- **Thèmes** : Économie (FCFA) ; Finance (BOAD)
+- **Résumé (extrait automatique)** : Lancé à Kara, le ProMAI vise à faciliter l'accès des exploitants aux équipements et à l'irrigation. La BOAD finance la quasi-totalité du coût annoncé....
+- **Statut** : [ ] à trier
+
