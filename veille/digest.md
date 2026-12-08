@@ -4373,3 +4373,271 @@ Les représentants d...
 - **Résumé (extrait automatique)** : Lancé à Kara, le ProMAI vise à faciliter l'accès des exploitants aux équipements et à l'irrigation. La BOAD finance la quasi-totalité du coût annoncé....
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-08
+
+### Zambie : Anzana Electric mandate Absa pour lever 80 millions de dollars dans l’hydroélectricité
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/08/zambie-anzana-electric-mandate-absa-pour-lever-80-millions-de-dollars-dans-lhydroelectricite/
+- **Thèmes** : Économie (dette)
+- **Résumé (extrait automatique)** : Anzana Electric Group a mandaté Absa Bank Limited pour structurer et garantir un financement par dette pouvant atteindre 80 millions de dollars, destiné au développement de la centrale hydroélectrique de Chimpili, d’une capacité de 27 MW, dans le nord de la Zambie. Le projet doit...
+- **Statut** : [ ] à trier
+
+### Afrique du sud : S&P relève les notes d’Eskom, mais souligne la persistance des risques financiers
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/08/afrique-du-sud-sp-releve-les-notes-deskom-mais-souligne-la-persistance-des-risques-financiers/
+- **Thèmes** : Économie (S&P) ; Finance (crédit)
+- **Résumé (extrait automatique)** : S&#38;P Global Ratings a relevé la note nationale à long terme d’Eskom de « zaA » à « zaA+ » et son profil de crédit autonome de « ccc » à « ccc+ », selon une annonce publiée le 3 décembre par l’électricien sud-africain. L’agence a maintenu à « B+ » ses notes mondiales à…...
+- **Statut** : [ ] à trier
+
+### Casablanca : WATEC prépare son entrée en Bourse avec une levée équivalente à  77,3 millions de dollars
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/08/casablanca-watec-prepare-son-entree-en-bourse-avec-une-levee-equivalente-a-773-millions-de-dollars/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : Le marché actions marocain s’apprête à accueillir un nouvel acteur de l’ingénierie hydraulique. WATEC S.A. a obtenu, le 7 décembre 2026, le visa de l’AMMC pour son prospectus d’introduction en Bourse, sous la référence VI/EM/036/2026, a déclaré le groupe lors d’une conférence à l...
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : COFINA mobilise 12 millions d’euros auprès de la Banque autrichienne de développement
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/08/cote-divoire-cofina-mobilise-12-millions-deuros-aupres-de-la-banque-autrichienne-de-developpement/
+- **Thèmes** : Économie (FCFA) ; Finance (banque)
+- **Résumé (extrait automatique)** : COFINA Côte d’Ivoire et la Banque autrichienne de développement (OeEB) ont signé à Vienne une convention de financement de 7,87 milliards de FCFA (12 millions d’euros), destinée à soutenir les micro, petites et moyennes entreprises (MPME) ivoiriennes. Annoncée le 8 décembre 2026,...
+- **Statut** : [ ] à trier
+
+### Zambie : vers un règlement du contentieux bancaire de 40 millions de dollars entre BONI et la Banque centrale
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/08/zambie-vers-un-reglement-du-contentieux-bancaire-de-40-millions-de-dollars-entre-boni-et-la-banque-centrale/
+- **Thèmes** : Finance (banque, bancaire)
+- **Résumé (extrait automatique)** : Après cinq années de différend, le contentieux opposant BONI aux autorités financières zambiennes au sujet de sa participation dans Investrust Bank pourrait connaître un dénouement amiable. Dans un communiqué diffusé le 5 décembre 2026, le cabinet international Amsterdam &#38; Pa...
+- **Statut** : [ ] à trier
+
+### Sénégal : le Salon de l’assurance 2026 veut accélérer l’indemnisation des sinistres automobiles
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/08/senegal-le-salon-de-lassurance-2026-veut-accelerer-lindemnisation-des-sinistres-automobiles/
+- **Thèmes** : Finance (assurance)
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Résumé (extrait automatique)** : ‎La deuxième édition du Salon de l&#8217;assurance s&#8217;est ouverte ce mardi 8 décembre 2026 à Dakar, autour du thème « Accélérer le règlement des sinistres automobiles : enjeux, leviers et perspectives ». Organisée sous l&#8217;égide de la Fédération sénégalaise des sociétés ...
+- **Statut** : [ ] à trier
+
+### Télécom : la RDC, berceau des grandes innovations africaines, et Airtel, son laboratoire d’innovation
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/08/telecom-la-rdc-berceau-des-grandes-innovations-africaines-et-airtel-son-laboratoire-dinnovation/
+- **Thèmes** : Finance climatique et durabilité (transition énergétique)
+- **Résumé (extrait automatique)** : Au-delà de son statut de « pays solution » pour la transition énergétique mondiale qu&#8217;elle se veut, grâce à ses ressources naturelles exceptionnelles, la République démocratique du Congo (RDC) peut également revendiquer un rôle de pionnier dans l’histoire des télécommunicat...
+- **Statut** : [ ] à trier
+
+### Nigeria : 9,6 milliards USD de transactions sur le National Payment Stack
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/08/nigeria-96-milliards-usd-de-transactions-sur-le-national-payment-stack/
+- **Thèmes** : Finance (paiement)
+- **Résumé (extrait automatique)** : Le National Payment Stack (NPS) du Nigeria a traité plus de 13 000 milliards de nairas (9,6 milliards USD) à travers 258 millions de transactions entre son lancement en juin 2025 et le 30 novembre 2026, selon le Nigeria Inter-Bank Settlement System (NIBSS). Cette activité s&#8217...
+- **Statut** : [ ] à trier
+
+### Égypte : la Banque centrale déploie la version 2.0 de son cadre de cybersécurité financière
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/08/egypte-la-banque-centrale-deploie-la-version-2-0-de-son-cadre-de-cybersecurite-financiere/
+- **Thèmes** : Finance (banque, bancaire) ; Data et IA (cybersécurité)
+- **Résumé (extrait automatique)** : La Banque centrale d&#8217;Égypte (BCE) a officiellement introduit, le dimanche 6 décembre, la deuxième mouture du cadre égyptien de cybersécurité financière (EG-FinCSF v2.0), conçue pour consolider la défense du secteur bancaire et financier contre les cybermenaces. Conformément...
+- **Statut** : [ ] à trier
+
+### Kenya : la Bourse de Nairobi accueille son premier ETF bancaire local
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/08/kenya-la-bourse-de-nairobi-accueille-son-premier-etf-bancaire-local/
+- **Thèmes** : Finance (banque, bancaire, bourse)
+- **Résumé (extrait automatique)** : Un fonds indiciel coté (ETF) regroupant des actions de banques kényanes a commencé à être négocié le 7 décembre à la Bourse de Nairobi (NSE). Domicilié au Kenya, le WSA Banking Index ETF réplique l&#8217;indice NSE Banking Sector et regroupe des participations dans 12 établisseme...
+- **Statut** : [ ] à trier
+
+### Nicolas Kazadi : « pourquoi l’État congolais renonce-t-il à ses recettes sur les superprofits miniers »
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/08/entretien-exclusif-avec-nicolas-kazadi-depute-national-et-ancien-ministre-des-finances-de-la-rdc/
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : À l’heure où la République démocratique du Congo fait face à d’importants besoins de financement, la mobilisation des recettes publiques constitue un enjeu majeur de souveraineté économique. Dans cet entretien accordé à Financial Afrik, Nicolas Kazadi, député national et ancien m...
+- **Statut** : [ ] à trier
+
+### BVMAC : en 2025, le Gabon concentre près de 80% des levées de fonds en CEMAC
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/08/bvmac-en-2025-le-gabon-concentre-pres-de-80-des-levees-de-fonds-en-cemac/
+- **Thèmes** : Économie (économique) ; Finance (marché financier)
+- **Résumé (extrait automatique)** : En 2025, avec 79,49% des fonds mobilisés sur le marché régional, le Gabon confirme son poids sur le marché financier de la Communauté économique et monétaire de l’Afrique centrale (CEMAC). L’information est contenue dans le rapport annuel de la Commission de surveillance du march...
+- **Statut** : [ ] à trier
+
+### Cameroun-SFI : environ 3,2 milliards USD d’engagements cumulés et de financements mobilisés à fin juin 2026
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/08/cameroun-sfi-environ-32-milliards-usd-dengagements-cumules-et-de-financements-mobilises-a-fin-juin-2026/
+- **Thèmes** : Économie (Banque mondiale, FCFA) ; Finance (banque)
+- **Résumé (extrait automatique)** : Dans son rapport annuel 2026, la Banque mondiale révèle que « les engagements nets cumulés de la Société financière internationale (SFI) et les financements mobilisés auprès d&#8217;autres investisseurs au Cameroun ont atteint 3,163 milliards USD, soit environ 1.821 milliards de ...
+- **Statut** : [ ] à trier
+
+### Private Equity : 7,9 milliards de dollars mobilisés pour les fonds africains, le Maroc dans la course aux capitaux
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/07/private-equity-79-milliards-de-dollars-mobilises-pour-les-fonds-africains-le-maroc-dans-la-course-aux-capitaux/
+- **Thèmes** : Finance (private equity) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Dans un travail de recensement transmis par Jeff Baehr, fondateur et CEO de Praxis Rock Advisors, 49 clôtures définitives de fonds dédiés à l’Afrique ont été identifiées entre janvier 2023 et le 4 décembre 2026. Les 47 véhicules dont la taille est publique représentent 7,87 milli...
+- **Statut** : [ ] à trier
+
+### Kintélé (Brazzaville): Congo Energy & Investment Forum 2027
+- **Source** : Financial Afrik, agenda
+- **Lien** : https://www.financialafrik.com/agenda/kintele-brazzaville-congo-energy-investment-forum-2027/
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Statut** : [ ] à trier
+
+### Johannesburg: Africa Capital Markets Forum (ACMF)
+- **Source** : Financial Afrik, agenda
+- **Lien** : https://www.financialafrik.com/agenda/johannesburg-africa-capital-markets-forum-acmf/
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Statut** : [ ] à trier
+
+### En Namibie, l’hydrogène vert au service de la transformation du minerai de fer
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0812-144213-en-namibie-l-hydrogene-vert-au-service-de-la-transformation-du-minerai-de-fer
+- **Thèmes** : Économie (commerce) ; Finance climatique et durabilité (énergies renouvelables)
+- **Résumé (extrait automatique)** : Le potentiel de l’Afrique en énergies renouvelables offre des perspectives pour l'industrie minière continentale. En Namibie, une première expérience suscite l’intérêt de groupes internationaux.
+En Namibie, le projet Oshivela de l’entreprise allemande HyIron illustre les première...
+- **Statut** : [ ] à trier
+
+### Télécoms : Sonatel cible le marché gambien à travers l'opérateur local Comium
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0812-144208-telecoms-sonatel-cible-le-marche-gambien-a-travers-loperateur-local-comium
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : L'accès aux services numériques progresse en Afrique, mais reste inégalement réparti entre les populations et les territoires. Cette situation offre aux fournisseurs de services télécoms des possibilités d'expansion sur des marchés encore insuffisamment desservis.
+Le Groupe Sonat...
+- **Statut** : [ ] à trier
+
+### L’EAC accélère son marché numérique unique avec un appui européen de 30,3 millions $
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0812-144206-l-eac-accelere-son-marche-numerique-unique-avec-un-appui-europeen-de-30-3-millions
+- **Thèmes** : Data et IA (intelligence artificielle, IA, transformation numérique, numérique)
+- **Résumé (extrait automatique)** : La Communauté de l’Afrique de l’Est entend harmoniser les écosystèmes numériques de ses États membres et faciliter les échanges régionaux. Cette ambition passe notamment par le développement des services en ligne et de l’intelligence artificielle, mais suppose aussi de renforcer ...
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire, Ghana, Togo, Cameroun : la raffinerie Dangote étend son emprise sur le marché pétrolier africain
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0812-144205-cote-d-ivoire-ghana-togo-cameroun-la-raffinerie-dangote-etend-son-emprise-sur-le-marche-petrolier-africain
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : Près de trois ans après sa mise en service, le complexe pétrolier nigérian tourne à plein régime et accroît ses livraisons aux marchés africains. Cette montée en puissance redessine progressivement les circuits d’approvisionnement en produits pétroliers en Afrique de l’Ouest, où ...
+- **Statut** : [ ] à trier
+
+### Burkina Faso : les retards du PACTDIGITAL conduisent à revoir les priorités
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0812-144201-burkina-faso-les-retards-du-pactdigital-conduisent-a-revoir-les-priorites
+- **Thèmes** : Économie (Banque mondiale) ; Finance (banque)
+- **Résumé (extrait automatique)** : Approuvé en janvier 2024, le Projet d'accélération de la transformation digitale du Burkina Faso (PACTDIGITAL) peine à atteindre le rythme d'exécution attendu. À l'issue de la cinquième mission de supervision, la Banque mondiale et les autorités burkinabè ont examiné les difficul...
+- **Statut** : [ ] à trier
+
+### Jeux vidéo : l’IA au cœur des ambitions de l'Algérie pour un marché mondial de 200 milliards USD
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0812-144200-jeux-video-l-ia-au-c-ur-des-ambitions-de-lalgerie-pour-un-marche-mondial-de-200-milliards-usd
+- **Thèmes** : Économie (économique) ; Data et IA (intelligence artificielle, IA)
+- **Résumé (extrait automatique)** : Le jeu vidéo s'impose comme une industrie mondiale en pleine expansion. En Afrique, plusieurs pays cherchent à développer leurs propres écosystèmes pour tirer parti des opportunités économiques de ce marché.
+Les autorités algériennes poursuivent leurs efforts en faveur du dévelop...
+- **Statut** : [ ] à trier
+
+### Nigeria : l’excédent commercial recule de 24 % à 7 milliards $ au troisième trimestre 2026
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0812-144194-nigeria-l-excedent-commercial-recule-de-24-a-7-milliards-au-troisieme-trimestre-2026
+- **Thèmes** : Économie (croissance, PIB, exportations)
+- **Résumé (extrait automatique)** : Malgré une progression limitée des exportations, le Nigeria a vu son excédent commercial diminuer au troisième trimestre 2026, sous l’effet d’une hausse plus marquée des importations. Sur la période, la croissance du PIB réel s’est établie à 4,99&nbsp;%, tandis que les réserves d...
+- **Statut** : [ ] à trier
+
+### Guinée-Bissau : la dette publique attendue sous le seuil de 70 % du PIB d’ici à 2029 (FMI)
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0812-144193-guinee-bissau-la-dette-publique-attendue-sous-le-seuil-de-70-du-pib-d-ici-a-2029-fmi
+- **Thèmes** : Économie (économique, PIB, dette, FMI, UEMOA)
+- **Résumé (extrait automatique)** : Après avoir atteint 82,4&nbsp;% du PIB en 2024, l’endettement de la Guinée-Bissau devrait refluer progressivement, sous l’effet de l’assainissement budgétaire et d’une gestion plus prudente de la dette, selon les projections du FMI.
+La dette publique de la Guinée-Bissau devrait p...
+- **Statut** : [ ] à trier
+
+### Face à l’essor de l’IA, l’Afrique veut préserver la dimension humaine de l’éducation
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/0812-144192-face-a-l-essor-de-l-ia-l-afrique-veut-preserver-la-dimension-humaine-de-l-education
+- **Thèmes** : Data et IA (intelligence artificielle, IA, numérique)
+- **Résumé (extrait automatique)** : Entre pénurie d’enseignants, faibles acquis scolaires et inégalités d’accès aux outils numériques, les systèmes éducatifs africains doivent moderniser leurs pratiques sans sacrifier la qualité de l’encadrement et l’accompagnement humain des élèves.
+L’Association pour le développe...
+- **Statut** : [ ] à trier
+
+### Nigeria : Abuja cherche en Égypte des moyens de stimuler sa consommation de gaz
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0812-144191-nigeria-abuja-cherche-en-egypte-des-moyens-de-stimuler-sa-consommation-de-gaz
+- **Thèmes** : Économie (économie)
+- **Résumé (extrait automatique)** : Au Nigeria, le développement du marché intérieur du gaz naturel nécessite d’importants investissements dans les infrastructures. Les autorités cherchent parallèlement à diversifier les usages de cette ressource dans l’économie nationale.
+Le Nigeria s’intéresse à l’expérience égyp...
+- **Statut** : [ ] à trier
+
+### Dette publique : le Niger lève 144,6 millions $ grâce à ses investisseurs locaux
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0812-144186-dette-publique-le-niger-leve-144-6-millions-grace-a-ses-investisseurs-locaux
+- **Thèmes** : Économie (dette, UMOA, FCFA, marché des titres publics)
+- **Résumé (extrait automatique)** : Le Trésor nigérien a obtenu des conditions de financement nettement plus favorables que lors de ses dernières sorties sur le marché régional. La concentration des souscriptions auprès d’un nombre restreint d’intermédiaires locaux invite toutefois à relativiser cette performance.
+...
+- **Statut** : [ ] à trier
+
+### Anémie par carence en fer : un coût de 336 milliards $ pour l'économie mondiale, l'Afrique en première ligne
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/reflexion/0812-144183-anemie-par-carence-en-fer-un-cout-de-336-milliards-pour-leconomie-mondiale-lafrique-en-premiere-ligne
+- **Thèmes** : Économie (économie, économique) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Une étude commandée par Danone au cabinet Capital Economics estime à 336,1 milliards de dollars les pertes économiques dues à l'anémie par carence en fer en 2025. Ce chiffre rejoint les estimations d'institutions internationales. L'Afrique, région la plus touchée, risque de perdr...
+- **Statut** : [ ] à trier
+
+### CAF 2026 / Babel Balsomi (Harcker éthique) : « Les cybercriminels ont une longueur d’avance »
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/caf-2026-babel-balsomi-harcker-ethique-les-cybercriminels-ont-une-longueur-davance/
+- **Thèmes** : Data et IA (IA, cybersécurité, machine learning)
+- **Résumé (extrait automatique)** : Babel Balsomi est hacker éthique et ingénieure en machine learning. Elle est CEO de Hiero Digital, entreprise spécialisée en cybersécurité offensive, en threat intelligence et réponse aux incidents. Dans cette interview réalisée lors du Cyber Africa Forum 2026 à Cotonou, elle lèv...
+- **Statut** : [ ] à trier
+
+### Cybersécurité : L’UMOA impose des RSSI aux banques et établissements financiers après une cyberattaque au Ghana
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/cybersecurite-lumoa-impose-des-rssi-aux-banques-et-etablissements-financiers-apres-une-cyberattaque-au-ghana/
+- **Thèmes** : Économie (UMOA) ; Finance (banque, bancaire, Commission bancaire) ; Data et IA (cybersécurité)
+- **Résumé (extrait automatique)** : Les établissements financiers de l’Union monétaire ouest-africaine (UMOA) devront se doter d’une direction de la cybersécurité indépendante et signaler toute attaque majeure en moins de 10 heures dès le 1er janvier 2027. La Commission bancaire de l’UMOA a adopté une réforme le 1e...
+- **Statut** : [ ] à trier
+
+### Finances publiques: l’Assemblée nationale adopte à l’unanimité le budget 2027 équilibré à 4 757,029 milliards de FCFA
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/finances-publiques-lassemblee-nationale-adopte-a-lunanimite-le-budget-2027-equilibre-a-4-757029-milliards-de-fcfa/
+- **Thèmes** : Économie (budget, FCFA)
+- **Résumé (extrait automatique)** : Le premier exercice budgétaire pleinement porté par l’administration du président Romuald Wadagni franchit avec succès l’étape parlementaire. Réunis en séance plénière ce mardi 8 décembre 2026, les députés ont voté à l’unanimité des membres présents et représentés la loi de finan...
+- **Statut** : [ ] à trier
+
+### Coton au Bénin : les cours mondiaux remontent, le prix au producteur reste fixé à 300 FCFA
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-coton-cours-mondiaux-prix-producteur-2026/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : La fibre de coton cotée à New York a gagné 27,6 % sur un an en octobre. La rémunération des exploitants béninois obéit à un prix de campagne homologué et à une prime conditionnelle....
+- **Statut** : [ ] à trier
+
+### Bénin : les députés examinent un projet de budget de 4 757 milliards de FCFA
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/budget-2027-lassemblee-nationale-appelee-ce-mardi-a-autoriser-la-mobilisation-de-4-757-milliards-de-fcfa-pour-le-programme-du-gouvernement-wadagni/
+- **Thèmes** : Économie (budget, FCFA)
+- **Résumé (extrait automatique)** : L’Assemblée nationale examine le 8 décembre le projet de loi de finances 2027. Le total annoncé inclut les opérations de trésorerie....
+- **Statut** : [ ] à trier
+
+### Bénin : les AME attendus mercredi à la Bourse du travail pour éclaircir leur recrutement
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-ame-rencontre-syndicats-bourse-travail-9-decembre-2026/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : Trois centrales syndicales convient les aspirants à une séance d’information à Cotonou le 9 décembre, à partir de 14 heures....
+- **Statut** : [ ] à trier
+
+### Nigeria : grâce à Dangote, les exportations de kérosène rapportent plus du double en un an
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/nigeria-grace-a-dangote-les-exportations-de-kerosene-rapportent-plus-du-double-en-un-an/
+- **Thèmes** : Économie (exportations) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Le Nigeria a plus que doublé ses recettes d&#8217;exportation de kérosène en un an. Elles atteignent 2,62 billions de nairas, soit environ 1,93 milliard de dollars, au troisième trimestre 2026, contre 1,2 billion à la même période de 2025, d&#8217;après les données du Bureau nati...
+- **Statut** : [ ] à trier
+
+### Ghana : les exportations d’électricité en Afrique de l’Ouest chutent de 89 %, le Bénin concerné
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/ghana-les-exportations-delectricite-en-afrique-de-louest-chutent-de-89-le-benin-concerne/
+- **Thèmes** : Économie (exportations)
+- **Résumé (extrait automatique)** : Le Ghana a réduit les volumes d’électricité programmés pour ses pays voisins aux heures de forte consommation. D’après les projections du ministère ghanéen de l’Énergie pour le 2 décembre 2026, les livraisons programmées aux pays voisins pendant les heures de pointe sont passées ...
+- **Statut** : [ ] à trier
+
+### Burkina Faso : l'orpaillage artisanal a généré plus de 1300 milliards FCFA en 2025
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/burkina-faso-lorpaillage-artisanal-a-genere-plus-de-1300-milliards-fcfa-en-2025/
+- **Thèmes** : Économie (économie, FCFA) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Au Burkina Faso, l&#8217;exploitation artisanale de l&#8217;or occupe une place de plus en plus importante dans l&#8217;économie nationale. D’après les données de l&#8217;Institut national de la statistique et de la démographie (INSD), en 2025, l’exploitation artisanale de l’or a...
+- **Statut** : [ ] à trier
+
