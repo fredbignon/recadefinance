@@ -175,6 +175,8 @@ th.num, td.num{text-align:right; padding-right:0;}
 .article-body{font-family:var(--serif); font-size:1.2rem; line-height:1.7; margin-top:28px;}
 .article-body h2{font-size:1.55rem; margin:2em 0 0.6em;}
 .article-body p{margin:0 0 1.2em;}
+/* Textes de lecture justifiés, avec césure française pour éviter les grands blancs. */
+.article-body p, .article-body li, .wrap.etroit > p{text-align:justify; hyphens:auto; -webkit-hyphens:auto;}
 
 /* À propos */
 .citation{font-family:var(--serif); font-style:italic; font-size:1.25rem; line-height:1.6;}
