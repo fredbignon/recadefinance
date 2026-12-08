@@ -22,6 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 POSTS_DIR = os.path.join(ROOT, "posts")
 ACTUALITES_DIR = os.path.join(ROOT, "actualites")
 MINUTE_ECO_DIR = os.path.join(ROOT, "minute-eco")
+RECADE_EXPLIQUE_DIR = os.path.join(ROOT, "recade-explique")
 INSTANT_IA_DIR = os.path.join(ROOT, "instant-ia")
 EVENEMENTS_DIR = os.path.join(ROOT, "evenements")
 DOCS_DIR = os.path.join(ROOT, "docs")
@@ -169,6 +170,7 @@ FOOTER_HTML = """
         <a href="{root}analyses.html">Analyses</a>
         <a href="{root}actualites.html">Actualités</a>
         <a href="{root}evenements.html">Événements</a>
+        <a href="{root}recade-explique.html">La Récade explique</a>
         <a href="{root}minute-eco.html">La Minute Éco</a>
         <a href="{root}instant-ia.html">L'Instant IA</a>{footer_tribune}
         <a href="{root}assistant-umoa.html">Assistant UMOA</a>
@@ -205,6 +207,7 @@ HEADER_HTML = """
       <a href="{root}analyses.html">Analyses</a>
       <a href="{root}actualites.html">Actualités</a>
       <a href="{root}evenements.html">Événements</a>
+      <a href="{root}recade-explique.html">La Récade explique</a>
       <a href="{root}minute-eco.html">La Minute Éco</a>
       <a href="{root}instant-ia.html">L'Instant IA</a>{nav_tribune}
       <a href="{root}a-propos.html">À propos</a>
@@ -367,6 +370,21 @@ def render_tribune_section():
 </section>"""
 
 
+ACCUEIL_AGENDA_SCRIPT = """
+<script>
+(function() {
+  var bande = document.getElementById('evenements');
+  if (!bande) { return; }
+  var auj = new Date().toISOString().slice(0, 10);
+  Array.prototype.slice.call(bande.querySelectorAll('li[data-fin]')).forEach(function(li) {
+    if (li.getAttribute('data-fin') < auj) { li.parentNode.removeChild(li); }
+  });
+  if (!bande.querySelector('li[data-fin]')) { bande.hidden = true; }
+})();
+</script>
+"""
+
+
 def render_homepage(posts, actualites=(), evenements=()):
     featured_project = next((p for p in posts if p.get("featured")), None)
     remaining = [p for p in posts if p is not featured_project]
@@ -385,7 +403,7 @@ def render_homepage(posts, actualites=(), evenements=()):
     </ul>
     <p><a href="evenements.html" class="lien">Tous les événements</a></p>
   </div>
-</section>"""
+</section>""" + ACCUEIL_AGENDA_SCRIPT
     bande_actus = ""
     if actualites:
         grille_actus = render_grille(list(actualites)[:3], lambda a: f"actualites/{a['slug']}.html", lambda a: "Actualité")
@@ -599,7 +617,7 @@ def render_article(post):
     return html
 
 
-def render_video_embed(video_url):
+def render_video_embed(video_url, poster="", vertical=False):
     """Accepte soit un lien YouTube, soit un chemin vers un fichier vidéo
     local (mp4) placé dans /assets."""
     if not video_url:
@@ -618,8 +636,8 @@ def render_video_embed(video_url):
                   allowfullscreen></iframe>
         </div>"""
     return f"""
-        <div class="video-embed-wrapper">
-          <video src="{video_url}" controls></video>
+        <div class="video-embed-wrapper{' video-vertical' if vertical else ''}">
+          <video src="{video_url}"{f' poster="{poster}"' if poster else ''} controls preload="metadata" playsinline></video>
         </div>"""
 
 
@@ -632,13 +650,18 @@ def render_contributor_item(item, root=""):
         byline_html = f'<p class="byline"><strong>{author_name}</strong>{titre}</p>'
 
     video_url = item.get("video_url", "")
-    video_html = render_video_embed(f"{root}{video_url}" if video_url and not video_url.startswith("http") else video_url)
+    poster = item.get("poster", "")
+    video_html = render_video_embed(f"{root}{video_url}" if video_url and not video_url.startswith("http") else video_url,
+                                    f"{root}{poster}" if poster else "", item.get("video_vertical", False))
+    image_html = (f'<img class="billet-image" src="{root}{item["image"]}" alt="{_e(item.get("image_alt", ""))}" loading="lazy">'
+                  if item.get("image") else "")
 
     return f"""
-      <article class="actu-item">
+      <article class="actu-item" id="{item['slug']}">
         <p class="meta">{date_fr(item['date'], with_day=True)}</p>
         <h3>{item['title']}</h3>
         {video_html}
+        {image_html}
         <div class="actu-body">{item['html_body']}</div>
         {byline_html}
       </article>"""
@@ -1151,7 +1174,7 @@ def render_pilote_page():
 # ---------------------------------------------------------------------------
 
 def render_sitemap(posts, actualites=(), evenements=()):
-    urls = ["", "assistant-umoa.html", "a-propos.html", "analyses.html", "actualites.html", "evenements.html", "minute-eco.html", "instant-ia.html"]
+    urls = ["", "assistant-umoa.html", "a-propos.html", "analyses.html", "actualites.html", "evenements.html", "recade-explique.html", "minute-eco.html", "instant-ia.html"]
     urls += [f"articles/{p['slug']}.html" for p in posts]
     urls += [f"actualites/{a['slug']}.html" for a in actualites]
     urls += [f"evenements/{e['slug']}.html" for e in evenements]
@@ -1201,6 +1224,8 @@ def main():
     print(f"{len(evenements)} événement(s) trouvé(s) dans /evenements")
     minute_eco = load_markdown_folder(MINUTE_ECO_DIR)
     print(f"{len(minute_eco)} billet(s) trouvé(s) dans /minute-eco")
+    recade_explique = load_markdown_folder(RECADE_EXPLIQUE_DIR)
+    print(f"{len(recade_explique)} épisode(s) trouvé(s) dans /recade-explique")
     instant_ia = load_markdown_folder(INSTANT_IA_DIR)
     print(f"{len(instant_ia)} billet(s) trouvé(s) dans /instant-ia")
 
@@ -1212,6 +1237,11 @@ def main():
     ecrire("a-propos.html", render_about())
     ecrire("abonnement-confirme.html", render_abonnement_confirme())
     ecrire("assistant-umoa.html", render_pilote_page())
+    ecrire("recade-explique.html", render_contributor_page(
+        recade_explique, "La Récade explique",
+        "Chaque mercredi, une question économique ou financière expliquée simplement, en vidéo.",
+        "La Récade explique : la série vidéo de Récade Finance.",
+    ))
     ecrire("minute-eco.html", render_contributor_page(
         minute_eco, "La Minute Éco",
         "Une notion économique souvent technique, expliquée simplement en quelques minutes, à l'écrit ou en vidéo.",

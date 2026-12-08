@@ -10,6 +10,8 @@ on:
       - "posts/**"
       - "actualites/**"
       - "minute-eco/**"
+      - "recade-explique/**"
+      - "evenements/**"
       - "instant-ia/**"
       - "assets/**"
       - "scripts/build.py"
