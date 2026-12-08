@@ -24,6 +24,8 @@ author_name: ""          # optionnel — laisse vide si c'est toi qui écris
 author_title: ""         # optionnel
 video_url: ""            # optionnel — lien YouTube, ou chemin vers un .mp4 dans /assets
 excerpt: "Une phrase d'accroche."
+visuel: "Mot ou chiffre"                                  # couverture de la tuile
+visuel_legende: "Quelques mots"                           # sous le visuel
 ---
 
 Le texte du billet, en Markdown, 2-4 paragraphes maximum — c'est une

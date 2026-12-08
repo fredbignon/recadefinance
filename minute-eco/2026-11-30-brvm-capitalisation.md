@@ -1,6 +1,8 @@
 ---
 title: "La Bourse régionale redescend : 17 778 milliards de FCFA"
 date: 2026-11-30
+visuel: "17 778"
+visuel_legende: "milliards de FCFA, capitalisation des actions de la BRVM"
 excerpt: "La capitalisation des actions de la BRVM a reculé d'environ 15 % depuis fin octobre."
 image: "assets/minute-eco/brvm-capitalisation-2026-11-30.png"
 image_alt: "Courbe de la capitalisation des actions de la BRVM : 13 331 milliards de FCFA fin 2025, 20 036 le 20 août, environ 20 970 fin octobre, 17 778 le 27 novembre 2026."

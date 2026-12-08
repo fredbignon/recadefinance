@@ -1,0 +1,31 @@
+# ============================================================
+# Récade Finance : programme de la semaine (bandeau en tête de l'accueil)
+# ============================================================
+# Un bloc par semaine, repéré par la date de son LUNDI (debut).
+# Le visiteur voit le bloc de la semaine en cours. Le dimanche, il voit déjà
+# la semaine suivante si elle est saisie. Sans bloc pour la semaine, le
+# bandeau disparaît. On peut donc préparer plusieurs semaines à l'avance
+# et laisser les anciennes en place.
+#
+# Pour chaque rendez-vous :
+#   jour     : lundi, mardi, mercredi, jeudi, vendredi, samedi ou dimanche
+#   rubrique : La Minute Éco, La Récade explique, Décryptage...
+#   titre    : le sujet annoncé
+#   lien     : à ajouter une fois le contenu en ligne (ex. actualites/mon-article.html
+#              ou recade-explique/mon-episode.html)
+#
+# Après modification : le site se reconstruit seul au moment du push.
+
+semaines:
+  - debut: 2026-12-07
+    rendez_vous:
+      - jour: lundi
+        rubrique: "Décryptage"
+        titre: "Ce qui change pour les banques de l'UEMOA au 1er janvier 2027"
+        lien: "actualites/banques-uemoa-cybersecurite-amendes.html"
+      - jour: mercredi
+        rubrique: "La Récade explique"
+        titre: "À quoi sert le taux directeur ?"
+      - jour: vendredi
+        rubrique: "Surprise"
+        titre: "Un sujet à découvrir"

@@ -9,6 +9,8 @@ Fichier : `AAAA-MM-JJ-titre-court.md` dans ce dossier.
 title: "La question de l'épisode"
 date: 2026-12-09
 excerpt: "Une phrase d'accroche."
+visuel: "Mot ou chiffre"                                  # couverture de la tuile
+visuel_legende: "Quelques mots"                           # sous le visuel
 video_url: "assets/video/recade-explique-epN-sujet.mp4"
 poster: "assets/video/recade-explique-epN-sujet.jpg"   # image affichée avant lecture
 video_vertical: true                                    # vidéo au format Reel

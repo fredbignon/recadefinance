@@ -16,7 +16,7 @@ import yaml
 import markdown
 import shutil
 import html as html_lib
-from datetime import datetime
+from datetime import datetime, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 POSTS_DIR = os.path.join(ROOT, "posts")
@@ -28,6 +28,7 @@ EVENEMENTS_DIR = os.path.join(ROOT, "evenements")
 DOCS_DIR = os.path.join(ROOT, "docs")
 CONTENT_FILE = os.path.join(ROOT, "content", "site_content.yaml")
 BRVM_FILE = os.path.join(ROOT, "content", "marche_brvm.yaml")
+AGENDA_SEMAINE_FILE = os.path.join(ROOT, "content", "agenda_semaine.yaml")
 SITE_TITLE = "Récade Finance"
 SITE_TAGLINE = "Finance, économie et IA : un regard africain"
 SITE_URL = "https://recade-finance.com"
@@ -370,16 +371,105 @@ def render_tribune_section():
 </section>"""
 
 
+# ---------------------------------------------------------------------------
+# Programme de la semaine (content/agenda_semaine.yaml)
+# ---------------------------------------------------------------------------
+
+JOURS_SEMAINE = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
+
+SEMAINE_SCRIPT = """
+<script>
+(function() {
+  var bande = document.getElementById('semaine');
+  if (!bande) { return; }
+  function iso(d) {
+    return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  }
+  function plus(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
+  var auj = new Date();
+  var blocs = Array.prototype.slice.call(bande.querySelectorAll('[data-debut]'));
+  function bloc(lundi) {
+    return blocs.filter(function(b) { return b.getAttribute('data-debut') === iso(lundi); })[0];
+  }
+  var choisi = (auj.getDay() === 0 && bloc(plus(auj, 1))) || bloc(plus(auj, -((auj.getDay() + 6) % 7)));
+  blocs.forEach(function(b) { b.hidden = b !== choisi; });
+  bande.hidden = !choisi;
+  if (!choisi) { return; }
+  var jour = choisi.querySelector('[data-date="' + iso(auj) + '"]');
+  if (jour) {
+    jour.classList.add('aujourdhui');
+    jour.querySelector('.semaine-jour').appendChild(document.createTextNode(", aujourd'hui"));
+  }
+})();
+</script>
+"""
+
+
+def render_semaine():
+    """Bandeau du programme de la semaine. Toutes les semaines récentes et à venir sont
+    écrites dans la page : le navigateur affiche celle qui correspond à sa date."""
+    if not os.path.exists(AGENDA_SEMAINE_FILE):
+        return ""
+    with open(AGENDA_SEMAINE_FILE, encoding="utf-8") as f:
+        donnees = yaml.safe_load(f) or {}
+    aujourdhui = datetime.now().date()
+    lundi_courant = aujourdhui - timedelta(days=aujourdhui.weekday())
+    blocs = ""
+    visible = False
+    for semaine in sorted(donnees.get("semaines") or [], key=lambda s: _en_date(s["debut"])):
+        debut = _en_date(semaine["debut"])
+        debut -= timedelta(days=debut.weekday())
+        if debut < lundi_courant:
+            continue
+        fin = debut + timedelta(days=6)
+        lignes = ""
+        for rdv in semaine.get("rendez_vous") or []:
+            rang = JOURS_SEMAINE.index(str(rdv["jour"]).strip().lower())
+            jour = debut + timedelta(days=rang)
+            titre = _e(rdv["titre"])
+            if rdv.get("lien"):
+                titre = f'<a href="{_e(rdv["lien"])}">{titre}</a>'
+            lignes += f"""
+        <li data-date="{jour.isoformat()}">
+          <p class="semaine-jour">{JOURS_SEMAINE[rang].capitalize()} {jour.day}</p>
+          <p class="semaine-rubrique">{_e(rdv.get('rubrique', ''))}</p>
+          <h3>{titre}</h3>
+        </li>"""
+        cache = "" if debut == lundi_courant else " hidden"
+        visible = visible or not cache
+        debut_texte = str(debut.day) if debut.month == fin.month else f"{debut.day} {MOIS_FR[debut.month - 1]}"
+        blocs += f"""
+    <div data-debut="{debut.isoformat()}"{cache}>
+      <p class="semaine-periode">Du {debut_texte} au {date_fr(fin, with_day=True)}</p>
+      <h2>Votre semaine avec Récade Finance</h2>
+      <ol class="semaine-jours">{lignes}
+      </ol>
+    </div>"""
+    if not blocs:
+        return ""
+    return f"""
+<section class="semaine" id="semaine"{'' if visible else ' hidden'}>
+  <div class="wrap">{blocs}
+  </div>
+</section>""" + SEMAINE_SCRIPT
+
+
 ACCUEIL_AGENDA_SCRIPT = """
 <script>
 (function() {
-  var bande = document.getElementById('evenements');
-  if (!bande) { return; }
-  var auj = new Date().toISOString().slice(0, 10);
-  Array.prototype.slice.call(bande.querySelectorAll('li[data-fin]')).forEach(function(li) {
-    if (li.getAttribute('data-fin') < auj) { li.parentNode.removeChild(li); }
+  var liste = document.querySelector('#evenements .agenda');
+  if (!liste) { return; }
+  var d = new Date();
+  var auj = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  var lignes = Array.prototype.slice.call(liste.querySelectorAll('li[data-fin]'));
+  lignes.forEach(function(li) {
+    if (li.getAttribute('data-fin') >= auj || li.classList.contains('passe')) { return; }
+    li.classList.add('passe');
+    li.querySelector('.ev-date').insertAdjacentHTML('beforeend', '<span class="ev-passe">Passé</span>');
   });
-  if (!bande.querySelector('li[data-fin]')) { bande.hidden = true; }
+  lignes.filter(function(li) { return li.classList.contains('passe'); })
+    .sort(function(a, b) { return b.getAttribute('data-fin').localeCompare(a.getAttribute('data-fin')); })
+    .forEach(function(li) { liste.appendChild(li); });
 })();
 </script>
 """
@@ -392,13 +482,17 @@ def render_homepage(posts, actualites=(), evenements=()):
     grille_html = render_grille(dernieres, lambda p: f"articles/{p['slug']}.html", etiquette_analyse)
     toutes_html = '<p><a href="analyses.html" class="lien">Toutes les analyses</a></p>' if len(remaining) > 6 else ""
     bande_events = ""
-    prochains = [e for e in evenements if e["date_fin"] >= datetime.now().date()][:3]
-    if prochains:
-        lignes_ev = "".join(render_evenement_ligne(e) for e in prochains)
+    # À venir d'abord, puis l'historique du plus récent au plus ancien.
+    aujourdhui = datetime.now().date()
+    avenir = [e for e in evenements if e["date_fin"] >= aujourdhui]
+    passes = [e for e in evenements if e["date_fin"] < aujourdhui][::-1]
+    a_montrer = (avenir + passes)[:4]
+    if a_montrer:
+        lignes_ev = "".join(render_evenement_ligne(e, passe=e["date_fin"] < aujourdhui) for e in a_montrer)
         bande_events = f"""
 <section class="section" id="evenements">
   <div class="wrap">
-    <h2>Prochains événements</h2>
+    <h2>Événements</h2>
     <ul class="agenda">{lignes_ev}
     </ul>
     <p><a href="evenements.html" class="lien">Tous les événements</a></p>
@@ -433,6 +527,7 @@ def render_homepage(posts, actualites=(), evenements=()):
         root="",
     )
     html += render_header("")
+    html += render_semaine()
     h = CONTENT["hero"]
     n = CONTENT["newsletter"]
     html += f"""
@@ -641,49 +736,60 @@ def render_video_embed(video_url, poster="", vertical=False):
         </div>"""
 
 
-def render_contributor_item(item, root=""):
-    author_name = item.get("author_name", "")
-    author_title = item.get("author_title", "")
-    byline_html = ""
-    if author_name:
-        titre = f", {author_title}" if author_title else ""
-        byline_html = f'<p class="byline"><strong>{author_name}</strong>{titre}</p>'
+def render_billet_page(item, dossier, rubrique):
+    """Page d'une publication de La Récade explique, La Minute Éco ou L'Instant IA."""
+    html = HEAD.format(title=titre_page(item["title"]), description=_e(accroche_de(item)), root="../")
+    html += render_header("../")
 
     video_url = item.get("video_url", "")
     poster = item.get("poster", "")
-    video_html = render_video_embed(f"{root}{video_url}" if video_url and not video_url.startswith("http") else video_url,
-                                    f"{root}{poster}" if poster else "", item.get("video_vertical", False))
-    image_html = (f'<img class="billet-image" src="{root}{item["image"]}" alt="{_e(item.get("image_alt", ""))}" loading="lazy">'
+    if video_url and not video_url.startswith("http"):
+        video_url = f"../{video_url}"
+    video_html = render_video_embed(video_url, f"../{poster}" if poster else "", item.get("video_vertical", False))
+    image_html = (f'<img class="billet-image" src="../{item["image"]}" alt="{_e(item.get("image_alt", ""))}">'
                   if item.get("image") else "")
 
-    return f"""
-      <article class="actu-item" id="{item['slug']}">
-        <p class="meta">{date_fr(item['date'], with_day=True)}</p>
-        <h3>{item['title']}</h3>
-        {video_html}
-        {image_html}
-        <div class="actu-body">{item['html_body']}</div>
-        {byline_html}
-      </article>"""
+    byline_html = ""
+    if item.get("author_name"):
+        titre = f", {item['author_title']}" if item.get("author_title") else ""
+        byline_html = f'<p class="byline"><strong>{item["author_name"]}</strong>{titre}</p>'
+
+    html += f"""
+<article class="section article-single" style="border-top:0;">
+  <div class="wrap etroit">
+    <p class="meta article-meta"><a href="../{dossier}.html" class="retour">Retour à {rubrique}</a></p>
+    <p class="meta article-meta">{rubrique}, {date_fr(item['date'], with_day=True)}</p>
+    <h1>{item['title']}</h1>
+    {video_html}
+    {image_html}
+    <div class="article-body">
+      {item['html_body']}
+    </div>
+    {byline_html}
+  </div>
+</article>
+"""
+    html += render_footer(root="../")
+    return html
 
 
-def render_contributor_page(items, page_title, intro_text, description):
+def render_rubrique_page(items, dossier, page_title, intro_text, description):
+    """Même grille de tuiles que les actualités et les analyses. Quand un billet a un
+    visuel typographique, son image reste réservée à sa page."""
     html = HEAD.format(title=titre_page(page_title), description=description, root="")
     html += render_header("")
-    items_html = "\n".join(render_contributor_item(i) for i in items) if items else \
-        '<p class="vide">Aucun billet publié pour le moment. Le premier arrive bientôt.</p>'
+    tuiles = [dict(i, image=None) if i.get("visuel") else i for i in items]
+    corps = render_grille(tuiles, lambda i: f"{dossier}/{i['slug']}.html", lambda i: page_title) if items else         '<p class="vide">Aucun billet publié pour le moment. Le premier arrive bientôt.</p>'
     html += f"""
 <section class="page-titre">
-  <div class="wrap etroit">
+  <div class="wrap">
     <h1>{page_title}</h1>
     <p class="page-intro">{intro_text}</p>
   </div>
 </section>
 <section class="section" style="border-top:0; padding-top:24px;">
-  <div class="wrap etroit">
-    <div class="actu-list">
-      {items_html}
-    </div>
+  <div class="wrap">
+    {corps}
   </div>
 </section>
 """
@@ -766,14 +872,14 @@ def lieu_evenement(ev, complet=False):
     return texte
 
 
-def render_evenement_ligne(ev, root=""):
+def render_evenement_ligne(ev, root="", passe=False):
     lien = f"{root}evenements/{ev['slug']}.html"
     themes = ", ".join(ev.get("themes", []))
     themes_html = f'<p class="meta">{themes}</p>' if themes else ""
     a_confirmer = ' <span class="ev-statut">à confirmer</span>' if ev.get("statut") == "à confirmer" else ""
     return f"""
-      <li class="evenement" data-fin="{ev['date_fin'].isoformat()}">
-        <p class="ev-date">{plage_dates(ev['date'], ev['date_fin'])}</p>
+      <li class="evenement{' passe' if passe else ''}" data-fin="{ev['date_fin'].isoformat()}">
+        <p class="ev-date">{plage_dates(ev['date'], ev['date_fin'])}{'<span class="ev-passe">Passé</span>' if passe else ''}</p>
         <div class="ev-corps">
           <h3><a href="{lien}">{ev['title']}</a>{a_confirmer}</h3>
           <p class="meta">{lieu_evenement(ev, complet=True)}</p>
@@ -1173,11 +1279,12 @@ def render_pilote_page():
 # Écriture des fichiers
 # ---------------------------------------------------------------------------
 
-def render_sitemap(posts, actualites=(), evenements=()):
+def render_sitemap(posts, actualites=(), evenements=(), billets=()):
     urls = ["", "assistant-umoa.html", "a-propos.html", "analyses.html", "actualites.html", "evenements.html", "recade-explique.html", "minute-eco.html", "instant-ia.html"]
     urls += [f"articles/{p['slug']}.html" for p in posts]
     urls += [f"actualites/{a['slug']}.html" for a in actualites]
     urls += [f"evenements/{e['slug']}.html" for e in evenements]
+    urls += list(billets)
     entries = "\n".join(f"  <url><loc>{SITE_URL}/{u}</loc></url>" for u in urls)
     return f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
@@ -1237,21 +1344,23 @@ def main():
     ecrire("a-propos.html", render_about())
     ecrire("abonnement-confirme.html", render_abonnement_confirme())
     ecrire("assistant-umoa.html", render_pilote_page())
-    ecrire("recade-explique.html", render_contributor_page(
-        recade_explique, "La Récade explique",
-        "Chaque mercredi, une question économique ou financière expliquée simplement, en vidéo.",
-        "La Récade explique : la série vidéo de Récade Finance.",
-    ))
-    ecrire("minute-eco.html", render_contributor_page(
-        minute_eco, "La Minute Éco",
-        "Une notion économique souvent technique, expliquée simplement en quelques minutes, à l'écrit ou en vidéo.",
-        "La Minute Éco : une notion économique expliquée simplement, en quelques minutes.",
-    ))
-    ecrire("instant-ia.html", render_contributor_page(
-        instant_ia, "L'Instant IA",
-        "Une notion d'intelligence artificielle souvent technique, expliquée simplement en quelques minutes, à l'écrit ou en vidéo.",
-        "L'Instant IA : une notion d'IA expliquée simplement, en quelques minutes.",
-    ))
+    rubriques = [
+        ("recade-explique", recade_explique, "La Récade explique",
+         "Chaque mercredi, une question économique ou financière expliquée simplement, en vidéo.",
+         "La Récade explique : la série vidéo de Récade Finance."),
+        ("minute-eco", minute_eco, "La Minute Éco",
+         "Une notion économique souvent technique, expliquée simplement en quelques minutes, à l'écrit ou en vidéo.",
+         "La Minute Éco : une notion économique expliquée simplement, en quelques minutes."),
+        ("instant-ia", instant_ia, "L'Instant IA",
+         "Une notion d'intelligence artificielle souvent technique, expliquée simplement en quelques minutes, à l'écrit ou en vidéo.",
+         "L'Instant IA : une notion d'IA expliquée simplement, en quelques minutes."),
+    ]
+    for dossier, items, nom, intro, description in rubriques:
+        ecrire(f"{dossier}.html", render_rubrique_page(items, dossier, nom, intro, description))
+        os.makedirs(os.path.join(DOCS_DIR, dossier), exist_ok=True)
+        for item in items:
+            ecrire(os.path.join(dossier, f"{item['slug']}.html"), render_billet_page(item, dossier, nom))
+            print(f"  {dossier}/{item['slug']}.html")
     ecrire("actualites.html", render_actualites_page(actualites))
     ecrire("analyses.html", render_analyses_page(posts))
     ecrire("evenements.html", render_evenements_page(evenements))
@@ -1266,7 +1375,8 @@ def main():
         ecrire(os.path.join("articles", f"{post['slug']}.html"), render_article(post))
         print(f"  articles/{post['slug']}.html")
 
-    ecrire("sitemap.xml", render_sitemap(posts, actualites, evenements))
+    ecrire("sitemap.xml", render_sitemap(posts, actualites, evenements, [
+        f"{dossier}/{i['slug']}.html" for dossier, items, *_ in rubriques for i in items]))
     ecrire("robots.txt", render_robots())
     print("Site généré dans /docs, prêt à être poussé sur GitHub.")
 

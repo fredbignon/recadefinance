@@ -64,6 +64,56 @@
 })();
 </script>
 
+<section class="semaine" id="semaine">
+  <div class="wrap">
+    <div data-debut="2026-12-07">
+      <p class="semaine-periode">Du 7 au 13 décembre 2026</p>
+      <h2>Votre semaine avec Récade Finance</h2>
+      <ol class="semaine-jours">
+        <li data-date="2026-12-07">
+          <p class="semaine-jour">Lundi 7</p>
+          <p class="semaine-rubrique">Décryptage</p>
+          <h3><a href="actualites/banques-uemoa-cybersecurite-amendes.html">Ce qui change pour les banques de l&#x27;UEMOA au 1er janvier 2027</a></h3>
+        </li>
+        <li data-date="2026-12-09">
+          <p class="semaine-jour">Mercredi 9</p>
+          <p class="semaine-rubrique">La Récade explique</p>
+          <h3>À quoi sert le taux directeur ?</h3>
+        </li>
+        <li data-date="2026-12-11">
+          <p class="semaine-jour">Vendredi 11</p>
+          <p class="semaine-rubrique">Surprise</p>
+          <h3>Un sujet à découvrir</h3>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+<script>
+(function() {
+  var bande = document.getElementById('semaine');
+  if (!bande) { return; }
+  function iso(d) {
+    return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  }
+  function plus(d, n) { return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n); }
+  var auj = new Date();
+  var blocs = Array.prototype.slice.call(bande.querySelectorAll('[data-debut]'));
+  function bloc(lundi) {
+    return blocs.filter(function(b) { return b.getAttribute('data-debut') === iso(lundi); })[0];
+  }
+  var choisi = (auj.getDay() === 0 && bloc(plus(auj, 1))) || bloc(plus(auj, -((auj.getDay() + 6) % 7)));
+  blocs.forEach(function(b) { b.hidden = b !== choisi; });
+  bande.hidden = !choisi;
+  if (!choisi) { return; }
+  var jour = choisi.querySelector('[data-date="' + iso(auj) + '"]');
+  if (jour) {
+    jour.classList.add('aujourdhui');
+    jour.querySelector('.semaine-jour').appendChild(document.createTextNode(", aujourd'hui"));
+  }
+})();
+</script>
+
 <section class="hero">
   <div class="wrap">
     <h1>Veille et analyse économiques et financières, depuis l'Afrique et pour elle.</h1>
@@ -131,6 +181,50 @@
   </div>
 </section>
 
+
+<section class="section" id="evenements">
+  <div class="wrap">
+    <h2>Événements</h2>
+    <ul class="agenda">
+      <li class="evenement passe" data-fin="2026-12-02">
+        <p class="ev-date">2 décembre 2026<span class="ev-passe">Passé</span></p>
+        <div class="ev-corps">
+          <h3><a href="evenements/bceao-comite-politique-monetaire.html">Comité de politique monétaire de la BCEAO, réunion ordinaire</a></h3>
+          <p class="meta">Dakar, Sénégal</p>
+          <p class="accroche">La BCEAO a inscrit à son calendrier la réunion ordinaire de son comité de politique monétaire, à Dakar, le 2 décembre 2026.</p>
+          <p class="meta">Économie, Politique monétaire</p>
+        </div>
+      </li>
+      <li class="evenement passe" data-fin="2026-11-27">
+        <p class="ev-date">26 et 27 novembre 2026<span class="ev-passe">Passé</span></p>
+        <div class="ev-corps">
+          <h3><a href="evenements/next-fintech-forum-cotonou.html">Next Fintech Forum 2026, 8e édition</a></h3>
+          <p class="meta">Sofitel Cotonou Marina Hotel & Spa, Cotonou, Bénin</p>
+          <p class="accroche">Le rendez-vous de la fintech de l'UEMOA, les 26 et 27 novembre à Cotonou : régulation, paiements, fraude, capital et IA en finance.</p>
+          <p class="meta">Finance, Fintech, Intelligence artificielle</p>
+        </div>
+      </li>
+    </ul>
+    <p><a href="evenements.html" class="lien">Tous les événements</a></p>
+  </div>
+</section>
+<script>
+(function() {
+  var liste = document.querySelector('#evenements .agenda');
+  if (!liste) { return; }
+  var d = new Date();
+  var auj = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  var lignes = Array.prototype.slice.call(liste.querySelectorAll('li[data-fin]'));
+  lignes.forEach(function(li) {
+    if (li.getAttribute('data-fin') >= auj || li.classList.contains('passe')) { return; }
+    li.classList.add('passe');
+    li.querySelector('.ev-date').insertAdjacentHTML('beforeend', '<span class="ev-passe">Passé</span>');
+  });
+  lignes.filter(function(li) { return li.classList.contains('passe'); })
+    .sort(function(a, b) { return b.getAttribute('data-fin').localeCompare(a.getAttribute('data-fin')); })
+    .forEach(function(li) { liste.appendChild(li); });
+})();
+</script>
 
 
 
