@@ -4641,3 +4641,265 @@ Le Nigeria s’intéresse à l’expérience égyp...
 - **Résumé (extrait automatique)** : Au Burkina Faso, l&#8217;exploitation artisanale de l&#8217;or occupe une place de plus en plus importante dans l&#8217;économie nationale. D’après les données de l&#8217;Institut national de la statistique et de la démographie (INSD), en 2025, l’exploitation artisanale de l’or a...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-09
+
+### Cameroun : Camwater porte son chiffre d’affaires à 42,8 milliards FCFA en 2025
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/09/cameroun-camwater-porte-son-chiffre-daffaires-a-428-milliards-fcfa-en-2025/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : En 2025, le chiffre d’affaires de la Cameroon Water Utilities Corporation (Camwater) atteint 42,81 milliards de FCFA, contre 39,65 milliards en 2024. Cette progression de 7,96% génère 3,16 milliards de FCFA de recettes supplémentaires sur un an. C’est ce que l’on a appris au term...
+- **Statut** : [ ] à trier
+
+### UEMOA : 1% d’inflation en moyenne, et pourtant tout augmente
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/09/uemoa-1-dinflation-en-moyenne-et-pourtant-tout-augmente/
+- **Thèmes** : Économie (inflation, UEMOA, BCEAO) ; Finance (banque)
+- **Résumé (extrait automatique)** : Par Roland Boa, CEO, PERCEP GROUP En 2025, l&#8217;inflation a été nulle dans l&#8217;UEMOA, selon la BCEAO. Pour 2026, la banque centrale prévoit 1,1 % en moyenne annuelle. Pourtant, du marché d&#8217;Adawlato à celui de Treichville, le sentiment de vie chère ne recule pas. Selo...
+- **Statut** : [ ] à trier
+
+### Sénégal : DP World Dakar bat son record historique de trafic de conteneurs
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/09/senegal-dp-world-dakar-bat-son-record-historique-de-trafic-de-conteneurs/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Avec 87 098 conteneurs équivalents vingt pieds (EVP) manutentionnés en octobre 2026, DP World Dakar a enregistré la meilleure performance mensuelle de son histoire. En dix-huit ans, l’opérateur portuaire émirati a plus que triplé les volumes traités au terminal à conteneurs de Da...
+- **Statut** : [ ] à trier
+
+### Banques : le bénéfice de BOA Mali bondit de 27 % à fin septembre 2026
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/09/banques-le-benefice-de-boa-mali-bondit-de-27-a-fin-septembre-2026/
+- **Thèmes** : Finance (banque, bancaire)
+- **Résumé (extrait automatique)** : Bank of Africa (BOA) Mali, filiale du groupe bancaire marocain Bank of Africa (ex-BMCE Bank), a enregistré une progression de 27 % de son bénéfice net au terme des neuf premiers mois de l’exercice 2026. Cette performance repose sur une hausse des revenus bancaires, une maîtrise r...
+- **Statut** : [ ] à trier
+
+### Assurance automobile au Sénégal : Adama Ndiaye appelle les assureurs à accélérer l’indemnisation des sinistres
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/09/assurance-automobile-au-senegal-adama-ndiaye-appelle-les-assureurs-a-accelerer-lindemnisation-des-sinistres/
+- **Thèmes** : Économie (économique) ; Finance (assurance)
+- **Résumé (extrait automatique)** : Avec 15 407 accidents de la circulation et 868 décès enregistrés au Sénégal en 2025, l’accélération du règlement des sinistres automobiles constitue un enjeu économique, social et réglementaire pour le secteur des assurances. À l’occasion de la deuxième édition du Salon de l’assu...
+- **Statut** : [ ] à trier
+
+### Ghana : le régulateur lance un cadre réglementaire pour l’assurance islamique Takaful
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/09/ghana-le-regulateur-lance-un-cadre-reglementaire-pour-lassurance-islamique-takaful/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : La Commission nationale des assurances du Ghana (NIC) a mis en place un cadre réglementaire destiné à encadrer les activités d’assurance islamique Takaful. Fondé sur l’article 198 de la loi sur les assurances de 2021 (Act 1061), ce dispositif doit entrer en vigueur le 1er janvier...
+- **Statut** : [ ] à trier
+
+### Rwanda : les assureurs veulent généraliser la tarification automobile basée sur l’historique des sinistres
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/09/rwanda-les-assureurs-veulent-generaliser-la-tarification-automobile-basee-sur-lhistorique-des-sinistres/
+- **Thèmes** : Finance (assurance) ; Data et IA (données)
+- **Résumé (extrait automatique)** : L’Association des assureurs du Rwanda (ASSAR) prévoit de mettre en place, au premier trimestre 2027, une base de données centralisée destinée à partager les historiques de sinistres automobiles entre les compagnies d’assurance. Ce dispositif, fondé sur le système Bonus-Malus, doi...
+- **Statut** : [ ] à trier
+
+### Égypte : AM Best confirme la note « B » de Royal Insurance, assortie de perspectives stables
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/09/egypte-am-best-confirme-la-note-b-de-royal-insurance-assortie-de-perspectives-stables/
+- **Thèmes** : Finance (crédit)
+- **Résumé (extrait automatique)** : AM Best a confirmé la note de solidité financière « B » (Satisfaisante), la note de crédit émetteur à long terme « bb » (Satisfaisante) et la note « aaa.EG » (Exceptionnelle) sur l&#039;échelle nationale égyptienne attribuées à Royal Insurance Company (Royal). Les perspectives as...
+- **Statut** : [ ] à trier
+
+### Ghana : fabriquer sa monnaie à l’étranger, est-ce renoncer à sa souveraineté monétaire  ?
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/09/ghana-fabriquer-sa-monnaie-a-letranger-est-ce-renoncer-a-sa-souverainete-monetaire/
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : Pr Amath NDIAYE, FASEG-UCAD La récente polémique autour des nouveaux billets de cedi (monnaie du Ghana), fabriqués en Allemagne, nous offre l’occasion de mieux comprendre ce qu’est la souveraineté monétaire. Le 1er décembre 2026, le Ghana a mis en circulation de nouveaux billets ...
+- **Statut** : [ ] à trier
+
+### Pour une suppression intégrale des visas intra-africains en 2027
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/09/pour-une-suppression-integrale-des-visas-intra-africains-en-2027/
+- **Thèmes** : Économie (ZLECAf)
+- **Résumé (extrait automatique)** : Par Dr Guy Gweth Alors que l&#8217;Afrique déploie la Zone de libre-échange continentale africaine (ZLECAf ) et le Marché unique du transport aérien africain (SAATM), une contradiction majeure freine son intégration : la libre circulation des capitaux et des marchandises reste en...
+- **Statut** : [ ] à trier
+
+### CEMAC : entre 145 et 150 milliards de FCFA à lever sur le marché régional les 8 et 9 décembre
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/09/cemac-entre-145-et-150-milliards-de-fcfa-a-lever-sur-le-marche-regional-les-8-et-9-decembre/
+- **Thèmes** : Économie (économique, FCFA) ; Finance (banque)
+- **Résumé (extrait automatique)** : Le lundi 7 décembre 2026, la Banque des États de l’Afrique centrale (BEAC) a actualisé sa liste des annonces et résultats d’adjudication. Il en ressort que les Trésors publics de quatre des six pays de la Communauté économique et monétaire de l’Afrique centrale (CEMAC) — Guinée é...
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : le pari d’une croissance inclusive par l’industrie face au défi énergétique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0912-144258-cote-d-ivoire-le-pari-d-une-croissance-inclusive-par-l-industrie-face-au-defi-energetique
+- **Thèmes** : Économie (économie, croissance)
+- **Résumé (extrait automatique)** : Depuis septembre 2026, les annonces de nouveaux projets industriels se multiplient en Côte d’Ivoire. Déjà classé parmi les dix économies les plus industrialisées d’Afrique, le pays entend accélérer la transformation locale de ses matières premières pour stimuler l’emploi, les rev...
+- **Statut** : [ ] à trier
+
+### Après France 24, Africa24 English intègre la grille sud-africaine de DStv dès le 14 décembre
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-culture/0912-144257-apres-france-24-africa24-english-integre-la-grille-sud-africaine-de-dstv-des-le-14-decembre
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Dans un paysage audiovisuel sans cesse en transformation et de plus en plus concurrentiel, les chaînes panafricaines utilisent les grandes plateformes de télévision payante du continent pour élargir leur audience et renforcer leur modèle économique.
+Sous l'impulsion de Canal+, DS...
+- **Statut** : [ ] à trier
+
+### Le Ghana augmente son budget consacrés aux routes, face à la pression croissante sur le réseau national
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/0912-144253-le-ghana-augmente-son-budget-consacres-aux-routes-face-a-la-pression-croissante-sur-le-reseau-national
+- **Thèmes** : Économie (économique, budget)
+- **Résumé (extrait automatique)** : Le recul du transport ferroviaire et les insuffisances chroniques de financement de l'entretien routier posent la question de la capacité du Ghana à préserver ses infrastructures, alors que la route concentre une part croissante des déplacements et des échanges économiques.&nbsp;...
+- **Statut** : [ ] à trier
+
+### COFINA Côte d’Ivoire et OeEB signent un financement de 12 millions € pour les MPME ivoiriennes
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0912-144251-cofina-cote-d-ivoire-et-oeeb-signent-un-financement-de-12-millions-pour-les-mpme-ivoiriennes
+- **Thèmes** : Économie (FCFA) ; Finance (banque)
+- **Résumé (extrait automatique)** : COFINA Côte d’Ivoire et OeEB, la Banque Autrichienne de Développement, ont signé une convention de financement d’un montant de 12 millions d’euros, soit 7,87 milliards de FCFA, destinée à renforcer l’accès au financement des micro, petites et moyennes entreprises (MPME) en Côte d...
+- **Statut** : [ ] à trier
+
+### Afrique de l'Est : les pays de l'IGAD veulent faire front commun contre les cybermenaces
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0912-144249-afrique-de-lest-les-pays-de-ligad-veulent-faire-front-commun-contre-les-cybermenaces
+- **Thèmes** : Économie (économie) ; Data et IA (cybersécurité, transformation numérique, numérique)
+- **Résumé (extrait automatique)** : La sécurisation des infrastructures numériques devient un enjeu majeur pour les économies africaines engagées dans leur transformation numérique. Dans ce contexte, l’UIT appelle les pays à renforcer leurs capacités en cybersécurité pour consolider la confiance dans les services n...
+- **Statut** : [ ] à trier
+
+### Gabon : la banque équato-guinéenne BANGE annonce son projet d’implantation
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0912-144247-gabon-la-banque-equato-guineenne-bange-annonce-son-projet-d-implantation
+- **Thèmes** : Finance (banque, crédit)
+- **Résumé (extrait automatique)** : Déjà présente en Guinée équatoriale, au Cameroun et au Bénin, la banque publique prévoit de poursuivre son expansion au Gabon. Elle entend entrer sur un marché où BGFIBank représentait 70,21&nbsp;% des nouveaux crédits accordés au deuxième trimestre 2026.
+Une délégation de la Ban...
+- **Statut** : [ ] à trier
+
+### Nigeria : un rapprochement avec le Kirghizistan pour élargir les partenariats économiques
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0912-144240-nigeria-un-rapprochement-avec-le-kirghizistan-pour-elargir-les-partenariats-economiques
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Le Nigeria et la République kirghize ont officiellement établi des relations diplomatiques à la suite de la signature d’un communiqué conjoint le 5 décembre 2026, en marge du Forum de Doha, au Qatar. C’est ce qu’a indiqué la ministre nigériane des Affaires étrangères, Bianca Odum...
+- **Statut** : [ ] à trier
+
+### Afrique de l’Est et australe : 670 millions $ de la Banque mondiale pour développer l’irrigation
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0912-144237-afrique-de-l-est-et-australe-670-millions-de-la-banque-mondiale-pour-developper-l-irrigation
+- **Thèmes** : Économie (Banque mondiale, déficit) ; Finance (banque)
+- **Résumé (extrait automatique)** : Face à la dépendance de l’agriculture aux précipitations et au déficit d’infrastructures hydrauliques, la Banque mondiale mise sur l’amélioration de l’irrigation pour accroître la productivité agricole et soutenir les revenus des exploitants en Afrique de l’Est et australe. Ce pr...
+- **Statut** : [ ] à trier
+
+### Le tourisme africain progresse, malgré les incertitudes qui pèsent sur le secteur
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/0912-144234-le-tourisme-africain-progresse-malgre-les-incertitudes-qui-pesent-sur-le-secteur
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Entre diversification des clientèles, montée en gamme de l’offre et retombées économiques locales, le tourisme africain fait face à un enjeu de transformation. L’attractivité du continent devra désormais se traduire en une meilleure captation de la valeur générée par le secteur.
+...
+- **Statut** : [ ] à trier
+
+### Ghana : Accra veut diviser par deux le prix de l’électricité pour les industriels
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0912-144232-ghana-accra-veut-diviser-par-deux-le-prix-de-l-electricite-pour-les-industriels
+- **Thèmes** : Économie (économique, croissance)
+- **Résumé (extrait automatique)** : Le coût de l’électricité demeure une préoccupation majeure des industriels ghanéens malgré les progrès macroéconomiques. Les entreprises réclament des conditions d’approvisionnement compatibles avec leurs ambitions de croissance et de compétitivité.
+Le Ghana entend réduire de moi...
+- **Statut** : [ ] à trier
+
+### En Afrique, les gains économiques de l'IA restent difficiles à établir
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0912-144231-en-afrique-les-gains-economiques-de-lia-restent-difficiles-a-etablir
+- **Thèmes** : Économie (économique) ; Data et IA (intelligence artificielle, IA)
+- **Résumé (extrait automatique)** : L’intelligence artificielle s’invite progressivement dans les activités des entreprises africaines. Son adoption ouvre de nouvelles perspectives, mais soulève aussi des questions sur la place que cette technologie peut réellement prendre dans leur développement.
+À Brazzaville, le...
+- **Statut** : [ ] à trier
+
+### UEMOA : la BCEAO relève de 50 % le plafond des sanctions financières contre les banques
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/0912-144229-uemoa-la-bceao-releve-de-50-le-plafond-des-sanctions-financieres-contre-les-banques
+- **Thèmes** : Économie (économique, UEMOA, BCEAO, FCFA) ; Finance (banque, bancaire, Commission bancaire) ; Data et IA (cybersécurité)
+- **Résumé (extrait automatique)** : Les banques ouest-africaines s’exposeront, dès janvier 2027, à des amendes plus lourdes en cas de manquement à la réglementation. La réforme introduit une distinction entre les établissements selon leur importance systémique, parallèlement à un renforcement des exigences en matiè...
+- **Statut** : [ ] à trier
+
+### Terres rares : 2027, année clé vers la construction de la mine sud-africaine Phalaborwa
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/0912-144228-terres-rares-2027-annee-cle-vers-la-construction-de-la-mine-sud-africaine-phalaborwa
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : En 2025, Rainbow Rare Earths a revu le modèle de développement de son projet de terres rares Phalaborwa, en Afrique du Sud. La compagnie a indiqué privilégier la valorisation de résidus industriels, dont la viabilité économique devait encore être confirmée par une étude dédiée.
+L...
+- **Statut** : [ ] à trier
+
+### Education : face aux chocs climatiques, l’Afrique doit aussi adapter la formation de ses enseignants
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/fils-services/0912-144225-education-face-aux-chocs-climatiques-l-afrique-doit-aussi-adapter-la-formation-de-ses-enseignants
+- **Thèmes** : Finance climatique et durabilité (climat)
+- **Résumé (extrait automatique)** : Inondations, sécheresses et vagues de chaleur perturbent les apprentissages et fragilisent les établissements scolaires. Face à ces bouleversements, les politiques éducatives africaines doivent aussi mieux préparer les enseignants à intégrer les enjeux climatiques dans leurs prat...
+- **Statut** : [ ] à trier
+
+### Carburants : au Nigeria, pourquoi les ménages modestes regrettent une subvention qui profitait aux riches
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0912-144223-carburants-au-nigeria-pourquoi-les-menages-modestes-regrettent-une-subvention-qui-profitait-aux-riches
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : En mai 2023, le président nigérian Bola Tinubu annonçait la suppression des subventions à l’essence, engageant l’une des principales réformes économiques de son mandat. Trois ans plus tard, l’avenir de cette réforme est devenu un enjeu de l’élection présidentielle de janvier 2027...
+- **Statut** : [ ] à trier
+
+### CEDEAO : une réduction de 25 % des budgets institutionnels proposée pour 2027
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0912-144221-cedeao-une-reduction-de-25-des-budgets-institutionnels-proposee-pour-2027
+- **Thèmes** : Économie (économique, budget, CEDEAO)
+- **Résumé (extrait automatique)** : Face aux contraintes de financement, la CEDEAO entend revoir la répartition de ses dépenses afin de dégager des ressources supplémentaires pour les infrastructures, la sécurité alimentaire et l’intégration régionale.
+La Communauté économique des États de l’Afrique de l’Ouest (CED...
+- **Statut** : [ ] à trier
+
+### Bénin : les plateformes numériques étrangères risquent une suspension pour manquement fiscal
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-les-plateformes-numeriques-etrangeres-risquent-une-suspension-pour-manquement-fiscal/
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : La loi de finances pour 2027 prévoit une sanction visant les services numériques étrangers qui ne régularisent pas leur situation après une mise en demeure de l’administration....
+- **Statut** : [ ] à trier
+
+### Bénin : un mois pour récupérer les titres immobiliers remis aux anciennes banques d’État
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-aje-retrait-titres-propriete-anciennes-banques-decembre-2026/
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : L’Agence judiciaire de l’État a publié le 9 décembre un avis destiné aux propriétaires et à leurs ayants droit. Faute de démarche dans le délai imparti, les biens concernés pourraient intégrer le patrimoine de l’État....
+- **Statut** : [ ] à trier
+
+### Budget 2027 : les dépenses à sensibilité sociale bondissent de 24,3 % pour atteindre 1 597,533 milliards de FCFA
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/budget-2027-les-depenses-a-sensibilite-sociale-bondissent-de-243-pour-atteindre-1-597533-milliards-de-fcfa/
+- **Thèmes** : Économie (budget, FCFA)
+- **Résumé (extrait automatique)** : L’exécutif béninois accentue nettement l’orientation sociale de sa politique budgétaire pour le premier exercice complet du septennat de Romuald Wadagni. Les dépenses à sensibilité sociale atteignent 1 597,533 milliards de FCFA dans le budget 2027, contre 1 285,370 milliards en 2...
+- **Statut** : [ ] à trier
+
+### Budget 2027 au Bénin : trois organismes obtiennent des avis favorables pour des crédits supplémentaires
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/budget-2027-au-benin-trois-organismes-obtiennent-des-avis-favorables-pour-des-credits-supplementaires/
+- **Thèmes** : Économie (budget) ; Finance (crédit)
+- **Résumé (extrait automatique)** : Les amendements budgétaires soutenus par le gouvernement concernent notamment la régulation des marchés publics, la lutte contre le paludisme et le suivi du progrès social....
+- **Statut** : [ ] à trier
+
+### UEMOA : la BRVM ouvre ses inscriptions pour former les particuliers à la Bourse
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/uemoa-brvm-academy-inscriptions-formation-bourse-janvier-2027/
+- **Thèmes** : Économie (UEMOA) ; Finance (BRVM, bourse)
+- **Résumé (extrait automatique)** : Les premiers cours débuteront en janvier 2027 et l’initiation sera accessible sans connaissances financières préalables....
+- **Statut** : [ ] à trier
+
+### Bénin : les bourses de la Banque islamique de développement ouvertes pour 2027-2028
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-bourses-banque-islamique-developpement-2027-2028/
+- **Thèmes** : Finance (banque, bourse)
+- **Résumé (extrait automatique)** : Les étudiants, diplômés et chercheurs intéressés ont jusqu’au vendredi 8 janvier 2027 pour soumettre leur candidature en ligne....
+- **Statut** : [ ] à trier
+
+### UEMOA : ce que la BRVM Academy va changer pour les épargnants et les étudiants
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/uemoa-ce-que-la-brvm-academy-va-changer-pour-les-epargnants-et-les-etudiants/
+- **Thèmes** : Économie (UEMOA) ; Finance (BRVM, bourse)
+- **Résumé (extrait automatique)** : Les inscriptions à BRVM Academy sont ouvertes et les premières sessions de formation débuteront en janvier 2027. La Bourse régionale des valeurs mobilières (BRVM) a lancé cette plateforme mardi 8 décembre 2026 à son siège d&#8217;Abidjan, en Côte d&#8217;Ivoire, pour les étudiant...
+- **Statut** : [ ] à trier
+
+### Professionnalisation du tourisme au Bénin : Un levier de croissance économique et d’emploi pour les jeunes
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/professionnalisation-du-tourisme-au-benin-un-levier-de-croissance-economique-et-demploi-pour-les-jeunes/
+- **Thèmes** : Économie (économique, croissance)
+- **Résumé (extrait automatique)** : À quelques jours du 15 décembre 2026, l’heure est au branle-bas de combat dans le milieu du guidage touristique au Bénin. Passé cette date butoir, aucun professionnel ne pourra plus légalement accompagner de visiteurs sans détenir son autorisation provisoire d’exercice officielle...
+- **Statut** : [ ] à trier
+
+### Bénin : le Parlement valide le premier budget de l’ère Wadagni
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/benin-le-parlement-valide-le-premier-budget-de-lere-wadagni/
+- **Thèmes** : Économie (budget, FCFA)
+- **Résumé (extrait automatique)** : L’Assemblée nationale a donné son feu vert au budget de l’État pour l’exercice 2027. Réunis en séance plénière ce mardi 8 décembre 2026, les députés ont adopté à l’unanimité des présents et représentés le projet de loi de finances, arrêté à 4 757,29 milliards de FCFA. Cette envel...
+- **Statut** : [ ] à trier
+
