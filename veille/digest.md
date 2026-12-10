@@ -4903,3 +4903,291 @@ La Communauté économique des États de l’Afrique de l’Ouest (CED...
 - **Résumé (extrait automatique)** : L’Assemblée nationale a donné son feu vert au budget de l’État pour l’exercice 2027. Réunis en séance plénière ce mardi 8 décembre 2026, les députés ont adopté à l’unanimité des présents et représentés le projet de loi de finances, arrêté à 4 757,29 milliards de FCFA. Cette envel...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-10
+
+### Électricité : le Ghana réduit ses exportations vers la Côte d’Ivoire
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/10/electricite-le-ghana-reduit-ses-exportations-vers-la-cote-divoire/
+- **Thèmes** : Économie (économique, exportations)
+- **Résumé (extrait automatique)** : Le gouvernement et la CIE écartent tout risque de perturbation Face aux inquiétudes suscitées par la réduction des exportations d&#039;électricité du Ghana vers la Côte d&#039;Ivoire, le ministre des Mines, du Pétrole et de l&#039;Énergie, Mamadou Sangafowa-Coulibaly, s&#039;est ...
+- **Statut** : [ ] à trier
+
+### Oragroup : Optimus Holding s’apprête à prendre le contrôle d’Orabank
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/10/oragroup-optimus-holding-sapprete-a-prendre-le-controledorabank/
+- **Thèmes** : Finance (bancaire)
+- **Résumé (extrait automatique)** : En reprenant la participation d&#8217;ECP, Optimus Holding s&#8217;apprête, sous réserve de l’aval des régulateurs, à prendre le contrôle d&#8217;un groupe bancaire revenu dans le vert en 2025. Pour Oragroup, l&#8217;arrivée d&#8217;un actionnaire stable clôturerait plusieurs ann...
+- **Statut** : [ ] à trier
+
+### Gabon : Oligui Nguema sollicite le privé pour financer 27.245 milliards FCFA d’investissements
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/10/gabon-oligui-nguema-sollicite-le-prive-pour-financer-27-245-milliards-fcfa-dinvestissements/
+- **Thèmes** : Économie (économique, croissance, FCFA)
+- **Résumé (extrait automatique)** : Le président gabonais Brice Clotaire Oligui Nguema entend accélérer la mobilisation des capitaux privés pour financer les grands projets de transformation économique du pays. Cette orientation place le patronat au cœur du Plan national de croissance et de développement (PNCD) 202...
+- **Statut** : [ ] à trier
+
+### Nigéria : la NHIA s’associe à Agusto Consulting pour évaluer le secteur de l’assurance maladie privée
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/10/nigeria-la-nhia-sassocie-a-agusto-consulting-pour-evaluer-le-secteur-de-lassurance-maladie-privee/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : L&#8217;Autorité nationale d&#8217;assurance maladie (NHIA) a signé, le lundi 7 décembre 2026 à Lagos, un protocole d&#8217;accord avec Agusto Consulting afin de réaliser des évaluations régulières du secteur de l&#8217;assurance maladie privée au Nigéria. Cet accord vise à renfo...
+- **Statut** : [ ] à trier
+
+### Cameroun : la Chambre des comptes dénonce des recettes budgétaires quasi fictives
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/10/cameroun-la-chambre-des-comptes-denonce-des-recettes-budgetaires-quasi-fictives/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Dans son rapport définitif sur l’exécution de la loi de finances 2025, publié en octobre 2026, la Chambre des comptes de la Cour suprême attire l’attention sur une trentaine de rubriques dont les réalisations apparaissent particulièrement faibles au regard de leur nature. Parmi l...
+- **Statut** : [ ] à trier
+
+### Tunisie : les primes d’assurance atteignent 1,14 milliard de dollars fin septembre 2026
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/10/tunisie-les-primes-dassurance-atteignent-114-milliard-de-dollars-fin-septembre-2026/
+- **Thèmes** : Économie (croissance) ; Finance (assurance)
+- **Résumé (extrait automatique)** : Le marché tunisien de l’assurance poursuit sa croissance. Selon les statistiques provisoires publiées par le Comité général des assurances (CGA), les primes émises ont atteint 3,5 milliards de dinars tunisiens (1,14 milliard de dollars) au terme des neuf premiers mois de 2026, co...
+- **Statut** : [ ] à trier
+
+### Maroc : la justice commerciale à l’heure des grandes mutations
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/10/maroc-la-justice-commerciale-a-lheure-des-grandes-mutations/
+- **Thèmes** : Économie (commerce) ; Finance (banque)
+- **Résumé (extrait automatique)** : Réforme du Code de commerce, renforcement des juridictions spécialisées, évolution du traitement des entreprises en difficulté… Le Maroc s&#8217;engage dans un nouveau chantier de modernisation de sa justice commerciale. Une évolution qui concerne directement les entreprises, les...
+- **Statut** : [ ] à trier
+
+### Mali : 32,89 milliards de FCFA levés, des rendements jusqu’à 7,67 %
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/10/mali-3289-milliards-de-fcfa-leves-des-rendements-jusqua-767/
+- **Thèmes** : Économie (UMOA, FCFA) ; Finance (obligation) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Quatrième émetteur souverain de l’UMOA selon les données communiquées pour 2026, le Mali a obtenu moins que les 40 milliards de FCFA recherchés. Les rendements des obligations à trois et cinq ans dépassent leurs taux de coupon. Le Trésor public malien a levé 32,890 milliards de F...
+- **Statut** : [ ] à trier
+
+### Private equity africain : Jeff Baehr décrypte la montée en puissance des fonds et les ambitions du Maroc
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/10/private-equity-africain-jeff-baehr-decrypte-la-montee-en-puissance-des-fonds-et-les-ambitions-du-maroc/
+- **Thèmes** : Finance (capital-investissement, private equity)
+- **Résumé (extrait automatique)** : Après une progression de 40 % des levées de fonds dédiés à l’Afrique, à 2,1 milliards de dollars sur les neuf premiers mois de 2026, le capital-investissement continental confirme des signes de consolidation. Dans cet entretien accordé à Financial Afrik, Jeff Baehr, fondateur et ...
+- **Statut** : [ ] à trier
+
+### Congo : Hervé Assah nommé PCA du Port autonome de Pointe-Noire
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/10/congo-herve-assah-nomme-pca-du-port-autonome-de-pointe-noire/
+- **Thèmes** : Économie (Banque mondiale) ; Finance (banque, BAD)
+- **Résumé (extrait automatique)** : Le Conseil des ministres du mercredi 9 décembre 2026 a nommé Hervé Assah à la présidence du conseil d’administration du Port autonome de Pointe-Noire (PAPN). Ancien cadre de la Banque mondiale, de la Banque africaine de développement (BAD) et de la banque d’affaires international...
+- **Statut** : [ ] à trier
+
+### BRVM : Le bénéfice de la société Bernabé Côte d’Ivoire fait un bond de 189%
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/10/brvm-le-benefice-de-la-societe-bernabe-cote-divoire-fait-un-bond-de-189/
+- **Thèmes** : Économie (FCFA) ; Finance (BRVM)
+- **Résumé (extrait automatique)** : Au terme du troisième trimestre 2026, le bénéfice de la société Bernabé Côte d’Ivoire, spécialisée dans la distribution des produits de quincaillerie, a fait un bond de 189% comparé à la même période de l’exercice 2025, ont annoncé les dirigeants de cette entreprise basée à Abidj...
+- **Statut** : [ ] à trier
+
+### Cameroun : 1.404,6 milliards de FCFA de dette extérieure à rembourser en 2027
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/10/cameroun-1-4046-milliards-de-fcfa-de-dette-exterieure-a-rembourser-en-2027/
+- **Thèmes** : Économie (dette, FCFA)
+- **Résumé (extrait automatique)** : En 2027, le Cameroun devra mobiliser 1.404,6 milliards de FCFA pour honorer ses engagements extérieurs. Le chiffre ressort des projections de la Caisse autonome d’amortissement (CAA), arrêtées au 28 novembre 2026. Il se décompose en 922,8 milliards de remboursements de principal ...
+- **Statut** : [ ] à trier
+
+### Tchad : le paiement préalable des droits de douane durcit l’importation des carburants
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/09/tchad-le-paiement-prealable-des-droits-de-douane-durcit-limportation-des-carburants/
+- **Thèmes** : Finance (obligation, paiement)
+- **Résumé (extrait automatique)** : Au Tchad, le gouvernement revoit les conditions financières d&#8217;importation des produits pétroliers raffinés. Promulguée le 7 décembre 2026, la loi de finances 2027 introduit, à compter du 1er janvier, une obligation de paiement préalable des droits et taxes douaniers. L&#821...
+- **Statut** : [ ] à trier
+
+### Le Cap: Investing in African Mining Indaba 2027
+- **Source** : Financial Afrik, agenda
+- **Lien** : https://www.financialafrik.com/agenda/le-cap-investing-in-african-mining-indaba-2027/
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Statut** : [ ] à trier
+
+### Paris: Mining On Top Africa 2027
+- **Source** : Financial Afrik, agenda
+- **Lien** : https://www.financialafrik.com/agenda/paris-mining-on-top-africa-2027/
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Statut** : [ ] à trier
+
+### Ecobank Bénin désignée "Banque de l'Année 2026" par The Banker
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1012-144307-ecobank-benin-designee-banque-de-lannee-2026-par-the-banker
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : Ecobank Bénin a été désignée "Banque de l'Année 2026" par The Banker, publication financière internationale de référence du Groupe Financial Times. Cette distinction vient saluer le parcours d'une banque qui a fait de l'innovation, de la performance et de la proximité avec ses cl...
+- **Statut** : [ ] à trier
+
+### Transport aérien : les difficultés de rapatriement des recettes des compagnies pèsent sur l’attractivité des marchés africains
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/1012-144303-transport-aerien-les-difficultes-de-rapatriement-des-recettes-des-compagnies-pesent-sur-l-attractivite-des-marches-africains
+- **Thèmes** : Data et IA (données)
+- **Résumé (extrait automatique)** : Dans un secteur où la rentabilité des services dépend aussi de la fluidité des transactions internationales, les restrictions de change et les lourdeurs administratives constituent un frein persistant à l’intégration des marchés aériens africains.
+Les compagnies aériennes opérant...
+- **Statut** : [ ] à trier
+
+### Industries extractives et énergétiques : Abidjan, un hub logistique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/1012-144302-industries-extractives-et-energetiques-abidjan-un-hub-logistique
+- **Thèmes** : Économie (économie, économique)
+- **Résumé (extrait automatique)** : Avec sa Politique intégrée des ressources minérales et de l’énergie (PIRME), la Côte d’Ivoire ambitionne de faire des industries extractives et énergétiques un deuxième pilier de son économie et de s’imposer comme un hub africain dans ces secteurs. La concrétisation de cette ambi...
+- **Statut** : [ ] à trier
+
+### Gabon : Zipline lorgne un nouveau marché pour étendre son réseau africain
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/1012-144301-gabon-zipline-lorgne-un-nouveau-marche-pour-etendre-son-reseau-africain
+- **Thèmes** : Économie (économie) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Après plusieurs déploiements en Afrique de l'Ouest et de l'Est, Zipline s'intéresse au marché gabonais. Les discussions engagées avec les autorités portent notamment sur la distribution de médicaments et de produits sanguins. 
+Zipline, entreprise américaine spécialisée dans le tr...
+- **Statut** : [ ] à trier
+
+### GenEm lève 80 millions $ pour financer des projets en faveur de l’enfance en Afrique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1012-144299-genem-leve-80-millions-pour-financer-des-projets-en-faveur-de-l-enfance-en-afrique
+- **Thèmes** : Économie (déficit)
+- **Résumé (extrait automatique)** : Face au déficit de financements adaptés aux besoins des enfants en Afrique subsaharienne, le fonds d’investissement Generation Empowerment entend mobiliser des capitaux privés institutionnels pour améliorer l’accès aux services essentiels, notamment dans les domaines de l’éducati...
+- **Statut** : [ ] à trier
+
+### Sommet USA-Afrique : 5,9 milliards $ d'accords et d'investissements annoncés
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1012-144298-sommet-usa-afrique-5-9-milliards-daccords-et-dinvestissements-annonces
+- **Thèmes** : Économie (économique)
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Résumé (extrait automatique)** : Alors que les échanges commerciaux de marchandises entre les États-Unis et l'Afrique subsaharienne se chiffrent en dizaines de milliards&nbsp;$, le sommet USA-Afrique a permis d'élargir les partenariats économiques, dans un contexte de reconduction de l'AGOA. La rencontre a notam...
+- **Statut** : [ ] à trier
+
+### Aviation : pourquoi l’Afrique reste vulnérable aux pénuries de kérosène malgré Dangote
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1012-144297-aviation-pourquoi-l-afrique-reste-vulnerable-aux-penuries-de-kerosene-malgre-dangote
+- **Thèmes** : Économie (déficit)
+- **Résumé (extrait automatique)** : Alors que la facture mondiale de carburant des compagnies aériennes devrait atteindre 438 milliards de dollars en 2027, selon l’IATA, l’Afrique figure parmi les régions les plus exposées aux risques de pénurie de kérosène. Malgré l’émergence de nouvelles capacités de raffinage, n...
+- **Statut** : [ ] à trier
+
+### Ghana-Pays-Bas : un partenariat de plus de 100 millions $ dans l’agriculture et l’éducation
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/fils-direct/1012-144295-ghana-pays-bas-un-partenariat-de-plus-de-100-millions-dans-l-agriculture-et-l-education
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Cette coopération s’inscrit dans la volonté d’Accra de diversifier ses partenariats économiques, d’attirer des compétences étrangères et de renforcer les capacités productives du pays.
+Le ministre ghanéen des Affaires étrangères, Samuel Okudzeto Ablakwa, a annoncé le 9 décembre u...
+- **Statut** : [ ] à trier
+
+### Bénin : malgré la croissance de l'Internet fixe, les FAI alertent sur les contraintes du marché
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/1012-144288-benin-malgre-la-croissance-de-linternet-fixe-les-fai-alertent-sur-les-contraintes-du-marche
+- **Thèmes** : Économie (croissance)
+- **Résumé (extrait automatique)** : Alors que l'accès à Internet en Afrique repose largement sur les réseaux mobiles, l'Internet fixe, et particulièrement la fibre optique, gagne du terrain. Au Bénin, les acteurs du secteur interpellent toutefois le régulateur sur les freins à cette expansion.
+Lundi 7 décembre, les...
+- **Statut** : [ ] à trier
+
+### Oragroup : le rachat des 47,2 % d’ECP reste suspendu au feu vert des régulateurs
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1012-144280-oragroup-le-rachat-des-47-2-d-ecp-reste-suspendu-au-feu-vert-des-regulateurs
+- **Thèmes** : Finance (bancaire)
+- **Résumé (extrait automatique)** : Plus de trois ans après l’annonce d’un premier accord de cession avec le groupe Vista, Emerging Capital Partners a trouvé un nouveau repreneur pour sa participation dans Oragroup. L’opération intervient alors que le groupe bancaire, présent dans 12 pays africains, doit encore con...
+- **Statut** : [ ] à trier
+
+### Ghana : 18 millions de dollars pour certifier les compétences des artisans informels
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/1012-144275-ghana-environ-18-millions-de-dollars-pour-certifier-les-competences-des-artisans-informels
+- **Thèmes** : Économie (économie)
+- **Résumé (extrait automatique)** : Alors que l’essentiel des emplois au Ghana reste concentré dans l’économie informelle, la reconnaissance des compétences acquises par apprentissage constitue un enjeu pour améliorer la qualification des travailleurs et faciliter leur progression professionnelle.
+Au Ghana, la Comm...
+- **Statut** : [ ] à trier
+
+### Cobalt : l’Afrique fournit plus de 70 % de l’offre, mais la valeur se crée surtout ailleurs
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1012-144272-cobalt-l-afrique-fournit-plus-de-70-de-l-offre-mais-la-valeur-se-cree-surtout-ailleurs
+- **Thèmes** : Économie (exportations)
+- **Résumé (extrait automatique)** : Le cobalt est un métal critique utilisé dans plusieurs industries stratégiques, des véhicules électriques à la défense et à l’aérospatiale. Extrait principalement comme sous-produit du cuivre et du nickel, il est produit dans un nombre limité de pays, avec l’Afrique en première l...
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : les autorités veulent lever les inquiétudes sur la sécurité de la 5G
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/1012-144270-cote-d-ivoire-les-autorites-veulent-lever-les-inquietudes-sur-la-securite-de-la-5g
+- **Thèmes** : Économie (économie)
+- **Résumé (extrait automatique)** : Le déploiement de la 5G s'accélère en Afrique, où cette technologie est perçue comme un levier d'amélioration de la connectivité et de transformation des économies. Cette expansion dépend toutefois de plusieurs facteurs.
+Les autorités ivoiriennes veulent rassurer les populations ...
+- **Statut** : [ ] à trier
+
+### Comment le Qatar déploie ses capitaux souverains dans le tourisme africain
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1012-144268-comment-le-qatar-deploie-ses-capitaux-souverains-dans-le-tourisme-africain
+- **Thèmes** : Économie (économie)
+- **Résumé (extrait automatique)** : Des complexes balnéaires d’Afrique du Nord aux hôtels des grandes villes subsahariennes, le Qatar se constitue un patrimoine dans l’industrie touristique africaine. Ses investissements s’étendent aussi au transport aérien, dans le cadre d’une politique de diversification de son é...
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : Comment l’ONECI combat la fraude à l’état civil par la biométrie ?
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/cote-divoire-comment-loneci-combat-la-fraude-a-letat-civil-par-la-biometrie/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Les fraudes à l’état civil ont coûté plusieurs milliards de FCFA à l’État de Côte d’Ivoire. Pour stopper cette hémorragie, l’Office national de l’état civil et de l’identification (ONECI) déploie une riposte structurée autour du Registre national des personnes physiques (RNPP) et...
+- **Statut** : [ ] à trier
+
+### Des salles de classe mobiles pour réduire la fracture numérique en Afrique
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/des-salles-de-classe-mobiles-pour-reduire-la-fracture-numerique-en-afrique/
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : Maîtriser les outils numériques aide à trouver un emploi, développer une activité et accéder aux services du quotidien. Pourtant, en Afrique, des populations rurales sont éloignées du digital, faute d&#8217;équipements et d&#8217;infrastructures. Une étude de GSMA Intelligence, r...
+- **Statut** : [ ] à trier
+
+### Microfinance au Bénin : 78 des 90 institutions engagées dans la réforme ont choisi le statut coopératif
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-microfinance-reforme-78-institutions-cooperatives/
+- **Thèmes** : Finance (microfinance, conformité)
+- **Résumé (extrait automatique)** : Neuf structures ont obtenu le 7 décembre leur arrêté de mise en conformité. La première vague de décisions ne porte que sur un dixième des institutions invitées à se transformer....
+- **Statut** : [ ] à trier
+
+### Niger : plus de 6,5 milliards de FCFA consacrés au réseau diplomatique
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/niger-investissements-reseau-diplomatique-decembre-2026/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le ministre des Affaires étrangères a détaillé mercredi devant le Conseil consultatif de la Refondation les dépenses engagées pour préserver les biens de l’État à l’étranger....
+- **Statut** : [ ] à trier
+
+### Bénin : la Cour constitutionnelle déclare irrecevable le recours contre l’article 550 du Code du numérique
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-article-550-code-numerique-recours-irrecevable-decision-dcc-26-053/
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : La juridiction se fonde sur sa décision de mars 2018, qui avait déclaré le Code du numérique conforme à la Constitution....
+- **Statut** : [ ] à trier
+
+### Intégration ouest-africaine: le Parlement de la CEDEAO clôture sa deuxième session ordinaire 2026 à Abuja sous le signe de la rigueur budgétaire
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/integration-ouest-africaine-le-parlement-de-la-cedeao-cloture-sa-deuxieme-session-ordinaire-2026-a-abuja-sous-le-signe-de-la-rigueur-budgetaire/
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Résumé (extrait automatique)** : Après deux semaines d’intenses délibérations entamées le 27 novembre dernier, le Parlement de la Communauté économique des États de l’Afrique de l’Ouest (CEDEAO) a achevé, ce mercredi 9 décembre 2026 à Abuja au Nigeria, les travaux de sa deuxième session ordinaire de l’année. Dan...
+- **Statut** : [ ] à trier
+
+### Le Bénin prévoit 9,4 milliards FCFA en 2027 contre la malnutrition et les cancers
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-budget-2027-nutrition-infantile-lutte-cancers/
+- **Thèmes** : Économie (FCFA) ; Finance (crédit)
+- **Résumé (extrait automatique)** : La nutrition durant les 1 000 premiers jours de vie mobilisera la plus grande part de ces crédits. Une dotation supplémentaire est également annoncée pour les urgences vitales....
+- **Statut** : [ ] à trier
+
+### Mali : 685,5 milliards FCFA pour la Défense, ce que l'Etat veut renforcer en 2027
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/mali-6855-milliards-fcfa-pour-la-defense-ce-que-letat-veut-renforcer-en-2027/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Pour l’année 2027, le Mali prévoit de consacrer 685,5 milliards de FCFA au ministère de la Défense. D’après des sources bien introduites, cette enveloppe, en hausse de 5,2 % par rapport aux chiffres de 2026, intervient alors que le gouvernement ne cesse d’enclencher des mécanisme...
+- **Statut** : [ ] à trier
+
+### Face à Ibrahim Traoré, Mahama compare la CEDEAO et l'AES à un couple marié en désaccord
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/face-a-ibrahim-traore-mahama-compare-la-cedeao-et-laes-a-un-couple-marie-en-desaccord/
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Résumé (extrait automatique)** : Le président ghanéen John Dramani Mahama a plaidé pour le maintien du dialogue entre la Communauté économique des États de l’Afrique de l’Ouest (CEDEAO) et l’Alliance des États du Sahel (AES), malgré leur rupture institutionnelle. S’exprimant ce jeudi 10 décembre 2026 devant les ...
+- **Statut** : [ ] à trier
+
+### Burkina Faso : des accords sécuritaires et économiques en vue lors de la visite d'État de Mahama
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/burkina-faso-des-accords-securitaires-et-economiques-en-vue-lors-de-la-visite-detat-de-mahama/
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Le président ghanéen John Dramani Mahama entame jeudi 10 décembre 2026 une visite d&#8217;État de trois jours au Burkina Faso, sur invitation du capitaine Ibrahim Traoré. Le ministre ghanéen des Affaires étrangères, Samuel Okudzeto Ablakwa, est arrivé à Ouagadougou la veille pour...
+- **Statut** : [ ] à trier
+
+### Transferts internationaux au Bénin : ce que l'argent de la diaspora finance, du loyer au fonds de commerce
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/transferts-internationaux-au-benin-ce-que-largent-de-la-diaspora-finance-du-loyer-au-fonds-de-commerce/
+- **Thèmes** : Économie (Banque mondiale, commerce) ; Finance (banque) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Au Bénin, l&#8217;argent envoyé depuis l&#8217;étranger a pesé 338,5 millions de dollars en 2023, soit 1,72 % du produit intérieur brut, d&#8217;après les données de la Banque mondiale. Derrière ce chiffre, il y a des milliers de foyers qui reçoivent chaque mois un virement pour ...
+- **Statut** : [ ] à trier
+
