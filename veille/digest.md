@@ -5191,3 +5191,300 @@ Les autorités ivoiriennes veulent rassurer les populations ...
 - **Résumé (extrait automatique)** : Au Bénin, l&#8217;argent envoyé depuis l&#8217;étranger a pesé 338,5 millions de dollars en 2023, soit 1,72 % du produit intérieur brut, d&#8217;après les données de la Banque mondiale. Derrière ce chiffre, il y a des milliers de foyers qui reçoivent chaque mois un virement pour ...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-11
+
+### Sénégal : Le FMI conditionne son prêt de 2,2 milliards de dollars à l’adoption du budget 2027
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/11/senegal-le-fmi-conditionne-son-pret-de-22-milliards-de-dollars-a-ladoption-du-budget-2027/
+- **Thèmes** : Économie (dette, FMI, budget)
+- **Résumé (extrait automatique)** : Le Fonds monétaire international (FMI) a rappelé jeudi à Washington que l&#039;adoption par le Sénégal de son budget pour 2027 est une condition préalable au déblocage d&#039;un prêt de 2,2 milliards de dollars, étalé sur trois ans. Le pays, fortement endetté et engagé dans la re...
+- **Statut** : [ ] à trier
+
+### UMOA 2027 : un droit unifié, des systèmes divisés
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/11/umoa-2027-un-droit-unifie-des-systemes-divises/
+- **Thèmes** : Économie (UMOA) ; Finance (bancaire, crédit)
+- **Résumé (extrait automatique)** : Par KONÉ Péléni Jonathan Aimé, Docteur en droit privé -droit bancaire, droit du crédit et de la consommation. Attaché temporaire d’enseignement et de recherche (ATER), Université Toulouse Capitole &#8211; Centre de Droit des Affaires. Consultant indépendant. Un tournant majeur ma...
+- **Statut** : [ ] à trier
+
+### Ghana : Attijariwafa bank précise les modalités de son offre publique obligatoire sur Société Générale Ghana
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/11/ghana-attijariwafa-bank-precise-les-modalites-de-son-offre-publique-obligatoire-sur-societe-generale-ghana/
+- **Thèmes** : Finance (bancaire)
+- **Résumé (extrait automatique)** : L’opération d’entrée d’Attijariwafa bank sur le marché bancaire ghanéen franchit une nouvelle étape. Dans un communiqué publié le 9 décembre 2026, le groupe marocain a précisé les modalités de l’offre publique obligatoire qu’il entend lancer sur les actions restantes de Société G...
+- **Statut** : [ ] à trier
+
+### RDC : BGFI Business School ouvre son premier campus hors du Gabon
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/11/rdc-bgfi-business-school-ouvre-son-premier-campus-hors-du-gabon/
+- **Thèmes** : Finance (bancaire)
+- **Résumé (extrait automatique)** : Le Groupe BGFIBank poursuit son expansion dans le domaine de l’enseignement supérieur et de la formation professionnelle avec l’ouverture de BGFI Business School (BBS) à Kinshasa, en République démocratique du Congo. Cette implantation, la première en dehors du Gabon, traduit la ...
+- **Statut** : [ ] à trier
+
+### Cameroun : SCB, filiale d’Attijariwafa bank,  première sur les  nouveaux crédits bancaires
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/11/cameroun-scb-filiale-dattijariwafa-bank-premiere-sur-les-nouveaux-credits-bancaires/
+- **Thèmes** : Finance (banque, bancaire, crédit) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Selon les données de la Banque des États de l’Afrique centrale (BEAC)SCB Cameroun, la filiale camerounaise d’Attijariwafa Bank, s’est hissée au premier rang des établissements distributeurs de nouveaux crédits au troisième trimestre 2026, avec 17,36 % de parts de marché. Cette pe...
+- **Statut** : [ ] à trier
+
+### Cameroun : 205 milliards de FCFA pour recapitaliser 13 entreprises publiques
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/11/cameroun-205-milliards-de-fcfa-pour-recapitaliser-13-entreprises-publiques/
+- **Thèmes** : Économie (FCFA) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Au Cameroun, treize entreprises publiques ont besoin de 204,9 milliards de FCFA pour reconstituer leurs fonds propres. Ce montant ressort des données du ministère des Finances (Minfi), annexées au projet de loi de finances 2027. Il traduit les difficultés financières persistantes...
+- **Statut** : [ ] à trier
+
+### Gabon : Olam cède ses 32,4% d’Arise P&L pour 112 milliards de FCFA
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/11/gabon-olam-cede-ses-324-darise-pl-pour-112-milliards-de-fcfa/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le 9 décembre 2026, le groupe singapourien Olam a annoncé avoir accepté une offre ferme pouvant atteindre 112 milliards de FCFA, pour céder sa participation résiduelle dans Arise Ports &#38; Logistics. L’opération doit permettre à A.P. Moller Capital de devenir l’actionnaire majo...
+- **Statut** : [ ] à trier
+
+### Sénégal : Mor Ngom nommé à la tête du marché des assurances
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/11/senegal-mor-ngom-nomme-a-la-tete-dun-marche-des-assurances/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : Commissaire contrôleur des assurances, Mor Ngom a été nommé Directeur des Assurances du Sénégal lors du Conseil des ministres du jeudi 10 décembre 2026. Il succède à Mamadou Dème, admis à faire valoir ses droits à la retraite. Cette promotion interne intervient à un moment charni...
+- **Statut** : [ ] à trier
+
+### Le DC/BR de l’UMOA rejoint le réseau SWIFT et s’ouvre aux dépositaires internationaux
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/11/le-dc-br-de-lumoa-rejoint-le-reseau-swift-et-souvre-aux-depositaires-internationaux/
+- **Thèmes** : Économie (UMOA) ; Finance (banque)
+- **Résumé (extrait automatique)** : Cette adhésion aligne l’infrastructure post-marché régionale sur les standards internationaux et ouvre la voie à des liens directs sécurisés avec les dépositaires centraux internationaux de titres (ICSD). Abidjan, le 10 décembre 2026 – Le Dépositaire Central/Banque de Règlement (...
+- **Statut** : [ ] à trier
+
+### Afrique du Sud : Old Mutual Life Assurance décroche la catégorie Investment Grade chez S&P
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/11/afrique-du-sud-old-mutual-life-assurance-decroche-la-categorie-investment-grade-chez-sp/
+- **Thèmes** : Économie (notation, S&P) ; Finance (assurance, crédit)
+- **Résumé (extrait automatique)** : L’agence de notation S&#38;P Global Ratings a relevé la note de crédit à long terme d’Old Mutual Life Assurance Company (South Africa) Limited (OMLACSA) de « BB+ » à « BBB- », faisant ainsi passer la compagnie d’assurance sud-africaine dans la catégorie Investment Grade. La persp...
+- **Statut** : [ ] à trier
+
+### Classement 2026 des passeports africains : Maurice et les Seychelles dominent, le Maroc septième
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/11/classement-2026-des-passeports-africains-maurice-et-les-seychelles-dominent-le-maroc-septieme/
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Maurice, les Seychelles et le Cap-Vert disposent des passeports les mieux classés d’Afrique, selon la deuxième édition de l’ATE Passport Index, publiée le 2 décembre 2026. Aucun pays africain ne figure toutefois parmi les 50 premiers mondiaux. Au-delà de la liberté de circulation...
+- **Statut** : [ ] à trier
+
+### Agriculture : Baisse de près de 4 milliards FCFA du bénéfice de la Société des Caoutchoucs de Grand Béréby
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/11/agriculture-baisse-de-pres-de-4-milliards-fcfa-du-benefice-de-la-societe-des-caoutchoucs-de-grand-bereby/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Au terme du troisième trimestre 2026, le bénéfice de la Société des Caoutchoucs de Grand Béréby (SOGB), spécialisée dans la production de caoutchouc naturel, d’huile de palme brute et d’huile de palmiste, a enregistré une baisse de 3,909 milliards de FCFA (6,646 millions de dolla...
+- **Statut** : [ ] à trier
+
+### Angola : MHais Seguros fait son entrée sur le marché de l’assurance avec une stratégie axée sur le numérique
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/11/angola-mhais-seguros-fait-son-entree-sur-le-marche-de-lassurance-avec-une-strategie-axee-sur-le-numerique/
+- **Thèmes** : Finance (assurance) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Le marché angolais de l&#039;assurance accueille un nouvel acteur, MHais Seguros. Avec un taux de pénétration inférieur à 1 %, le secteur voit arriver cette nouvelle compagnie, présentée publiquement le mardi 7 décembre à Luanda. Déjà opérationnelle depuis octobre, elle entend se...
+- **Statut** : [ ] à trier
+
+### Angola : Luís Teles quitte la direction de Standard Bank après huit ans à sa tête
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/11/angola-luis-teles-quitte-la-direction-de-standard-bank-apres-huit-ans-a-sa-tete/
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : Luís Miguel Fialho Teles a démissionné de ses fonctions de directeur et de président du comité exécutif de Standard Bank Angola (SBA), après huit années passées à la tête de l’établissement. Annoncé dans un communiqué de la banque, ce départ s’inscrit dans le cadre d’une transiti...
+- **Statut** : [ ] à trier
+
+### Bénin : Coris Bank obtient une garantie de 8,4 millions $ de la DFC pour financer des PME
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1112-144356-benin-coris-bank-obtient-une-garantie-de-8-4-millions-de-la-dfc-pour-financer-des-pme
+- **Thèmes** : Finance (banque, BRVM)
+- **Résumé (extrait automatique)** : La garantie de l’agence américaine de financement du développement permettra à Coris Bank International Bénin d’élargir ses financements aux PME, notamment celles du secteur privé de la santé. Cette opération intervient alors que la banque prépare son entrée à la BRVM.
+Au Bénin, ...
+- **Statut** : [ ] à trier
+
+### Mozambique devient le deuxième pays africain à signer un Pacte national de l’aviation avec la BAD
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/1112-144355-mozambique-devient-le-deuxieme-pays-africain-a-signer-un-pacte-national-de-l-aviation-avec-la-bad
+- **Thèmes** : Finance (banque, BAD)
+- **Résumé (extrait automatique)** : Le Mozambique est devenu le deuxième pays africain, après le Nigeria, à signer une lettre d’intention (LOI) avec le Groupe de la Banque africaine de développement en vue d’un Pacte national de l’aviation dans le cadre du Programme intégré de transformation de l’aviation pour l’Af...
+- **Statut** : [ ] à trier
+
+### Cameroun : les dettes des entreprises publiques atteignent 10 milliards USD en 2025
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1112-144352-cameroun-les-dettes-des-entreprises-publiques-atteignent-10-milliards-usd-en-2025
+- **Thèmes** : Économie (dette, FCFA) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Après avoir affiché un bénéfice cumulé de 84 milliards de FCFA (environ 138,2 milons USD) en 2024, le secteur parapublic camerounais a replongé dans le rouge en 2025 avec 70 milliards de pertes, aggravant ses tensions de trésorerie. Ce retournement s’accompagne d’un endettement m...
+- **Statut** : [ ] à trier
+
+### Afrique du Sud : 31 milliards $ de GNL américain et des minerais stratégiques pour renouer avec Washington
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1112-144350-afrique-du-sud-31-milliards-de-gnl-americain-et-des-minerais-strategiques-pour-renouer-avec-washington
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Entre tensions diplomatiques, menaces commerciales et besoins croissants en approvisionnement énergétique, l’Afrique du Sud cherche à préserver ses relations avec Washington tout en diversifiant ses partenariats économiques.
+L’Afrique du Sud aurait proposé d’acheter jusqu’à 31 mi...
+- **Statut** : [ ] à trier
+
+### Orange Summer Challenge CI : le projet ADIA décroche le premier prix de la 6e édition
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1112-144349-orange-summer-challenge-ci-le-projet-adia-decroche-le-premier-prix-de-la-6e-edition
+- **Thèmes** : Économie (FCFA)
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Résumé (extrait automatique)** : Orange Digital Center s’investit depuis plusieurs années dans l’accompagnement des jeunes Ivoiriens et de leurs projets, en leur offrant un appui technique pour développer leurs solutions et les aider à créer leurs propres start-up.
+L’équipe AuraNova a remporté le premier prix de...
+- **Statut** : [ ] à trier
+
+### Après l’accord sur 55,22 % de Société Générale Ghana, Attijariwafa Bank prépare une OPA
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1112-144346-apres-l-accord-sur-55-22-de-societe-generale-ghana-attijariwafa-bank-prepare-une-opa
+- **Thèmes** : Finance (banque, bancaire)
+- **Résumé (extrait automatique)** : Le groupe bancaire marocain prévoit de proposer aux autres actionnaires de Société Générale Ghana de lui céder leurs titres dans le cadre d’une offre publique d’achat (OPA). Le lancement de cette offre reste toutefois conditionné à la finalisation de l’acquisition des 55,22&nbsp;...
+- **Statut** : [ ] à trier
+
+### Guinée : 8,3 millions de personnes ciblées par un programme d'accès à l'eau de 1 milliard $
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1112-144344-guinee-8-3-millions-de-personnes-ciblees-par-un-programme-dacces-a-leau-de-1-milliard
+- **Thèmes** : Économie (déficit)
+- **Résumé (extrait automatique)** : Malgré d'importantes ressources hydriques, la Guinée reste confrontée à un déficit d'infrastructures de captage, de traitement et de distribution. Le partenariat conclu avec First Abu Dhabi Bank vise à accélérer les investissements dans ce secteur. Le projet prévoit la réalisatio...
+- **Statut** : [ ] à trier
+
+### Électricité : le Cameroun veut tripler la capacité de la centrale à gaz de Kribi pour la porter à 656 MW
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/1112-144343-electricite-le-cameroun-veut-tripler-la-capacite-de-la-centrale-a-gaz-de-kribi-pour-la-porter-a-656-mw
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : En 2014, le Cameroun peinait à boucler le tour de table de 65 milliards de FCFA (environ 108 millions USD) nécessaire pour porter la centrale à gaz de Kribi de 216 à 330 mégawatts. Douze ans plus tard, alors que cette première extension est restée lettre morte, Yaoundé relance le...
+- **Statut** : [ ] à trier
+
+### Angelo Anthony (Standard Chartered) : « Les banques panafricaines gagnent en compétitivité »
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1112-144342-angelo-anthony-standard-chartered-les-banques-panafricaines-gagnent-en-competitivite
+- **Thèmes** : Économie (économique) ; Finance (banque)
+- **Résumé (extrait automatique)** : Les besoins de financement des États et des entreprises africains augmentent, tandis que le coût des emprunts internationaux reste élevé et que les banques locales sont de plus en plus sollicitées. Dans ce contexte, la concurrence entre prêteurs s’intensifie. Basé à Dubaï, Angelo...
+- **Statut** : [ ] à trier
+
+### AVOI 2026 : l’ouverture des frontières progresse, mais les obstacles à la mobilité persistent
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1112-144339-avoi-2026-l-ouverture-des-frontieres-progresse-mais-les-obstacles-a-la-mobilite-persistent
+- **Thèmes** : Économie (commerce) ; Finance (banque, BAD)
+- **Résumé (extrait automatique)** : Malgré les avancées enregistrées dans plusieurs pays, les restrictions à la mobilité continuent de freiner le commerce, l’investissement et les échanges sur le continent. Présenté à Abidjan, l’Indice d’ouverture sur les visas en Afrique 2026 plaide pour une accélération des réfor...
+- **Statut** : [ ] à trier
+
+### Au Nigeria, la Banque centrale numérise pas à pas ses relations avec les administrations
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/1112-144338-au-nigeria-la-banque-centrale-numerise-pas-a-pas-ses-relations-avec-les-administrations
+- **Thèmes** : Finance (banque) ; Data et IA (transformation numérique, numérique)
+- **Résumé (extrait automatique)** : La transformation numérique des institutions financières ne se limite plus aux services destinés aux clients. Elle concerne également les relations entre les organismes publics et les structures chargées de réguler leurs activités.
+Le mercredi&nbsp;9&nbsp;décembre, la Banque cent...
+- **Statut** : [ ] à trier
+
+### L’Assemblée nationale ratifie la convention minière de base de Nimba Mining Company
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/1112-144333-l-assemblee-nationale-ratifie-la-convention-miniere-de-base-de-nimba-mining-company
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Réunie en séance plénière le 7 décembre 2026, l’Assemblée nationale a adopté le projet de loi autorisant la ratification de la Convention minière de base conclue entre la République de Guinée et Nimba Mining Company (NMC SA), société minière détenue à 100&nbsp;% par l’État guinée...
+- **Statut** : [ ] à trier
+
+### Quand les chantiers d’aménagement fragilisent les réseaux de fibre optique en Afrique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/1112-144332-quand-les-chantiers-d-amenagement-fragilisent-les-reseaux-de-fibre-optique-en-afrique
+- **Thèmes** : Data et IA (transformation numérique, numérique)
+- **Résumé (extrait automatique)** : Les opérateurs télécoms africains font face à des dégradations récurrentes de leurs infrastructures. La fibre optique, essentielle à l’acheminement du trafic Internet, est particulièrement exposée. Outre le vandalisme, les travaux publics contribuent à ces dommages.
+Les investiss...
+- **Statut** : [ ] à trier
+
+### Togo : les créances douteuses enregistrent une hausse de 2,7 % en un an
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1112-144328-togo-les-creances-douteuses-enregistrent-une-hausse-de-2-7-en-un-an
+- **Thèmes** : Économie (BCEAO) ; Finance (banque, bancaire, crédit)
+- **Résumé (extrait automatique)** : La qualité des actifs bancaires constitue un indicateur important de la santé du système financier. Elle influence notamment les besoins de provisionnement et les performances financières des établissements de crédit.
+La qualité du portefeuille de crédits des banques et établisse...
+- **Statut** : [ ] à trier
+
+### Le Togo lance un programme de cinq ans pour dynamiser le commerce et l’investissement
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1112-144323-le-togo-lance-un-programme-de-cinq-ans-pour-dynamiser-le-commerce-et-l-investissement
+- **Thèmes** : Économie (exportations, commerce)
+- **Résumé (extrait automatique)** : Le Togo cherche à réduire sa dépendance aux exportations de matières premières brutes en développant davantage la transformation locale. Cette stratégie vise à renforcer les chaînes de valeur nationales et à attirer des investissements productifs dans plusieurs filières agricoles...
+- **Statut** : [ ] à trier
+
+### Sénégal : le ministre Samba Diouf plaide pour que «l’Afrique participe à l’élaboration des normes qui encadrent l’IA»
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/senegal-le-ministre-samba-diouf-plaide-pour-que-lafrique-participe-a-lelaboration-des-normes-qui-encadrent-lia/
+- **Thèmes** : Data et IA (intelligence artificielle, IA, algorithme, numérique)
+- **Résumé (extrait automatique)** : Le Sénégal «veut étonner» le monde par l’Intelligence artificielle (IA). C’est le message du ministre des Télécommunications et du Numérique, Samba Diouf, à l’ouverture de la 5e édition du Salon International des Algorithmes, des Sciences, des Technologies et de l’Innovation du S...
+- **Statut** : [ ] à trier
+
+### FuturAfric IA mobilise les ambassadeurs de la Communauté YIRI à une rencontre à Abidjan
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/futurafric-ia-mobilise-les-ambassadeurs-de-la-communaute-yiri-a-une-rencontre-a-abidjan/
+- **Thèmes** : Data et IA (intelligence artificielle, IA)
+- **Résumé (extrait automatique)** : L&#8217;entreprise FuturAfric Intelligence Artificielle organise la Rencontre des Ambassadeurs de la Communauté YIRI ce 16 décembre 2026 à Abidjan. L&#8217;événement se tiendra au siège de la structure de 9h30 à 15h00 à Abidjan Cocody, Riviera Bonoumin. La rencontre rassemblera 2...
+- **Statut** : [ ] à trier
+
+### Bourses de l’OCI en Chine : le test de décembre pour les candidats béninois
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-bourses-chine-oci-licence-test-csca-decembre-2026/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : La prochaine session du CSCA est prévue les 19 et 20 décembre. Les postulants doivent aussi obtenir une préadmission dans une université chinoise....
+- **Statut** : [ ] à trier
+
+### Malnutrition au Bénin : le retard de croissance touchait 36,5 % des enfants de moins de cinq ans en 2022
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-malnutrition-retard-croissance-enfants-alafia/
+- **Thèmes** : Économie (croissance)
+- **Résumé (extrait automatique)** : Le diagnostic qui sous-tend ALAFIA I fait apparaître une aggravation de l’insécurité alimentaire sévère et de fortes disparités dans l’accès aux soins....
+- **Statut** : [ ] à trier
+
+### Parakou : 110 millions de FCFA investis dans 101 lampadaires solaires en 2026
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/parakou-101-lampadaires-solaires-bilan-2026/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le premier arrondissement concentre les investissements présentés lors de la reddition des comptes du 10 décembre. La municipalité veut étendre l’éclairage à davantage de quartiers d’ici 2028....
+- **Statut** : [ ] à trier
+
+### Diplomatie: le professeur Nassirou Bako-Arifari prête serment à Abuja en qualité de commissaire de la CEDEAO
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/diplomatie-le-professeur-nassirou-bako-arifari-prete-serment-a-abuja-en-qualite-de-commissaire-de-la-cedeao/
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Résumé (extrait automatique)** : Le Bénin renforce sa présence au sein des instances dirigeantes de la Communauté économique des États de l’Afrique de l’Ouest (CEDEAO). L’ancien ministre et parlementaire béninois, le professeur Nassirou Bako-Arifari, a officiellement prêté serment le mercredi 9 décembre 2026 à A...
+- **Statut** : [ ] à trier
+
+### Cotonou : les jeunes invités à découvrir leurs droits numériques ce vendredi
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/cotonou-journees-livre-droit-jeunes-citoyennete-numerique/
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : L’accès à l’information juridique et la responsabilité dans les usages du numérique sont au programme de ce vendredi 11 décembre. L’entrée est gratuite....
+- **Statut** : [ ] à trier
+
+### Le Bénin et la Banque mondiale lancent la phase opérationnelle du programme « Alafia I » doté de 170 millions de dollars
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/le-benin-et-la-banque-mondiale-lancent-la-phase-operationnelle-du-programme-alafia-i-dote-de-170-millions-de-dollars/
+- **Thèmes** : Économie (Banque mondiale) ; Finance (banque)
+- **Résumé (extrait automatique)** : Le gouvernement béninois et le Groupe de la Banque mondiale engagent l’exécution concrète du programme stratégique Alafia I, intitulé « Nourrir le Bénin pour l’avenir ». Un atelier national de deux jours consacré à la présentation des modalités de mise en œuvre de cette initiativ...
+- **Statut** : [ ] à trier
+
+### MTN MoMo revendique plus de 35 milliards FCFA de transactions quotidiennes au Bénin
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/mtn-momo-benin-35-milliards-fcfa-transactions-quotidiennes/
+- **Thèmes** : Économie (FCFA) ; Finance (monnaie électronique) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : L’opérateur de monnaie électronique a présenté jeudi à Cotonou les chiffres de son activité et les nouveaux usages de son portefeuille numérique....
+- **Statut** : [ ] à trier
+
+### La Chine offre 20 bourses d'études aux ressortissants des pays de l'OCI, dont le Bénin, pour 2027-2028
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/la-chine-offre-20-bourses-detudes-aux-pays-membres-de-loci-dont-le-benin-pour-2027-2028/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : Le gouvernement chinois offre vingt bourses d’études aux ressortissants des États membres de l’Organisation de la coopération islamique (OCI), dont le Bénin, au titre de l’année académique 2027-2028. L’annonce a été faite dans un communiqué n° 03/2026/MMG/DC/SGM/DGCI/SP, daté du ...
+- **Statut** : [ ] à trier
+
+### Immigration : les données de Macron et Bill Gates exposées par des failles dans six pays, dont quatre africains
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/immigration-les-donnees-de-macron-et-bill-gates-exposees-par-des-failles-dans-six-pays-dont-quatre-africains/
+- **Thèmes** : Data et IA (données, cybersécurité)
+- **Résumé (extrait automatique)** : Le chercheur indépendant en cybersécurité Eaton Zveare a détaillé le 10 décembre 2026, à Londres, des failles dans les portails d&#8217;immigration de six pays. Selon lui, elles laissaient à n&#8217;importe quel internaute l&#8217;accès aux passeports et aux demandes de visa de m...
+- **Statut** : [ ] à trier
+
+### CEDEAO : le Béninois Bako-Arifari prête serment comme commissaire aux Affaires sociales
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/cedeao-le-beninois-bako-arifari-prete-serment-comme-commissaire-aux-affaires-sociales/
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Résumé (extrait automatique)** : Le Bénin dispose d’un représentant au sein de la Commission de la Communauté économique des États de l’Afrique de l’Ouest (CEDEAO). Le professeur Nassirou Bako-Arifari a prêté serment le mercredi 9 décembre 2026 à Abuja, au Nigeria, en qualité de commissaire chargé du Développeme...
+- **Statut** : [ ] à trier
+
