@@ -5488,3 +5488,136 @@ La qualité du portefeuille de crédits des banques et établisse...
 - **Résumé (extrait automatique)** : Le Bénin dispose d’un représentant au sein de la Commission de la Communauté économique des États de l’Afrique de l’Ouest (CEDEAO). Le professeur Nassirou Bako-Arifari a prêté serment le mercredi 9 décembre 2026 à Abuja, au Nigeria, en qualité de commissaire chargé du Développeme...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-12
+
+### Côte d’Ivoire : la SMB renforce ses marges et conforte sa notation A+ (Bloomfield)
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/12/cote-divoire-la-smb-renforce-ses-marges-et-conforte-sa-notation-a-bloomfield/
+- **Thèmes** : Économie (notation)
+- **Résumé (extrait automatique)** : Moins de chiffre d’affaires, davantage de bénéfices et une trésorerie quasiment quadruplée. La Société Multinationale de Bitumes (SMB), spécialiste ivoirien du raffinage de bitume, présente des fondamentaux financiers en nette amélioration au terme de l’exercice 2025. Bloomfield ...
+- **Statut** : [ ] à trier
+
+### ​Journées de l’Économie Togolaise (JET 2027) : le grand rendez-vous pour co-construire le Togo de demain
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/12/journees-de-leconomie-togolaise-jet-2027-le-grand-rendez-vous-pour-co-construire-le-togo-de-demain/
+- **Thèmes** : Économie (économie)
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Résumé (extrait automatique)** : Du 15 au 16 avril 2027, Lomé accueillera la première édition des Journées de l’Économie Togolaise (JET). Portée par le quotidien L’Économiste du Togo, cette initiative se veut bien plus qu’une simple conférence, un creuset national pour fédérer les intelligences et transformer le...
+- **Statut** : [ ] à trier
+
+### Aéronautique : Alphavest Capital reprend SIMRA Maroc auprès de Segula Technologies
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/12/aeronautique-alphavest-capital-reprend-simra-maroc-aupres-de-segula-technologies/
+- **Thèmes** : Finance (capital-investissement)
+- **Résumé (extrait automatique)** : Le capital-investissement marocain poursuit son incursion dans l’industrie aéronautique. Alphavest Capital annonce l’acquisition de SIMRA Maroc auprès du groupe français Segula Technologies, à travers son fonds dédié au secteur aéronautique, MAIC OPCC-RFA. Cette opération marque ...
+- **Statut** : [ ] à trier
+
+### UMOA-Titres : le papier sénégalais toujours couru
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/12/umoa-titres-le-papier-senegalais-toujours-couru/
+- **Thèmes** : Économie (UMOA, FCFA, UMOA-Titres)
+- **Résumé (extrait automatique)** : En dépit d’un environnement financier exigeant, le Sénégal continue de mobiliser d’importantes ressources sur le marché régional des titres publics. Le vendredi 11 décembre 2026, Dakar a levé 75,422 milliards de FCFA (128,2 millions de dollars), portant ses émissions cumulées dep...
+- **Statut** : [ ] à trier
+
+### Fitch relève la note du Bénin: Cotonou  talonne désormais Abidjan et se rapproche de l’investment grade
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/12/fitch-releve-la-note-du-benin-cotonou-talonne-desormais-abidjan-et-se-rapproche-de-linvestment-grade/
+- **Thèmes** : Économie (Fitch)
+- **Résumé (extrait automatique)** : Le Bénin franchit un nouveau palier dans la hiérarchie du risque souverain africain. L’agence internationale Fitch Ratings a relevé, vendredi 11 décembre 2026, la note du pays de « B+ » à « BB− », assortie d’une perspective stable. Cotonou n’est désormais plus qu’à un cran d’Abid...
+- **Statut** : [ ] à trier
+
+### Bénin : Fitch relève la note souveraine à « BB- », avec perspective stable
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/12/benin-fitch-releve-la-note-souveraine-a-bb-avec-perspective-stable/
+- **Thèmes** : Économie (notation, Fitch)
+- **Résumé (extrait automatique)** : Le Bénin vient de franchir un nouveau cap sur les marchés financiers internationaux. L&#8217;agence internationale de notation Fitch Ratings a relevé, ce 11 décembre 2026, la note souveraine à long terme du pays de « B+ » à « BB- », avec une perspective stable. Avec cette décisio...
+- **Statut** : [ ] à trier
+
+### Au Forum Mali Kura, Wave met en avant le rôle des paiements numériques pour les entreprises maliennes
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/12/au-forum-mali-kura-wave-met-en-avant-le-role-des-paiements-numeriques-pour-les-entreprises-maliennes/
+- **Thèmes** : Économie (économique) ; Finance (paiement) ; Data et IA (numérique)
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Résumé (extrait automatique)** : Par Hadjarata Ouattara, Bamako / À l’occasion de la première édition du Forum Mali Kura, Wave a réaffirmé son engagement à accompagner la transformation économique du Mali à travers la promotion des services financiers numériques. Pour l’entreprise, dont la mission est de rendre ...
+- **Statut** : [ ] à trier
+
+### Mobilité urbaine à Abidjan : les enjeux de l’équilibre entre l’offre et la demande pendant les fêtes
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/1212-144365-mobilite-urbaine-a-abidjan-les-enjeux-de-l-equilibre-entre-l-offre-et-la-demande-pendant-les-fetes
+- **Thèmes** : Économie (économique, croissance)
+- **Résumé (extrait automatique)** : A Abidjan, la croissance démographique et l’intensification des déplacements pendant les fêtes de fin d’année accentuent les tensions sur l’offre de transport. Entre l’allongement des temps de trajet, l’augmentation de la demande et les contraintes économiques des chauffeurs, plu...
+- **Statut** : [ ] à trier
+
+### Mali : comment la filière lithium naissante prépare sa prochaine phase de croissance
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1212-144362-mali-comment-la-filiere-lithium-naissante-prepare-sa-prochaine-phase-de-croissance
+- **Thèmes** : Économie (croissance)
+- **Résumé (extrait automatique)** : En Afrique, la production de lithium est principalement portée par le Zimbabwe et le Mali, qui a accueilli ses 2 premières mines entre 2024 et 2025. Ces développements ouvrent au pays sahélien une voie de diversification de son secteur minier, encore largement dépendant de l’or.
+...
+- **Statut** : [ ] à trier
+
+### Point santé : le paludisme regagne du terrain en Afrique, le Nigeria tourne la page Ebola
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/1212-144360-point-sante-le-paludisme-regagne-du-terrain-en-afrique-le-nigeria-tourne-la-page-ebola
+- **Thèmes** : Économie (déficit)
+- **Résumé (extrait automatique)** : Cette semaine en Afrique, le Rapport mondial sur le paludisme 2026 signale des progrès en panne et des résistances qui s’étendent en Afrique. En RDC, Ebola approche les 12&nbsp;700 cas confirmés, tandis que le Nigeria a déclaré la fin de son épidémie. Abuja a accueilli la premièr...
+- **Statut** : [ ] à trier
+
+### Intelligence artificielle au Bénin : l’évaluation de la stratégie 2023-2027 programmée pour février 2027
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-intelligence-artificielle-evaluation-strategie-2027/
+- **Thèmes** : Data et IA (intelligence artificielle)
+- **Résumé (extrait automatique)** : Le plan de marchés du programme WARDIP2 chiffre à 100 000 dollars la revue à mi-parcours et recense plusieurs procédures d’études annulées ou reprises....
+- **Statut** : [ ] à trier
+
+### Secteur bancaire: Ecobank Bénin sacrée « Banque de l’Année 2026 » par la revue internationale The Banker
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/secteur-bancaire-ecobank-benin-sacree-banque-de-lannee-2026-par-la-revue-internationale-the-banker/
+- **Thèmes** : Finance (banque, bancaire)
+- **Résumé (extrait automatique)** : La filiale béninoise du groupe bancaire panafricain Ecobank vient d’obtenir l’une des distinctions les plus convoitées de l’industrie financière mondiale. L’établissement a été officiellement désigné « Banque de l’Année 2026 » au Bénin par The Banker, la publication mensuelle de ...
+- **Statut** : [ ] à trier
+
+### Inflation au Bénin : les prix progressent de 4,2 % dans le Nord-Ouest
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-inflation-novembre-2026-disparites-regionales/
+- **Thèmes** : Économie (inflation)
+- **Résumé (extrait automatique)** : La hausse annuelle des prix atteint 2,8 % en novembre au niveau national, mais elle reste très inégale selon les régions. Les transports enregistrent la plus forte pression....
+- **Statut** : [ ] à trier
+
+### Boxe: Drake a perdu 900 000 dollars (environ 545 millions de FCFA) après la victoire de Joshua sur Tyson Fury
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/boxe-drake-a-perdu-900-000-dollars-environ-545-millions-de-fcfa-apres-la-victoire-de-joshua-sur-tyson-fury/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le rappeur canadien Drake a perdu une mise de 900 000 dollars après avoir parié sur une victoire de Tyson Fury face à Anthony Joshua. Le boxeur britanno-nigérian s&#8217;est finalement imposé à l&#8217;issue d&#8217;un combat très attendu chez les poids lourds. Selon des informat...
+- **Statut** : [ ] à trier
+
+### Bénin : Fitch relève la note à BB-, le ratio de dette révisé à 50 % du PIB
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-fitch-note-bb-rebasage-dette-2025/
+- **Thèmes** : Économie (croissance, PIB, dette, Fitch)
+- **Résumé (extrait automatique)** : La décision du 11 décembre intègre les nouveaux comptes nationaux et une prévision de croissance supérieure à 7 % jusqu’en 2028....
+- **Statut** : [ ] à trier
+
+### CEDEAO-AES : Diomaye Faye attendu à Abuja pour un sommet décisif
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/cedeao-aes-diomaye-faye-attendu-a-abuja-pour-un-sommet-decisif/
+- **Thèmes** : Économie (CEDEAO)
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Résumé (extrait automatique)** : À la tête de la présidence en exercice de la Conférence des chefs d’État et de gouvernement de la CEDEAO, Bassirou Diomaye Diakhar Faye se rend à Abuja pour conduire la 70e session ordinaire de l’organisation. Prévue dimanche 13 décembre 2026, cette rencontre intervient alors que...
+- **Statut** : [ ] à trier
+
+### Défense : le Mali devance la Côte d'Ivoire en 2027 avec un budget de 685,5 milliards FCFA
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/defense-le-mali-devance-la-cote-divoire-en-2027-avec-un-budget-de-6855-milliards-fcfa/
+- **Thèmes** : Économie (budget, FCFA)
+- **Résumé (extrait automatique)** : La Défense malienne disposera de 685,5 milliards de francs CFA en 2027, soit près de 124 milliards de plus que celle de la Côte d&#8217;Ivoire, qui prévoit 561,57 milliards. Le Conseil national de Transition du Mali a adopté le 9 décembre 2026 la première partie du projet de loi ...
+- **Statut** : [ ] à trier
+
+### Bénin : il mise 40 000 FCFA sur des faux billets et tombe dans les filets de la police
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/benin-il-mise-40-000-fcfa-sur-des-faux-billets-et-tombe-dans-les-filets-de-la-police/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Un conducteur de taxi-moto de 22 ans a été interpellé au marché de Dèrassi, le mercredi 9 décembre 2026, avec 510 000 FCFA en fausses coupures. Il aurait acquis cette somme auprès d&#8217;un fournisseur dans un pays voisin, en déboursant seulement 40 000 FCFA. L&#8217;affaire s&#...
+- **Statut** : [ ] à trier
+
