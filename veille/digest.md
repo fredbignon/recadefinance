@@ -5621,3 +5621,159 @@ La qualité du portefeuille de crédits des banques et établisse...
 - **Résumé (extrait automatique)** : Un conducteur de taxi-moto de 22 ans a été interpellé au marché de Dèrassi, le mercredi 9 décembre 2026, avec 510 000 FCFA en fausses coupures. Il aurait acquis cette somme auprès d&#8217;un fournisseur dans un pays voisin, en déboursant seulement 40 000 FCFA. L&#8217;affaire s&#...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-13
+
+### Sommet de la CEDEAO :  la  monnaie unique (ECO) en 2027
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/13/sommet-de-la-cedeao-la-monnaie-unique-eco-en-2027/
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Résumé (extrait automatique)** : Les chefs d’État et de gouvernement de la Communauté économique des États de l’Afrique de l’Ouest (CEDEAO) se retrouvent ce dimanche 13 décembre 2026 à Abuja, au Nigeria, pour la 70ᵉ session ordinaire de l’organisation. Marqué par la prestation de serment du nouveau président de ...
+- **Statut** : [ ] à trier
+
+### Guinée : la croissance projetée à plus de 10 % en 2027
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/13/guinee-la-croissance-projetee-a-plus-de-10-en-2027/
+- **Thèmes** : Économie (économie, croissance, budget)
+- **Résumé (extrait automatique)** : La ministre guinéenne de l’Économie, des Finances et du Budget, Mariama Ciré Sylla, a exposé ce samedi 12 décembre 2026, devant l’Assemblée nationale, les grands équilibres du projet de loi de finances initiale (PLFI) pour l’exercice 2027. Ce texte budgétaire fixe les recettes de...
+- **Statut** : [ ] à trier
+
+### Niger : l’intégration africaine, ZLECA, blablabla…
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/13/niger-lintegration-africaine-zleca-blablabla/
+- **Thèmes** : Économie (ZLECAf)
+- **Résumé (extrait automatique)** : Pendant que l’Afrique disserte sur son intégration, la libre circulation des personnes et la Zone de libre-échange continentale africaine (ZLECAf), le Niger somme plusieurs milliers de membres de la communauté arabe Mahamid, installés pour certains depuis des générations sur son ...
+- **Statut** : [ ] à trier
+
+### Le financement des PME au cœur du défi de l’emploi en Afrique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/1312-144376-le-financement-des-pme-au-c-ur-du-defi-de-l-emploi-en-afrique
+- **Thèmes** : Économie (croissance)
+- **Résumé (extrait automatique)** : Alors que des millions de jeunes arrivent chaque année sur le marché du travail, les pays africains cherchent à mobiliser davantage de capitaux pour permettre aux PME de se développer et de contribuer à la création d’emplois durables. Cette orientation repose sur le rôle du secte...
+- **Statut** : [ ] à trier
+
+### L'UE mobilise plus de 211 millions $ pour accélérer l'intégration et la croissance économique en Afrique australe
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1312-144374-lue-mobilise-plus-de-211-millions-pour-accelerer-lintegration-et-la-croissance-economique-en-afrique-australe
+- **Thèmes** : Économie (économique, croissance)
+- **Résumé (extrait automatique)** : La Communauté de développement de l'Afrique australe (SADC) et l'Union européenne (UE) renforcent leur coopération à travers un portefeuille de 195,9 millions d'euros (environ 211,29 millions de dollars), réparti entre 10 programmes. L'annonce a été faite le vendredi 11 décembre ...
+- **Statut** : [ ] à trier
+
+### Le secteur privé propulse l’Égypte parmi les géants africains du renouvelable, avec plus de 10 GW installés
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/1312-144373-le-secteur-prive-propulse-l-egypte-parmi-les-geants-africains-du-renouvelable-avec-plus-de-10-gw-installes
+- **Thèmes** : Finance climatique et durabilité (énergies renouvelables) ; Data et IA (données)
+- **Résumé (extrait automatique)** : En une décennie, l’Égypte a presque triplé ses capacités de production d’électricité renouvelable. L’ouverture du marché aux producteurs indépendants et la mobilisation des financements internationaux ont largement contribué à cette progression.
+L’Égypte dispose désormais de plus...
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : le prolongement du 4e pont d’Abidjan vers Cocody envisagé pour renforcer la mobilité
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/1312-144372-cote-d-ivoire-le-prolongement-du-4e-pont-d-abidjan-vers-cocody-envisage-pour-renforcer-la-mobilite
+- **Thèmes** : Économie (économique, croissance)
+- **Résumé (extrait automatique)** : Le développement d'infrastructures de mobilité constitue un enjeu majeur pour accompagner la croissance démographique et économique d'Abidjan. Au-delà de la construction de nouveaux axes, l'amélioration des déplacements repose aussi sur leur articulation avec le réseau routier ex...
+- **Statut** : [ ] à trier
+
+### Ethiopian Airlines relance sa liaison directe vers Durban
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/1312-144371-ethiopian-airlines-relance-sa-liaison-directe-vers-durban
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Le transport aérien joue un rôle croissant dans l’intégration économique africaine, alors que les liaisons entre grandes villes restent parfois limitées malgré la hausse des échanges commerciaux et des flux touristiques. Pour les compagnies aériennes, le développement des dessert...
+- **Statut** : [ ] à trier
+
+### Ghana : l’essor des services porte la croissance à son plus haut niveau en 2 ans, au 3e trimestre 2026
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/1312-144370-ghana-l-essor-des-services-porte-la-croissance-a-son-plus-haut-niveau-en-2-ans-au-3e-trimestre-2026
+- **Thèmes** : Économie (économie, croissance, dette)
+- **Résumé (extrait automatique)** : La croissance enregistrée au 3e trimestre 2026 confirme la reprise de l’économie ghanéenne, après la crise qui a conduit le pays à suspendre le service d’une partie de sa dette extérieure en décembre 2022. Cette amélioration survient dans un contexte de stabilisation macroéconomi...
+- **Statut** : [ ] à trier
+
+### Banane dessert : les 5 principaux pays exportateurs africains
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1312-144368-banane-dessert-les-5-principaux-pays-exportateurs-africains
+- **Thèmes** : Économie (exportations, commerce)
+- **Résumé (extrait automatique)** : En Afrique, la culture de la banane dessert représente une activité agricole importante, mais les exportations restent le fait d'un nombre limité de pays. Malgré son potentiel de production, le continent occupe une place encore relativement modeste dans le commerce mondial de ce ...
+- **Statut** : [ ] à trier
+
+### 4 abonnements mobiles sur 5 seront en 4G ou 5G en Afrique subsaharienne d'ici 2032 (Ericsson)
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/ecofin-pro/1312-144366-4-abonnements-mobiles-sur-5-seront-en-4g-ou-5g-en-afrique-subsaharienne-dici-2032-ericsson
+- **Thèmes** : Data et IA (données)
+- **Résumé (extrait automatique)** : Alors que le nombre d’abonnements aux réseaux mobiles 2G et 3G devrait regresser rapidement en Afrique subsaharienne durant les prochaines années, la migration vers la 4G et la 5G devrait stimuler significativement le trafic de données mobiles dans la région.
+Les technologies mob...
+- **Statut** : [ ] à trier
+
+### Acheter sur Amazon depuis la Côte d’Ivoire avec Cart’In
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/acheter-sur-amazon-depuis-la-cote-divoire-avec-cartin/
+- **Thèmes** : Économie (FCFA) ; Finance (paiement)
+- **Résumé (extrait automatique)** : Le service Cart’In, revendeur officiel d’Amazon, fait son entrée officielle en Côte d’Ivoire avec une application et une extension web permettant d’acheter directement sur Amazon.fr. Le service assure tout le suivi de la commande, du paiement en FCFA jusqu’à la livraison. Cart’In...
+- **Statut** : [ ] à trier
+
+### CEDEAO : Diomaye Faye demande d’accélérer la mise en place de la force régionale antiterroriste
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/cedeao-diomaye-faye-demande-daccelerer-la-mise-en-place-de-la-force-regionale-antiterroriste/
+- **Thèmes** : Économie (CEDEAO)
+- **Résumé (extrait automatique)** : À l’ouverture du sommet d’Abuja, le président sénégalais a insisté sur les moyens financiers et matériels nécessaires à la sécurité collective et sur la poursuite du dialogue avec l’AES....
+- **Statut** : [ ] à trier
+
+### Romuald Wadagni participe à Abuja à la 70e session ordinaire de la Conférence des chefs d’État et de gouvernement de la CEDEAO
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/romuald-wadagni-participe-a-abuja-a-la-70e-session-ordinaire-de-la-conference-des-chefs-detat-et-de-gouvernement-de-la-cedeao/
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Résumé (extrait automatique)** : Le président de la République du Bénin, Romuald Wadagni, prend part, ce dimanche 13 décembre 2026 à Abuja, en République fédérale du Nigeria, aux travaux de la 70e session ordinaire de la Conférence des chefs d’État et de gouvernement de la Communauté économique des États de l’Af...
+- **Statut** : [ ] à trier
+
+### Budget 2027 au Bénin : 63,6 milliards FCFA d’investissements prévus pour l’environnement
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-budget-2027-environnement-foret-climat-investissements-financement/
+- **Thèmes** : Économie (budget, FCFA) ; Finance (crédit) ; Finance climatique et durabilité (climat)
+- **Résumé (extrait automatique)** : Le programme environnement, forêt et climat dispose d’une enveloppe prévisionnelle de 70,8 milliards FCFA. Les ressources intérieures couvrent près de 84 % de ses crédits en capital....
+- **Statut** : [ ] à trier
+
+### Budget 2027 au Bénin : ce que révèlent les choix financiers du gouvernement Wadagni
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/budget-2027-benin-analyse-priorites-nationales/
+- **Thèmes** : Économie (budget, déficit, FCFA) ; Finance (crédit)
+- **Résumé (extrait automatique)** : Adopté le 8 décembre, le budget 2027 du Bénin atteint 4 757 milliards de FCFA. La hausse des crédits sociaux et des investissements s’accompagne d’arbitrages sectoriels contrastés et d’un déficit accru en valeur absolue....
+- **Statut** : [ ] à trier
+
+### Bénin : la dette commerciale absorbe 56 % des charges financières de l’État liées à sa dette
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-dette-commerciale-charges-financieres-septembre-2026/
+- **Thèmes** : Économie (dette, FCFA)
+- **Résumé (extrait automatique)** : Les intérêts et commissions versés aux créanciers commerciaux extérieurs ont atteint 154,5 milliards FCFA en neuf mois, selon le bulletin de la CAGD....
+- **Statut** : [ ] à trier
+
+### Mali : Ousmane Diagana attendu à Bamako pour lancer le nouveau partenariat avec la Banque mondiale
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/mali-ousmane-diagana-attendu-a-bamako-pour-lancer-le-nouveau-partenariat-avec-la-banque-mondiale/
+- **Thèmes** : Économie (Banque mondiale) ; Finance (banque)
+- **Résumé (extrait automatique)** : Une visite annoncée à Bamako du 13 au 16 décembre doit marquer le lancement local du cadre de coopération 2026-2031, axé sur l’emploi et l’investissement privé....
+- **Statut** : [ ] à trier
+
+### CEDEAO : l’échéance de 2027 pour l’Eco au cœur des priorités avant le sommet d’Abuja
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/cedeao-lecheance-de-2027-pour-leco-au-coeur-des-priorites-avant-le-sommet-dabuja/
+- **Thèmes** : Économie (CEDEAO)
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Résumé (extrait automatique)** : Les dirigeants ouest-africains se réunissent ce dimanche 13 décembre à Abuja. La Commission a réaffirmé devant les ministres son objectif de lancer la monnaie commune en 2027....
+- **Statut** : [ ] à trier
+
+### CEDEAO : le président Wadagni à Abuja pour le 70e sommet des chefs d’État et de gouvernement
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/cedeao-le-president-wadagni-a-abuja-pour-le-70e-sommet-des-chefs-detat-et-de-gouvernement/
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Résumé (extrait automatique)** : Le président béninois Romuald Wadagni est arrivé à Abuja, au Nigeria, pour prendre part à la 70e session ordinaire de la Conférence des chefs d’État et de gouvernement de la Communauté économique des États de l’Afrique de l’Ouest (CEDEAO), prévue ce dimanche 13 décembre 2026. Cet...
+- **Statut** : [ ] à trier
+
+### Fièvre jaune : le Ghana veut faire supprimer la carte jaune à l'entrée des pays de la CEDEAO
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/fievre-jaune-le-ghana-veut-faire-supprimer-la-carte-jaune-a-lentree-des-pays-de-la-cedeao/
+- **Thèmes** : Économie (CEDEAO)
+- **Résumé (extrait automatique)** : Le président ghanéen John Mahama a annoncé le vendredi 11 décembre 2026, à Ouagadougou au Burkina Faso, que le Ghana soumettra à la prochaine réunion de la CEDEAO l&#8217;idée de supprimer la carte jaune comme condition d&#8217;entrée dans les pays membres. Il s&#8217;adressait à...
+- **Statut** : [ ] à trier
+
