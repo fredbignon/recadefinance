@@ -47,3 +47,13 @@ video_url: "assets/ma-video.mp4"
 
 Puis : `python3 scripts/build.py` et `git push` (ou laisser l'automatisation
 GitHub Actions s'en charger si le fichier est ajouté directement sur GitHub).
+
+## Photo de couverture (facultative)
+
+Environ une publication sur trois peut avoir une photo à la place du visuel typographique.
+Elle vient du catalogue d'images (`Catalogue images claires`), redimensionnée en 1000 x 625 dans
+`assets/couvertures/`. Pour l'utiliser, ajouter dans l'en-tête :
+
+```yaml
+couverture: "assets/couvertures/nom-de-l-image.jpg"
+```

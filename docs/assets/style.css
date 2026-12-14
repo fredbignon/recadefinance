@@ -55,18 +55,17 @@ nav.main-nav a:hover{color:var(--bordeaux); text-decoration:underline; text-unde
 .lien:hover{color:var(--bordeaux-fonce);}
 
 /* Accueil : programme de la semaine */
-.semaine{background:var(--profond); color:var(--fond); padding:40px 0 36px;}
+.semaine{background:var(--sable); color:var(--texte); padding:30px 0 28px; border-bottom:1px solid var(--filet);}
 .semaine[hidden]{display:none;}
-.semaine h2{color:var(--fond); font-size:clamp(1.5rem, 3vw, 2.1rem); margin-bottom:26px;}
-.semaine-periode{margin:0 0 6px; color:#D9C7B8; font-size:0.95rem;}
-.semaine-jours{display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:28px 32px; list-style:none; margin:0; padding:0;}
-.semaine-jours li{border-top:1px solid rgba(250,249,247,0.28); padding-top:14px;}
-.semaine-jours li.aujourdhui{border-top:3px solid #E0A387; padding-top:12px;}
-.semaine-jour{margin:0; font-family:var(--serif); font-weight:600; font-size:1.05rem; color:#E0A387;}
-.semaine-rubrique{margin:2px 0 8px; font-size:0.9rem; color:#D9C7B8;}
-.semaine h3{color:var(--fond); font-size:1.2rem; margin:0;}
-.semaine h3 a{color:inherit; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:5px;}
-.semaine a:focus-visible{outline-color:var(--fond);}
+.semaine h2{color:var(--profond); font-size:clamp(1.3rem, 2.4vw, 1.6rem); margin-bottom:20px;}
+.semaine-periode{margin:0 0 4px; color:var(--gris); font-size:0.92rem;}
+.semaine-jours{display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:22px 32px; list-style:none; margin:0; padding:0;}
+.semaine-jours li{border-top:1px solid #CFC8BF; padding-top:12px;}
+.semaine-jours li.aujourdhui{border-top:2px solid var(--bordeaux); padding-top:11px;}
+.semaine-jour{margin:0; font-family:var(--serif); font-weight:600; font-size:1rem; color:var(--bordeaux);}
+.semaine-rubrique{margin:2px 0 6px; font-size:0.88rem; color:var(--gris);}
+.semaine h3{color:var(--texte); font-size:1.08rem; margin:0;}
+.semaine h3 a{color:inherit; text-decoration:underline; text-decoration-color:var(--bordeaux); text-decoration-thickness:1px; text-underline-offset:5px;}
 
 /* Accueil : présentation */
 .hero{padding:88px 0 72px;}

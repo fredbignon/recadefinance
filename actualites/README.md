@@ -25,3 +25,13 @@ La source principale d'une actualité ou d'une analyse est l'institution officie
 - Le champ source indique l'institution et la référence du document (par exemple « FMI, communiqué de presse n° 26/355 »). Le champ source_url renvoie vers ce document officiel.
 - La presse peut être citée en complément, jamais comme source principale. Si seule la presse est disponible, le texte reste en brouillon (dossier actualites_brouillons) jusqu'à la vérification auprès de l'institution.
 - Les conclusions préliminaires (déclarations de fin de mission, accords au niveau des services) sont présentées comme telles : elles n'engagent pas encore l'institution.
+
+## Photo de couverture (facultative)
+
+Environ une publication sur trois peut avoir une photo à la place du visuel typographique.
+Elle vient du catalogue d'images (`Catalogue images claires`), redimensionnée en 1000 x 625 dans
+`assets/couvertures/`. Pour l'utiliser, ajouter dans l'en-tête :
+
+```yaml
+couverture: "assets/couvertures/nom-de-l-image.jpg"
+```

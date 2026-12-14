@@ -26,6 +26,23 @@ semaines:
       - jour: mercredi
         rubrique: "La Récade explique"
         titre: "À quoi sert le taux directeur ?"
+        lien: "recade-explique/taux-directeur.html"
       - jour: vendredi
         rubrique: "Surprise"
         titre: "Un sujet à découvrir"
+
+  - debut: 2026-12-14
+    rendez_vous:
+      - jour: lundi
+        rubrique: "La Minute Éco"
+        titre: "Le Bénin monte d'un cran chez Fitch"
+        lien: "actualites/benin-fitch-releve-note-bb.html"
+      - jour: mercredi
+        rubrique: "La Récade explique, épisode 3"
+        titre: "C'est quoi, le budget de l'État ?"
+      - jour: vendredi
+        rubrique: "Décryptage"
+        titre: "Budget 2027 du Bénin : où vont 4 757 milliards ?"
+      - jour: samedi
+        rubrique: "Surprise"
+        titre: "Un mois ensemble : on fête ça."

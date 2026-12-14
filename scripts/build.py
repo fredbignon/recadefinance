@@ -275,7 +275,10 @@ def accroche_de(item):
 
 
 def render_couverture(item, root=""):
-    """Visuel de couverture : image si elle est fournie, sinon visuel typographique à la charte."""
+    """Visuel de couverture : photo du catalogue (champ couverture) si elle est fournie, puis image,
+    sinon visuel typographique à la charte."""
+    if item.get("couverture"):
+        return f'<div class="couverture"><img src="{root}{item["couverture"]}" alt="" loading="lazy"></div>'
     if item.get("image"):
         alt = item.get("image_alt", "")
         return f'<div class="couverture"><img src="{root}{item["image"]}" alt="{alt}" loading="lazy"></div>'

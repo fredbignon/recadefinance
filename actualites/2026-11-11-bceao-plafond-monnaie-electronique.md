@@ -6,6 +6,7 @@ source_url: "https://www.droitmediasfinance.com/index.php/actualites/droit-tech-
 tags: ["BCEAO", "UEMOA", "Monnaie électronique", "Mobile money"]
 accroche: "Un client peut désormais garder jusqu'à 4 millions de FCFA sur son portefeuille mobile. Ce que cela change, et ce qui reste à préciser."
 visuel: "4 M FCFA"
+couverture: "assets/couvertures/fin-calculatrice.jpg"
 visuel_legende: "Plafond des avoirs en monnaie électronique"
 ---
 

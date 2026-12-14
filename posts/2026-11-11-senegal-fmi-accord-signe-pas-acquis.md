@@ -5,6 +5,7 @@ category: analyses
 excerpt: "Accord technique, plan de traitement de la dette, dégradations en série et rejet du budget rectificatif : ce que lisent les agences de notation, et ce qu'il reste à franchir avant un décaissement."
 accroche: "Un accord technique n'est pas un décaissement : ce que lisent les agences de notation, et ce qui reste à franchir."
 visuel: "2,2 Md$"
+couverture: "assets/couvertures/etat-balance.jpg"
 visuel_legende: "Accord avec le FMI du 1er septembre 2026"
 ---
 

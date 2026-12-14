@@ -6,6 +6,7 @@ source_url: "https://www.coris-bourse.com/produits-services/souscription-actionn
 tags: ["BRVM", "Bourse", "Bénin", "Épargne"]
 accroche: "L'offre de Coris Bank International Bénin a fermé le jour de son ouverture. Voici comment se préparer."
 visuel: "77 min"
+couverture: "assets/couvertures/etat-dossiers.jpg"
 visuel_legende: "Durée des souscriptions à l'offre de Coris Bank International Bénin, le 7 décembre 2026"
 ---
 
