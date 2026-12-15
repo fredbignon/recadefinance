@@ -5777,3 +5777,241 @@ Les technologies mob...
 - **Résumé (extrait automatique)** : Le président ghanéen John Mahama a annoncé le vendredi 11 décembre 2026, à Ouagadougou au Burkina Faso, que le Ghana soumettra à la prochaine réunion de la CEDEAO l&#8217;idée de supprimer la carte jaune comme condition d&#8217;entrée dans les pays membres. Il s&#8217;adressait à...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-15
+
+### La création de patrimoine ne doit pas être le privilège de quelques-uns
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/15/la-creation-de-patrimoine-ne-doit-pas-etre-le-privilege-de-quelques-uns/
+- **Thèmes** : Économie (UEMOA, FCFA)
+- **Résumé (extrait automatique)** : Accessible dès 500 FCFA, le Fonds commun de placement permet d’investir sur les marchés financiers de l’UEMOA en confiant la gestion de son épargne à des professionnels. Ndeye Penda Diop Sourang, directrice pays Sénégal de NSIA Asset Management, en détaille le fonctionnement, les...
+- **Statut** : [ ] à trier
+
+### PNCD 2026-2030 : le pari risqué de Libreville sur le capital privé
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/14/pncd-2026-2030-le-pari-risque-de-libreville-sur-le-capital-prive/
+- **Thèmes** : Économie (économique, croissance)
+- **Résumé (extrait automatique)** : Par Dr Guy Gweth* Le Plan national de croissance et de développement (PNCD) 2026-2030 engage l&#8217;avenir économique du Gabon sur un pari audacieux : faire du secteur privé le moteur principal d&#8217;un plan évalué à 27 000 milliards de francs CFA. Selon les travaux du Centre ...
+- **Statut** : [ ] à trier
+
+### L’ECO à l’horizon 2030 : vers une recomposition de l’architecture monétaire et financière de l’Afrique de l’Ouest ?
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/14/leco-a-lhorizon-2030-vers-une-recomposition-de-larchitecture-monetaire-et-financiere-de-lafrique-de-louest/
+- **Thèmes** : Finance (banque, bourse)
+- **Résumé (extrait automatique)** : Par Dr Mohamed H’MIDOUCHE, Économiste, auteur, chercheur et ancien haut responsable de la Banque africaine de développement. Quel avenir pour le franc de la Communauté financière africaine (CFA), les pays de l’Alliance des États du Sahel (AES), les bourses de valeurs et les fonds...
+- **Statut** : [ ] à trier
+
+### Bénin : Romuald Wadagni fixe le cap d’une prospérité partagée
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/14/benin-romuald-wadagni-fixe-le-cap-dune-prosperite-partagee/
+- **Thèmes** : Économie (économique, croissance)
+- **Résumé (extrait automatique)** : À l’occasion de son premier discours sur l’état de la Nation, prononcé le lundi 14 décembre 2026 devant l’Assemblée nationale, le président béninois, Romuald Wadagni, a décliné les grandes priorités de son septennat. Fort des acquis économiques de la dernière décennie, le chef de...
+- **Statut** : [ ] à trier
+
+### Égypte : un protocole quadripartite pour relier l’assurance maladie universelle aux assureurs privés
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/14/egypte-un-protocole-quadripartite-pour-relier-lassurance-maladie-universelle-aux-assureurs-prives/
+- **Thèmes** : Économie (commerce) ; Finance (assurance)
+- **Résumé (extrait automatique)** : La Fédération des assureurs d&#8217;Égypte (IFE), l&#8217;Autorité de régulation financière (FRA), le ministère de l&#8217;Investissement et du Commerce extérieur et l&#8217;Autorité d&#8217;assurance maladie universelle (UHIA) ont signé, le 10 décembre 2026, un protocole de coop...
+- **Statut** : [ ] à trier
+
+### Halte aux arnaques par Mobile Money : un code arrive, puis le téléphone sonne
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/14/halte-aux-arnaques-par-mobile-money-un-code-arrive-puis-le-telephone-sonne/
+- **Thèmes** : Finance (mobile money)
+- **Résumé (extrait automatique)** : Un code de sécurité s’affiche sur votre téléphone alors que vous n’avez rien demandé. Quelques instants plus tard, un prétendu agent du service client vous appelle pour vous venir en aide. De San Pedro à Dakar, des réseaux d’escroquerie exploitent la confiance des utilisateurs de...
+- **Statut** : [ ] à trier
+
+### Tanzanie : Absa regroupe ses activités bancaires au sein de NBC
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/14/tanzanie-absa-regroupe-ses-activites-bancaires-au-sein-de-nbc/
+- **Thèmes** : Économie (commerce) ; Finance (bancaire, crédit)
+- **Résumé (extrait automatique)** : Le groupe sud-africain Absa engage une restructuration de ses activités en Tanzanie avec le transfert de l’ensemble des opérations d’Absa Bank Tanzania (ABT) à National Bank of Commerce (NBC). L’opération doit donner naissance à une entité bancaire unique, regroupant les portefeu...
+- **Statut** : [ ] à trier
+
+### Tunisie : Imen Issaoui nommée directrice générale adjointe de Lloyd Assurances
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/14/tunisie-imen-issaoui-nommee-directrice-generale-adjointe-de-lloyd-assurances/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : Lloyd Assurances renforce son équipe dirigeante avec la nomination d’Imen Issaoui au poste de directrice générale adjointe. Cette promotion consacre un parcours de plus de vingt ans dans les systèmes d’information, la gestion de projets et la transformation organisationnelle, don...
+- **Statut** : [ ] à trier
+
+### Kenya : la Banque Centrale place ABC Bank sous administration judiciaire
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/14/kenya-la-banque-centrale-place-abc-bank-sous-administration-judiciaire/
+- **Thèmes** : Finance (banque, bancaire)
+- **Résumé (extrait automatique)** : Le 14 décembre 2026, la Banque Centrale du Kenya (CBK) a placé African Banking Corporation (ABC Bank) sous administration judiciaire et confié sa gestion à la Kenya Deposit Insurance Corporation (KDIC), organisme public chargé de la garantie des dépôts et de la résolution bancair...
+- **Statut** : [ ] à trier
+
+### Ghana : Provident Insurance renouvelle son identité visuelle pour séduire une clientèle plus jeune
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/14/ghana-provident-insurance-renouvelle-son-identite-visuelle-pour-seduire-une-clientele-plus-jeune/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : La compagnie ghanéenne Provident Insurance Company Limited a dévoilé, le 11 décembre 2026 à Accra, son nouveau logo et sa nouvelle identité visuelle. Cette opération de repositionnement stratégique vise à adapter la marque à l&#8217;évolution démographique du marché de l&#8217;as...
+- **Statut** : [ ] à trier
+
+### Les administrateurs de la BAD saluent les avancées du Projet de transport urbain d’Abidjan
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1412-144420-les-administrateurs-de-la-bad-saluent-les-avancees-du-projet-de-transport-urbain-d-abidjan
+- **Thèmes** : Économie (économique) ; Finance (banque, BAD)
+- **Résumé (extrait automatique)** : Les administrateurs du Groupe de la Banque africaine de développement ont salué, le 10 décembre, les résultats du  Projet de transport urbain d’Abidjan  (PTUA) à l’issue d’une visite de terrain, qui leur a permis de constater une circulation plus fluide, notamment dans certains q...
+- **Statut** : [ ] à trier
+
+### Le Togo enregistre sa plus longue période de croissance à plus de 5 % en dix ans
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1412-144414-le-togo-enregistre-sa-plus-longue-periode-de-croissance-a-plus-de-5-en-dix-ans
+- **Thèmes** : Économie (économie, économique, croissance)
+- **Résumé (extrait automatique)** : Portée notamment par les investissements, l'économie togolaise affiche une croissance soutenue depuis plusieurs années. Pourtant, le pays reste confronté à des défis structurels en matière de productivité et de création d'emplois, alors que les perspectives de croissance demeuren...
+- **Statut** : [ ] à trier
+
+### Gaming : comment l’industrie du jeu vidéo a évolué en Afrique entre GTA 5 et 6
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/1412-144411-gaming-comment-l-industrie-du-jeu-video-a-evolue-en-afrique-entre-gta-5-et-6
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Longuement attendue par les amateurs de jeux vidéo à travers le monde, la sortie de GTA 6 illustre l’importance prise par le gaming dans l’industrie du divertissement. Au-delà de cet événement, le secteur connaît des mutations qui redessinent progressivement ses marchés, ses acte...
+- **Statut** : [ ] à trier
+
+### IA : l’économie mondiale joue à quitte ou double
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/edito/1412-144405-ia-l-economie-mondiale-joue-a-quitte-ou-double
+- **Thèmes** : Économie (économie, économique, croissance) ; Data et IA (IA)
+- **Résumé (extrait automatique)** : En 2026, l’IA est devenue un moteur de la croissance mondiale avant même d’avoir tenu ses promesses de productivité. Mais à mesure que les investissements et les engagements financiers atteignent des sommets, le pari devient vertigineux&nbsp;: accélération durable de la croissanc...
+- **Statut** : [ ] à trier
+
+### NSIA Banque CI accompagne le Groupe DUVAL dans le financement de son développement en Côte d'Ivoire
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1412-144404-nsia-banque-ci-accompagne-le-groupe-duval-dans-le-financement-de-son-developpement-en-cote-divoire
+- **Thèmes** : Économie (économique) ; Finance (banque, crédit)
+- **Résumé (extrait automatique)** : NSIA Banque Côte d'Ivoire et le Groupe DUVAL ont signé, le mardi 8 décembre 2026, une convention de crédit destinée à accompagner les projets de développement du Groupe DUVAL en Côte d'Ivoire. Cette opération illustre la volonté des deux institutions de conjuguer leurs expertises...
+- **Statut** : [ ] à trier
+
+### NSIA Banque CI et COPHARMED s’allient pour faciliter le financement des officines de pharmacie
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1412-144403-nsia-banque-ci-et-copharmed-s-allient-pour-faciliter-le-financement-des-officines-de-pharmacie
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : NSIA Banque Côte d'Ivoire et COPHARMED ont procédé ce jour à la signature d'une convention de partenariat destinée à faciliter l'accès au financement des officines de pharmacie en Côte d'Ivoire.
+À travers cette collaboration, les deux institutions associent leurs expertises afin ...
+- **Statut** : [ ] à trier
+
+### Le Ghana et le Burkina Faso prévoient d’approfondir leur coopération économique et énergétique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1412-144402-le-ghana-et-le-burkina-faso-prevoient-d-approfondir-leur-cooperation-economique-et-energetique
+- **Thèmes** : Économie (économique, exportations)
+- **Résumé (extrait automatique)** : A l'issue de la visite d'État de John Mahama à Ouagadougou, le Ghana et le Burkina Faso ont identifié plusieurs axes pour renforcer leurs relations économiques. La création d'un port sec à Paga, le développement de liaisons ferroviaires, l'augmentation des exportations d'électric...
+- **Statut** : [ ] à trier
+
+### BID : 593 millions $ pour des projets dans 4 pays africains
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1412-144399-bid-593-millions-pour-des-projets-dans-4-pays-africains
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : Les ressources approuvées par la Banque islamique de développement doivent contribuer à améliorer les services de santé au Burkina Faso et au Cameroun, l’accès au logement au Nigeria et la productivité de l’élevage en Mauritanie. En 2025, l’Afrique subsaharienne a représenté 24,5...
+- **Statut** : [ ] à trier
+
+### La RPFF soutient 11 nouveaux projets de résilience climatique et d’infrastructures en Afrique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1412-144390-la-rpff-soutient-11-nouveaux-projets-de-resilience-climatique-et-d-infrastructures-en-afrique
+- **Thèmes** : Finance (banque) ; Finance climatique et durabilité (climat, résilience)
+- **Résumé (extrait automatique)** : La  Facilité de financement du processus de Rome/Plan Mattei  (RPFF), administré par le Groupe de la Banque africaine de développement, a approuvé onze&nbsp;nouveaux projets dans les domaines de l’énergie, des transports et de l’eau pour 2027. Cette décision renforce ainsi les in...
+- **Statut** : [ ] à trier
+
+### La baisse des coûts des batteries renforce les capacités de stockage électrique en Afrique du Sud
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/1412-144387-la-baisse-des-couts-des-batteries-renforce-les-capacites-de-stockage-electrique-en-afrique-du-sud
+- **Thèmes** : Finance climatique et durabilité (énergies renouvelables)
+- **Résumé (extrait automatique)** : La croissante des énergies renouvelables accentue les besoins de stockage du réseau électrique sud-africain. Pour répondre à ces besoins, le pays peut notamment compter sur une évolution favorable des coûts d’investissement des batteries.&nbsp;
+Scatec a annoncé, le vendredi 11 dé...
+- **Statut** : [ ] à trier
+
+### Ghana : les opérateurs télécoms appelés à améliorer la résilience de leurs réseaux
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/1412-144384-ghana-les-operateurs-telecoms-appeles-a-ameliorer-la-resilience-de-leurs-reseaux
+- **Thèmes** : Finance climatique et durabilité (résilience) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : L'essor des usages numériques en Afrique renforce la dépendance des particuliers et des entreprises aux réseaux télécoms. Les opérateurs sont davantage attendus sur la qualité et la continuité des services.
+Les opérateurs télécoms ghanéens ont été appelés par le régulateur nation...
+- **Statut** : [ ] à trier
+
+### RECAP de l’actualité numérique de la semaine en Côte d’Ivoire (7-13 décembre 2026)
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/recap-de-lactualite-numerique-de-la-semaine-en-cote-divoire-7-13-decembre-2026/
+- **Thèmes** : Économie (UMOA) ; Finance (banque) ; Data et IA (IA, numérique)
+- **Résumé (extrait automatique)** : Une nouvelle semaine d’actualité numérique aussi dense que les précédentes s’achève sur la nouvelle directive de l’UMOA qui impose des RSSI dans chaque banque, la présentation des innovations de l’ONECI pour moderniser l’état civil, le déploiement de la 5G par MTN, la formation d...
+- **Statut** : [ ] à trier
+
+### The Next Wave: Nigeria’s fintechs are getting hacked
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/14/the-next-wave-nigerias-fintechs-are-getting-hacked/
+- **Thèmes** : Finance (fintech)
+- **Résumé (extrait automatique)** : Nigeria’s fintechs share much of the technology that powers their businesses, but rarely share what they learn when hackers strike. Their silence leaves competitors exposed to the same attacks....
+- **Statut** : [ ] à trier
+
+### Le Ghana demande à la CEDEAO de supprimer le contrôle du carnet jaune aux frontières
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/le-ghana-demande-a-la-cedeao-de-supprimer-le-controle-du-carnet-jaune-aux-frontieres/
+- **Thèmes** : Économie (CEDEAO)
+- **Résumé (extrait automatique)** : Le Ghana a demandé dimanche 13 décembre à Abuja que les voyageurs puissent circuler entre les pays de la CEDEAO sans avoir à présenter leur certificat de vaccination contre la fièvre jaune. Les règles d’entrée restent en vigueur pendant l’examen de la proposition....
+- **Statut** : [ ] à trier
+
+### Ghana : Mahama place la dette et les réparations au cœur de son mandat à l’Union africaine
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/ghana-mahama-place-la-dette-et-les-reparations-au-coeur-de-son-mandat-a-lunion-africaine/
+- **Thèmes** : Économie (dette)
+- **Résumé (extrait automatique)** : À Abuja, John Dramani Mahama a annoncé la constitution d’un groupe de diplomates chargé de préparer le mandat ghanéen, avec la réforme des finances internationales parmi ses priorités....
+- **Statut** : [ ] à trier
+
+### UEMOA : les prix des produits alimentaires importés progressent de 17 % au troisième trimestre
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/uemoa-les-prix-des-produits-alimentaires-importes-progressent-de-17-au-troisieme-trimestre/
+- **Thèmes** : Économie (UEMOA, BCEAO)
+- **Résumé (extrait automatique)** : Le blé, le riz et les huiles ont tiré vers le haut l’indice des prix à l’importation au troisième trimestre 2026, selon les nouvelles statistiques de la BCEAO....
+- **Statut** : [ ] à trier
+
+### Mali : cinq conventions d’investissement signées pour 110 milliards de FCFA
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/mali-cinq-conventions-dinvestissement-signees-pour-110-milliards-de-fcfa/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le bilan du forum de Bamako fait état de plus de 4 000 participants. Les modalités de mise en œuvre des accords ne sont pas encore détaillées....
+- **Statut** : [ ] à trier
+
+### Sénégal : le FMI exigeait un budget 2027, Diomaye Faye le met en vigueur par décret
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/senegal-le-fmi-exigeait-un-budget-2027-diomaye-faye-le-met-en-vigueur-par-decret/
+- **Thèmes** : Économie (FMI, budget)
+- **Résumé (extrait automatique)** : Le président sénégalais Bassirou Diomaye Faye a mis en vigueur par décret, lundi 14 décembre 2026, le projet de loi de finances 2027 que l&#8217;Assemblée nationale avait rejeté le 18 novembre. Cette décision répond à une exigence du Fonds monétaire international (FMI), qui condi...
+- **Statut** : [ ] à trier
+
+### Réseaux sociaux, SMS et titres de presse : l'art d'écrire court à l'ère numérique
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/reseaux-sociaux-sms-et-titres-de-presse-lart-decrire-court-a-lere-numerique/
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : À Cotonou comme à Dakar, à Abidjan comme à Paris, l&#8217;information circule aujourd&#8217;hui en grande partie sur les téléphones. Les lecteurs découvrent l&#8217;actualité dans une notification, un message transféré sur WhatsApp, une publication sur Facebook ou un court texte ...
+- **Statut** : [ ] à trier
+
+### AES - CEDEAO : Abdoulaye Diop identifie un obstacle à la coopération sécuritaire
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/aes-cedeao-abdoulaye-diop-identifie-un-obstacle-a-la-cooperation-securitaire/
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Résumé (extrait automatique)** : La coopération sécuritaire entre la Confédération des États du Sahel (AES) et la Communauté économique des États de l’Afrique de l’Ouest (CEDEAO) reste confrontée à une difficulté majeure : le manque de confiance entre les deux organisations. C’est ce qu’a expliqué le ministre ma...
+- **Statut** : [ ] à trier
+
+### Électricité au Bénin : la BEI approuve 41,3 milliards FCFA pour un projet dans trois départements
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/electricite-au-benin-la-bei-approuve-413-milliards-fcfa-pour-un-projet-dans-trois-departements/
+- **Thèmes** : Économie (FCFA) ; Finance (banque)
+- **Résumé (extrait automatique)** : La Banque européenne d’investissement (BEI) a approuvé le 9 décembre 2026, un financement envisagé de 63 millions d’euros, soit environ 41,3 milliards FCFA, pour soutenir la modernisation du réseau électrique au Bénin. Le projet est baptisé « Modernisation du réseau électrique Mo...
+- **Statut** : [ ] à trier
+
+### CEDEAO : une brigade antiterroriste attendue dès juillet 2027, voici les décisions du 70e sommet
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/cedeao-une-brigade-antiterroriste-attendue-des-juillet-2027-voici-les-decisions-du-70e-sommet/
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Résumé (extrait automatique)** : La Communauté économique des États de l’Afrique de l’Ouest (CEDEAO) franchit une nouvelle étape dans son projet de brigade régionale contre le terrorisme. Les chefs d’État et de gouvernement ont validé une feuille de route visant à rendre cette force pleinement opérationnelle d’i...
+- **Statut** : [ ] à trier
+
+### UEMOA : le Bénin a mobilisé 86,7 milliards FCFA sur le marché régional à fin septembre 2026
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/uemoa-le-benin-a-mobilise-867-milliards-fcfa-sur-le-marche-regional-a-fin-septembre-2026/
+- **Thèmes** : Économie (économique, dette, budget, UEMOA, FCFA) ; Finance (obligation, marché financier)
+- **Résumé (extrait automatique)** : Au 30 septembre, le Bénin a mobilisé 86,7 milliards de FCFA sur le marché financier régional de l&#8217;Union économique et monétaire ouest-africaine (UEMOA), à travers des émissions d&#8217;obligations du Trésor destinées au financement du budget 2026. Ce chiffre figure dans le ...
+- **Statut** : [ ] à trier
+
