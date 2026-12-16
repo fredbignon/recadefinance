@@ -6015,3 +6015,253 @@ Les opérateurs télécoms ghanéens ont été appelés par le régulateur natio
 - **Résumé (extrait automatique)** : Au 30 septembre, le Bénin a mobilisé 86,7 milliards de FCFA sur le marché financier régional de l&#8217;Union économique et monétaire ouest-africaine (UEMOA), à travers des émissions d&#8217;obligations du Trésor destinées au financement du budget 2026. Ce chiffre figure dans le ...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-16
+
+### Cameroun : la Sodecoton affiche 18,6 milliards de FCFA de pertes en 2025
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/15/cameroun-la-sodecoton-affiche-186-milliards-de-fcfa-de-pertes-en-2025/
+- **Thèmes** : Économie (FCFA) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Après un bénéfice net de 5,49 milliards de FCFA en 2024, la Société de développement du coton (SODECOTON) affiche une perte de 18,61 milliards en 2025. Cette contre-performance fragilise considérablement sa structure financière de fleuron agroindustriel situé à Garoua, dans le No...
+- **Statut** : [ ] à trier
+
+### Namibie : les microprêteurs, maillon faible d’un secteur financier non bancaire en pleine croissance
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/15/namibie-les-micropreteurs-maillon-faible-dun-secteur-financier-non-bancaire-en-pleine-croissance/
+- **Thèmes** : Économie (croissance) ; Finance (bancaire)
+- **Résumé (extrait automatique)** : Les institutions de microcrédit restent les principales entités en infraction dans le secteur financier non bancaire namibien. Au troisième trimestre 2026, elles représentaient 69,7 % des structures classées comme non conformes, selon le bulletin statistique de l’Autorité namibie...
+- **Statut** : [ ] à trier
+
+### CEMAC : la BEAC maintient son taux directeur à 4,5%
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/15/cemac-la-beac-maintient-son-taux-directeur-a-45/
+- **Thèmes** : Économie (taux directeur, politique monétaire) ; Finance (banque)
+- **Résumé (extrait automatique)** : Réuni le 14 décembre 2026 à N’Djamena, le Comité de politique monétaire (CPM) de la Banque des États de l’Afrique centrale (BEAC) a maintenu son principal taux directeur à 4,50%. Il s’agit de la deuxième décision consécutive de statu quo, après celle du 28 septembre 2026. Le taux...
+- **Statut** : [ ] à trier
+
+### Bourse de Casablanca : LabelVie Groupe débute sa cotation avec un cap à 4,6 milliards de dollars
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/15/bourse-de-casablanca-labelvie-groupe-debute-sa-cotation-avec-un-cap-a-46-milliards-de-dollars/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : Dix-huit ans après son introduction à la Bourse de Casablanca, LabelVie franchit une nouvelle étape dans son développement. Le groupe laisse désormais place à LabelVie Groupe, nouvelle entité issue de la fusion-absorption de LabelVie par sa maison mère Retail Holding. La nouvelle...
+- **Statut** : [ ] à trier
+
+### Cameroun : la DGI sous pression après avoir réalisé 91,4 % de ses objectifs en 2025
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/15/cameroun-la-dgi-sous-pression-apres-avoir-realise-914-de-ses-objectifs-en-2025/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Selon la loi de finances 2027 (LF2027), la Direction générale des impôts (DGI) vise près de 3 600 milliards FCFA de recettes, contre 3 168,5 milliards attendus à fin décembre 2026. Ce qui représente une progression de 13,6% sur les prévisions de clôture. Il dépasse également de 4...
+- **Statut** : [ ] à trier
+
+### Algérie : la CAAR lance « CAARy », sa nouvelle plateforme numérique
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/15/algerie-la-caar-lance-caary-sa-nouvelle-plateforme-numerique/
+- **Thèmes** : Finance (assurance) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : La Compagnie Algérienne d&#8217;Assurance et de Réassurance (CAAR) a dévoilé, le 10 décembre 2026, « CAARy », une plateforme digitale conçue pour renforcer le dialogue avec ses clients. Elle vise ainsi à faciliter les échanges avec les assurés, à centraliser le dépôt et le suivi ...
+- **Statut** : [ ] à trier
+
+### Gabon : les nouveaux crédits bancaires chutent de près de 23% malgré la baisse des taux
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/15/gabon-les-nouveaux-credits-bancaires-chutent-de-pres-de-23-malgre-la-baisse-des-taux/
+- **Thèmes** : Économie (FCFA) ; Finance (banque, bancaire, crédit)
+- **Résumé (extrait automatique)** : C’est un paradoxe sur le marché gabonais du crédit bancaire. Au troisième trimestre 2026, les huit banques en activité ont accordé 591,5 milliards de FCFA de nouveaux prêts. Ce volume recule de 22,6% sur un an, soit 173 milliards de moins qu’en 2025. Pourtant, le coût moyen du cr...
+- **Statut** : [ ] à trier
+
+### Cameroun : la BAD garantit un prêt de 360,8 milliards FCFA à 5,61% sur 15 ans
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/15/cameroun-la-bad-garantit-un-pret-de-3608-milliards-fcfa-a-561-sur-15-ans/
+- **Thèmes** : Économie (FCFA) ; Finance (banque, crédit, BAD)
+- **Résumé (extrait automatique)** : Le 14 décembre 2026, le Cameroun a finalisé un nouvel emprunt d’environ 360,8 milliards de FCFA. Le ministère des Finances (Minfi), qui annonce cette opération, révèle que celle-ci bénéficie d’une garantie partielle de crédit de la Banque africaine de développement (BAD), pouvant...
+- **Statut** : [ ] à trier
+
+### Bank Al-Maghrib laisse son taux directeur inchangé à 2,25 % et prévoit une croissance de 3 % en 2027
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/15/bank-al-maghrib-laisse-son-taux-directeur-inchange-a-225-et-prevoit-une-croissance-de-3-en-2027/
+- **Thèmes** : Économie (croissance, inflation, taux directeur) ; Finance (banque)
+- **Résumé (extrait automatique)** : Le Conseil d’administration de Bank Al-Maghrib a maintenu, mardi 15 décembre, son taux directeur à 2,25 %, lors de sa dernière réunion trimestrielle de l’année. La banque centrale estime que l’inflation restera compatible avec la stabilité des prix à moyen terme et que l’activité...
+- **Statut** : [ ] à trier
+
+### Sénégal : la BNDE mise sur « SAMA BNDE » pour capter l’épargne de la diaspora et accélérer sa digitalisation
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/15/senegal-la-bnde-mise-sur-sama-bnde-pour-capter-lepargne-de-la-diaspora-et-accelerer-sa-digitalisation/
+- **Thèmes** : Économie (économique) ; Finance (banque, bancaire) ; Data et IA (transformation numérique, numérique)
+- **Résumé (extrait automatique)** : La Banque nationale pour le développement économique (BNDE) accélère sa transformation numérique avec le lancement de « SAMA BNDE », présenté ce mardi 15 décembre 2026 à Dakar. Cette nouvelle plateforme regroupe dans un même espace un compte bancaire, un portefeuille électronique...
+- **Statut** : [ ] à trier
+
+### Tchad : Savannah Energy réfute Mahamat Idriss Déby et annonce 187,3 millions de dollars d’indemnisation
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/15/tchad-savannah-energy-refute-mahamat-idriss-deby-et-annonce-1873-millions-de-dollars-dindemnisation/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : Au lendemain de l’annonce par le président tchadien, Mahamat Idriss Déby Itno, d’une victoire arbitrale face à Savannah Energy et ExxonMobil, la compagnie pétrolière britannique oppose sa propre lecture des sentences. Dans un communiqué transmis à la Bourse de Londres, ce 15 déce...
+- **Statut** : [ ] à trier
+
+### Nigeria : le bénéfice net de Fidelity Bank recule de 12,6 % sur neuf mois
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/15/nigeria-le-benefice-net-de-fidelity-bank-recule-de-126-sur-neuf-mois/
+- **Thèmes** : Finance (bancaire)
+- **Résumé (extrait automatique)** : Fidelity Bank a réalisé un bénéfice net de 185,03 milliards de nairas (132,6 millions USD) au terme des neuf premiers mois de 2026, en baisse de 12,6 % sur un an. La hausse des charges fiscales et financières a pesé sur la rentabilité, malgré la progression des revenus. Le groupe...
+- **Statut** : [ ] à trier
+
+### Au Cameroun, PG & Partners à la manœuvre dans le financement du terminal pétrolier de Kribi
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1512-144461-au-cameroun-pg-partners-a-la-man-uvre-dans-le-financement-du-terminal-petrolier-de-kribi
+- **Thèmes** : Économie (FCFA) ; Finance (bancaire, crédit)
+- **Résumé (extrait automatique)** : Evalué à près de 278 milliards FCFA, le projet de terminal à hydrocarbures de Kribi illustre les enjeux du financement des grandes infrastructures en Afrique centrale. Pour mobiliser les capitaux nécessaires, le cabinet camerounais PG & Partners, chargé de sa structuration financ...
+- **Statut** : [ ] à trier
+
+### Agro-industrie : après l'Ouganda, l'italien GKSD explore des pistes d'investissement au Gabon
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1512-144460-agro-industrie-apres-louganda-litalien-gksd-explore-des-pistes-dinvestissement-au-gabon
+- **Thèmes** : Économie (croissance)
+- **Résumé (extrait automatique)** : Portée par la croissance démographique et l'augmentation des besoins en infrastructures, en santé et en alimentation, l'Afrique offre de nouveaux débouchés aux investisseurs. Historiquement positionné dans les infrastructures et la santé, le groupe italien GKSD cherche à diversif...
+- **Statut** : [ ] à trier
+
+### À l’ère de l’IA, comment les nouveaux entrepreneurs peuvent-ils se démarquer ?
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1512-144459-a-l-ere-de-l-ia-comment-les-nouveaux-entrepreneurs-peuvent-ils-se-demarquer
+- **Thèmes** : Data et IA (intelligence artificielle, IA)
+- **Résumé (extrait automatique)** : De la conception d’une application à la réalisation d’une campagne publicitaire, l’intelligence artificielle met à la portée des entrepreneurs des compétences autrefois coûteuses à mobiliser. En Afrique francophone, près d’une entreprise sur trois déclare déjà utiliser cette tech...
+- **Statut** : [ ] à trier
+
+### UMOA : la BCEAO élargit l’accès à la finance islamique dès 2027
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1512-144458-umoa-la-bceao-elargit-l-acces-a-la-finance-islamique-des-2027
+- **Thèmes** : Économie (UMOA, BCEAO) ; Finance (bancaire, crédit, paiement, conformité)
+- **Résumé (extrait automatique)** : La nouvelle réglementation relative aux conditions d'exercice de l'activité bancaire islamique dans l'UMOA permettra aux établissements de paiement et aux établissements financiers de crédit d'exercer des activités de finance islamique. Elle précise également les règles de gouver...
+- **Statut** : [ ] à trier
+
+### La CEDEAO confirme l'usage de la carte biométrique pour fluidifier les échanges transfrontaliers
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/1512-144453-la-cedeao-confirme-lusage-de-la-carte-biometrique-pour-fluidifier-les-echanges-transfrontaliers
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Résumé (extrait automatique)** : Les ambitions d’intégration économique en Afrique de l’Ouest se heurtent encore à des frontières où les procédures administratives pèsent sur la compétitivité des échanges. La réduction de ces frictions reste un chantier majeur pour la CEDEAO.
+À l’occasion de son 70ᵉ sommet ordin...
+- **Statut** : [ ] à trier
+
+### Sénégal : les prix alimentaires progressent de 2,1 % sur un an en novembre 2026
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1512-144451-senegal-les-prix-alimentaires-progressent-de-2-1-sur-un-an-en-novembre-2026
+- **Thèmes** : Data et IA (données)
+- **Résumé (extrait automatique)** : Au Sénégal, les prix des produits alimentaires ont progressé en novembre 2026 sur un an, malgré un recul mensuel de 0,4&nbsp;%, selon l’ANSD. Cette évolution intervient alors que le gouvernement poursuit ses mesures de lutte contre la vie chère, notamment à travers le ciblage des...
+- **Statut** : [ ] à trier
+
+### Bénin : une plateforme pour suivre le paiement des factures des fournisseurs de l’État dès 2027
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1512-144450-benin-une-plateforme-pour-suivre-le-paiement-des-factures-des-fournisseurs-de-l-etat-des-2027
+- **Thèmes** : Finance (paiement) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Le dispositif doit permettre aux entreprises prestataires de suivre en ligne les différentes étapes du règlement de leurs factures. Le gouvernement entend ainsi réduire les lenteurs administratives qui pénalisent notamment les PME.
+Le président béninois Romuald Wadagni (photo) a ...
+- **Statut** : [ ] à trier
+
+### BGFIBank et CCA-Bank ouvriront leurs succursales au Tchad début 2027 (Yvon Sana Bangui)
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1512-144446-bgfibank-et-cca-bank-ouvriront-leurs-succursales-au-tchad-debut-2027-yvon-sana-bangui
+- **Thèmes** : Finance (banque, bancaire, crédit)
+- **Résumé (extrait automatique)** : L’arrivée de ces deux nouveaux acteurs devrait renforcer la concurrence sur le marché bancaire tchadien, où Commercial Bank Tchad et UBA Tchad détenaient ensemble plus de la moitié des nouveaux crédits octroyés au troisième trimestre 2026. Cette évolution intervient alors que le ...
+- **Statut** : [ ] à trier
+
+### UEMOA : l’excédent commercial progresse de 9,9 % sur un an au troisième trimestre 2026
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1512-144440-uemoa-l-excedent-commercial-progresse-de-9-9-sur-un-an-au-troisieme-trimestre-2026
+- **Thèmes** : Économie (exportations, UEMOA, BCEAO, FCFA)
+- **Résumé (extrait automatique)** : La hausse des exportations a contribué à renforcer la position commerciale de l’Union sur la période. Cette amélioration intervient toutefois dans un contexte de renchérissement des produits alimentaires importés et de baisse des cours de plusieurs matières premières exportées pa...
+- **Statut** : [ ] à trier
+
+### S&P Global finalise sa prise de contrôle majoritaire d’Agusto & Co
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1512-144437-s-p-global-finalise-sa-prise-de-controle-majoritaire-d-agusto-co
+- **Thèmes** : Économie (dette, notation, S&P)
+- **Résumé (extrait automatique)** : Après Moody’s, qui a entièrement racheté GCR en 2024, S&amp;P Global renforce son emprise sur le marché africain de la notation financière. Les grandes agences internationales se positionnent désormais sur un segment longtemps occupé par des acteurs locaux&nbsp;: la notation des ...
+- **Statut** : [ ] à trier
+
+### Comment l’Afrique peut renforcer son influence géoéconomique grâce aux minerais critiques (rapport)
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1512-144425-comment-l-afrique-peut-renforcer-son-influence-geoeconomique-grace-aux-minerais-critiques-rapport
+- **Thèmes** : Finance climatique et durabilité (transition énergétique)
+- **Résumé (extrait automatique)** : La transition énergétique mondiale place les minerais critiques au cœur des stratégies des grandes puissances. Alors que Pékin, Washington et Bruxelles rivalisent pour sécuriser leurs chaînes d’approvisionnement, l’Afrique dispose d’atouts stratégiques considérables pour améliore...
+- **Statut** : [ ] à trier
+
+### Mobilité urbaine à Abidjan : l’expertise technologique de Yango au service des déplacements pendant les fêtes
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/mobilite-urbaine-a-abidjan-lexpertise-technologique-de-yango-au-service-des-deplacements-pendant-les-fetes/
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : L’intensification des déplacements et les difficultés de circulation pendant les fêtes de fin d’année accentuent les déséquilibres entre l’offre et la demande de transport à Abidjan. Face à ces enjeux, Yango s’appuie sur son expertise technologique pour favoriser la disponibilité...
+- **Statut** : [ ] à trier
+
+### Kuda opens Abuja branch as digital-first banks lean into physical touchpoints
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/15/kuda-abuja-branch-physical-banking/
+- **Thèmes** : Finance (microfinance)
+- **Résumé (extrait automatique)** : Kuda, the Nigerian digital bank, has opened a branch in Abuja, almost a year after the Central Bank of Nigeria (CBN) upgraded it to a national microfinance bank, a licence that requires physical offices in key locations....
+- **Statut** : [ ] à trier
+
+### Africa is building data centres faster than it can staff them
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/15/african-data-centres-talent-gap/
+- **Thèmes** : Data et IA (data, cloud)
+- **Résumé (extrait automatique)** : Billions of dollars in AI and cloud data centre projects are sweeping across Nigeria, South Africa, Kenya, and Egypt—but building facilities is only half the battle. Industry leaders from Rack Centre, Africa Data Centres, and IBTC unpack the operational talent bottleneck threaten...
+- **Statut** : [ ] à trier
+
+### Le Bénin et le Royaume-Uni veulent développer leurs échanges économiques
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-royaume-uni-echanges-investissements-decembre-2026/
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Les échanges de biens et de services entre les deux pays ont atteint 67 millions de livres sterling sur les douze mois achevés en juin 2026, selon Londres....
+- **Statut** : [ ] à trier
+
+### À Cotonou, les douanes de l’UEMOA veulent accélérer la circulation des marchandises
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-forum-douanes-uemoa-modernisation-decembre-2026/
+- **Thèmes** : Économie (UEMOA)
+- **Résumé (extrait automatique)** : Le forum régional ouvert mardi doit déboucher le 18 décembre sur des recommandations pour simplifier les formalités douanières....
+- **Statut** : [ ] à trier
+
+### À Cotonou, la CEDEAO prépare des statistiques comparables entre ses États membres
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-cotonou-cedeao-harmonisation-statistiques-decembre-2026/
+- **Thèmes** : Économie (commerce, CEDEAO)
+- **Résumé (extrait automatique)** : Six ateliers régionaux ouverts le 15 décembre doivent notamment préparer des méthodes communes pour mesurer le commerce et les migrations....
+- **Statut** : [ ] à trier
+
+### Afrique du Sud : la CEDEAO réclame des enquêtes sur les violences xénophobes
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/afrique-du-sud-la-cedeao-reclame-des-enquetes-sur-les-violences-xenophobes/
+- **Thèmes** : Économie (CEDEAO)
+- **Résumé (extrait automatique)** : Réunis à Abuja, les dirigeants ouest-africains ont confié à la Commission une mission de coordination avec le Ghana en vue d’une réponse continentale....
+- **Statut** : [ ] à trier
+
+### Bénin : les missions de l’agence de surveillance de la microfinance redistribuées après sa dissolution
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-anssfd-dissolution-supervision-microfinance-decembre-2026/
+- **Thèmes** : Finance (microfinance)
+- **Résumé (extrait automatique)** : La liquidation de l’ANSSFD est confiée au directeur général des Participations de l’État. Deux directions du ministère des Finances reprennent ses attributions....
+- **Statut** : [ ] à trier
+
+### Mali : 500 millions de dollars annoncés pour le nouveau partenariat avec la Banque mondiale
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/mali-500-millions-de-dollars-annonces-pour-le-nouveau-partenariat-avec-la-banque-mondiale/
+- **Thèmes** : Économie (Banque mondiale) ; Finance (banque)
+- **Résumé (extrait automatique)** : L’enveloppe annoncée lundi à Bamako s’inscrit dans le cadre de coopération 2026-2031, qui privilégie l’emploi, l’agriculture et l’énergie....
+- **Statut** : [ ] à trier
+
+### UEMOA : le Bénin affiche la plus forte croissance économique avec 8,1 % au 3e trimestre 2026
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/uemoa-le-benin-affiche-la-plus-forte-croissance-economique-avec-81-au-3e-trimestre-2026/
+- **Thèmes** : Économie (économie, économique, croissance, UEMOA)
+- **Résumé (extrait automatique)** : Le Bénin arrive en tête des économies de l’Union économique et monétaire ouest-africaine (UEMOA) au troisième trimestre 2026. Avec une croissance de 8,1 %, le pays devance ses sept partenaires et dépasse de 2,3 points la moyenne régionale, établie à 5,8 %. Ces performances ressor...
+- **Statut** : [ ] à trier
+
+### Cedeao : les voyageurs pourront utiliser leur carte biométrique dès janvier 2027
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/cedeao-les-voyageurs-pourront-utiliser-leur-carte-biometrique-des-janvier-2027/
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Résumé (extrait automatique)** : Les ressortissants des pays membres de la Communauté économique des États de l’Afrique de l’Ouest (Cedeao) pourront utiliser la carte nationale d’identité biométrique communautaire pour leurs déplacements dans la sous-région à compter du 1er janvier 2027. La décision a été réaffi...
+- **Statut** : [ ] à trier
+
+### Bénin : huit jours de Vodun Days, les retombées économiques attendues à Ouidah
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/benin-huit-jours-de-vodun-days-les-retombees-economiques-attendues-a-ouidah/
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Du 2 au 9 janvier 2027, Ouidah accueillera la quatrième édition des Vodun Days avec une programmation exceptionnellement étendue à huit jours. Au-delà des célébrations culturelles et spirituelles, cette nouvelle formule fait espérer une activité économique plus soutenue dans la c...
+- **Statut** : [ ] à trier
+
