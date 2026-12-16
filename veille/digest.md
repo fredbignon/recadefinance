@@ -6265,3 +6265,237 @@ Le président béninois Romuald Wadagni (photo) a ...
 - **Résumé (extrait automatique)** : Du 2 au 9 janvier 2027, Ouidah accueillera la quatrième édition des Vodun Days avec une programmation exceptionnellement étendue à huit jours. Au-delà des célébrations culturelles et spirituelles, cette nouvelle formule fait espérer une activité économique plus soutenue dans la c...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-16
+
+### Bénin : un fonds industriel de 100 milliards de FCFA avec l’appui d’IFC
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/16/benin-un-fonds-industriel-de-100-milliards-de-fcfa-avec-lappui-difc/
+- **Thèmes** : Économie (Banque mondiale, FCFA) ; Finance (banque)
+- **Résumé (extrait automatique)** : Le gouvernement béninois et la Société financière internationale (IFC), membre du Groupe de la Banque mondiale, ont signé, le 15 décembre 2026 à Cotonou, un protocole d’accord visant à accompagner la structuration, l’opérationnalisation et la viabilité à long terme du Fonds de dé...
+- **Statut** : [ ] à trier
+
+### Ghana : le bénéfice des banques recule de 21,7 % à fin octobre 2026
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/16/ghana-le-benefice-des-banques-recule-de-217-a-fin-octobre-2026/
+- **Thèmes** : Finance (banque) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Les banques ghanéennes ont dégagé un bénéfice net de 9,9 milliards de cedis (GH¢), (832 millions USD), sur les dix premiers mois de 2026, en baisse de 21,7 % sur un an, selon les données de la Banque du Ghana publiées en décembre. Le résultat avant impôts a diminué de 22,4 %, à 1...
+- **Statut** : [ ] à trier
+
+### Tanzanie : AM Best confirme les notations de Tanzania Re avec une perspective stable
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/16/tanzanie-am-best-confirme-les-notations-de-tanzania-re-avec-une-perspective-stable/
+- **Thèmes** : Économie (notation) ; Finance (crédit)
+- **Résumé (extrait automatique)** : AM Best a confirmé les notes de solidité financière « B » (Satisfaisante) et de crédit émetteur à long terme « bb+ » (Satisfaisante) de Tanzania Reinsurance Company Ltd. (TAN RE), le réassureur tanzanien. Les perspectives associées à ces deux notations restent stables, traduisant...
+- **Statut** : [ ] à trier
+
+### Notation: S&P Global prend le contrôle majoritaire d’Agusto & Co
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/16/notation-sp-global-prend-le-controle-majoritaire-dagusto-co/
+- **Thèmes** : Économie (notation, S&P) ; Finance (crédit)
+- **Résumé (extrait automatique)** : S&#38;P Global Ratings a finalisé l’acquisition d’une participation majoritaire dans l’agence de notation nigériane Agusto &#38; Co, renforçant sa présence sur le marché africain de l’évaluation du risque de crédit. Basée au Nigeria, Agusto couvre également le Ghana, le Rwanda et...
+- **Statut** : [ ] à trier
+
+### Africa Specialty Risks décroche la note « A- » de S&P Global Ratings avec une perspective stable
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/16/africa-specialty-risks-decroche-la-note-a-de-sp-global-ratings-avec-une-perspective-stable/
+- **Thèmes** : Économie (S&P) ; Finance (assurance, crédit)
+- **Résumé (extrait automatique)** : Africa Specialty Risks (ASR), groupe spécialisé dans la (ré)assurance des marchés émergents, a annoncé, le mardi 15 décembre 2026, l’attribution à sa filiale ASR Re Ltd de la note de solidité financière « A- » par S&#38;P Global Ratings, assortie d’une perspective stable. L’agenc...
+- **Statut** : [ ] à trier
+
+### La Côte d’Ivoire mobilise 110 milliards FCFA au niveau du marché financier de l’UMOA
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/16/la-cote-divoire-mobilise-110-milliards-fcfa-au-niveau-du-marche-financier-de-lumoa/
+- **Thèmes** : Économie (UMOA, FCFA) ; Finance (obligation, marché financier)
+- **Résumé (extrait automatique)** : A l’issue d’une émission d’adjudication simultanée de bons assimilables du trésor (BAT) de maturité 364 jours et d’obligations assimilables du trésor (OAT) de 3, 5 et 7 ans organisée le mardi 15 décembre 2026 au niveau du marché financier de l’Union Monétaire Ouest Africaine (UMO...
+- **Statut** : [ ] à trier
+
+### ECO de la CEDEAO : les sept dossiers qui divisent les États
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/16/eco-de-la-cedeao-les-sept-dossiers-qui-divisent-les-etats/
+- **Thèmes** : Économie (CEDEAO, franc CFA) ; Finance (banque, paiement)
+- **Résumé (extrait automatique)** : Siège de la future banque centrale, droits de vote, répartition des postes de direction, mutualisation des réserves de change, devenir du franc CFA, système régional de paiement et fonds de stabilisation : derrière la polémique sur l&#8217;impression des billets en France, les né...
+- **Statut** : [ ] à trier
+
+### Gabon : le Conseil des ministres adopte un projet de loi pour encadrer le crédit-bail
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1612-144500-gabon-le-conseil-des-ministres-adopte-un-projet-de-loi-pour-encadrer-le-credit-bail
+- **Thèmes** : Économie (FCFA) ; Finance (crédit)
+- **Résumé (extrait automatique)** : Le texte vise à structurer le marché du crédit-bail et à faciliter le financement des équipements des entreprises. Son adoption intervient alors que la SFI estime le potentiel de ce secteur au Gabon entre 180 et 200 milliards FCFA, tandis que les acteurs du secteur plaident depui...
+- **Statut** : [ ] à trier
+
+### Orange multiplie par six la capacité de son réseau Djoliba pour mieux connecter l’Afrique de l’Ouest
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/1612-144494-orange-multiplie-par-six-la-capacite-de-son-reseau-djoliba-pour-mieux-connecter-l-afrique-de-l-ouest
+- **Thèmes** : Finance climatique et durabilité (résilience)
+- **Résumé (extrait automatique)** : Dès décembre 2026, la capacité de Djoliba passera de 400 Gbit/s à 2,4 Tbit/s dans les huit pays couverts par le réseau. L’objectif est de renforcer la résilience des communications et répondre aux besoins croissants des opérateurs et des entreprises. Le réseau s’étendra par aille...
+- **Statut** : [ ] à trier
+
+### Guinée : un budget de 96 millions USD pour soutenir les ambitions minières en 2027
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/1612-144493-guinee-un-budget-de-96-millions-usd-pour-soutenir-les-ambitions-minieres-en-2027
+- **Thèmes** : Économie (économie, budget)
+- **Résumé (extrait automatique)** : De la bauxite à l’or, en passant par le minerai de fer, le secteur minier figure parmi les principaux moteurs de l’économie guinéenne. Avec l’entrée en production du mégaprojet Simandou et le développement d’autres initiatives de valorisation, le pays entend davantage tirer profi...
+- **Statut** : [ ] à trier
+
+### Burkina Faso : 132 millions $ pour construire un CHRU de 500 lits à Fada N’Gourma
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1612-144492-burkina-faso-132-millions-pour-construire-un-chru-de-500-lits-a-fada-n-gourma
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Doté d’équipements spécialisés et d’infrastructures dédiées à la formation médicale, le futur établissement doit contribuer à réduire les évacuations sanitaires vers Ouagadougou et à améliorer la prise en charge des patients dans l’est du pays.
+Le gouvernement burkinabè a procédé...
+- **Statut** : [ ] à trier
+
+### Éthiopie : Ethio Telecom élargit les possibilités de paiement international avec une carte virtuelle
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/1612-144491-ethiopie-ethio-telecom-elargit-les-possibilites-de-paiement-international-avec-une-carte-virtuelle
+- **Thèmes** : Finance (paiement) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Les paiements numériques gagnent du terrain en Afrique, portés par l'extension des usages mobiles et la diversification des services financiers. Cette évolution ouvre de nouvelles perspectives pour les opérateurs télécoms, qui cherchent à élargir leurs activités au-delà de la con...
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : 85 millions $ de l’AFD pour renforcer le financement des PME
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1612-144489-cote-d-ivoire-85-millions-de-l-afd-pour-renforcer-le-financement-des-pme
+- **Thèmes** : Économie (FCFA) ; Finance (crédit)
+- **Résumé (extrait automatique)** : A travers la deuxième phase du programme Choose Africa, financée par l’Agence française de développement (AFD), la Côte d’Ivoire entend faciliter l’accès au crédit et à l’accompagnement des start-up, TPE et PME. Cette initiative s’inscrit dans une stratégie plus large de développ...
+- **Statut** : [ ] à trier
+
+### Aramex mise sur les plateformes logistiques pour étendre son réseau en Afrique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/1612-144486-aramex-mise-sur-les-plateformes-logistiques-pour-etendre-son-reseau-en-afrique
+- **Thèmes** : Économie (ZLECAf)
+- **Résumé (extrait automatique)** : La fragmentation des marchés, les coûts du transport intérieur et les formalités douanières compliquent encore la circulation des marchandises en Afrique, malgré les ambitions d’intégration commerciale portées par la ZLECAf.
+Aramex prévoit d’élargir ses activités sur le continent...
+- **Statut** : [ ] à trier
+
+### NSIA Banque CI : une campagne spéciale Prêt Personnel Ordinaire pour les projets de ses clients
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1612-144482-nsia-banque-ci-une-campagne-speciale-pret-personnel-ordinaire-pour-les-projets-de-ses-clients
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : Dans le cadre de sa politique d'accompagnement des particuliers, NSIA Banque Côte d'Ivoire lance une campagne dédiée au Prêt Personnel, qui se déroulera du 8 décembre 2026 au 15 janvier 2027 sur l'ensemble de son réseau d'agences.
+Cette campagne a pour objectif d'accompagner les ...
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : le bénéfice de Solibra progresse de 11 % au troisième trimestre, mais la marge recule
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1612-144481-cote-d-ivoire-le-benefice-de-solibra-progresse-de-11-au-troisieme-trimestre-mais-la-marge-recule
+- **Thèmes** : Économie (croissance, FCFA) ; Finance (BRVM, bourse)
+- **Résumé (extrait automatique)** : La filiale du groupe Castel renoue avec la croissance de ses bénéfices après un deuxième trimestre moins favorable. L’accélération des ventes de boissons ne se traduit toutefois pas par une amélioration de sa marge nette.
+La Société de limonaderies et boissons rafraîchissantes d’...
+- **Statut** : [ ] à trier
+
+### CEMAC : la BEAC maintient son taux directeur à 4,5 % et se penche sur le risque souverain bancaire
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1612-144480-cemac-la-beac-maintient-son-taux-directeur-a-4-5-et-se-penche-sur-le-risque-souverain-bancaire
+- **Thèmes** : Économie (inflation, dette, taux directeur, politique monétaire) ; Finance (banque, bancaire, marché financier)
+- **Résumé (extrait automatique)** : Malgré une inflation contenue et une amélioration attendue des réserves de change, la banque centrale maintient ses conditions de refinancement. En parallèle, elle engage une réflexion sur l’exposition des banques commerciales aux dettes publiques, dans une région où les États so...
+- **Statut** : [ ] à trier
+
+### Les Émirats arabes unis renforcent leur présence dans le secteur électrique aux Comores
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/1612-144476-les-emirats-arabes-unis-renforcent-leur-presence-dans-le-secteur-electrique-aux-comores
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Les Émirats arabes unis s’imposent progressivement comme un partenaire majeur du développement du solaire en Afrique. Dans l'archipel des Comores, fortement dépendant des importations de diesel, la diversification du parc électrique revêt une importance autant économique qu’énerg...
+- **Statut** : [ ] à trier
+
+### Le Togo recherche 114,5 millions $ auprès des épargnants de l’UMOA
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1612-144475-le-togo-recherche-114-5-millions-aupres-des-epargnants-de-l-umoa
+- **Thèmes** : Économie (UMOA, FCFA) ; Finance (marché financier)
+- **Résumé (extrait automatique)** : Pour cette nouvelle opération sur le marché obligataire régional, le Trésor togolais maintient les conditions de rémunération de ses précédents emprunts de l’année, avec des taux d’intérêt compris entre 6,50&nbsp;% et 6,70&nbsp;%.
+Le Togo ambitionne de mobiliser 70 milliards FCFA...
+- **Statut** : [ ] à trier
+
+### Burkina Faso : Shelter Afrique décaisse 9,8 millions $ à la Banque postale pour le logement
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1612-144474-burkina-faso-shelter-afrique-decaisse-9-8-millions-a-la-banque-postale-pour-le-logement
+- **Thèmes** : Économie (FCFA) ; Finance (banque)
+- **Résumé (extrait automatique)** : Cette enveloppe constitue la première tranche d’un financement global de 9 milliards FCFA (14,7 millions&nbsp;$) destiné à soutenir l’habitat dans le pays. Le partenariat prévoit notamment de contribuer à la construction de 800 logements et d’accompagner les promoteurs immobilier...
+- **Statut** : [ ] à trier
+
+### L’Égypte prépare le lancement du premier parc éolien de plus de 1 GW en Afrique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/1612-144472-l-egypte-prepare-le-lancement-du-premier-parc-eolien-de-plus-de-1-gw-en-afrique
+- **Thèmes** : Finance climatique et durabilité (énergies renouvelables)
+- **Résumé (extrait automatique)** : En Égypte, les investissements privés dans les énergies renouvelables se traduisent par des installations de plus en plus grandes. La filière éolienne, qui concentre une grande partie des projets prévus d’ici 2030, illustre cette évolution.&nbsp;
+L’Égypte se rapproche de la mise ...
+- **Statut** : [ ] à trier
+
+### Madagascar : de nouveaux centres prévus pour renforcer les compétences numériques
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/1612-144471-madagascar-de-nouveaux-centres-prevus-pour-renforcer-les-competences-numeriques
+- **Thèmes** : Économie (Banque mondiale) ; Finance (banque) ; Data et IA (transformation numérique, numérique)
+- **Résumé (extrait automatique)** : L’accélération de la transformation numérique ouvre de nouvelles perspectives d’emploi pour les jeunes en Afrique. Selon la Banque mondiale, 230 millions d’emplois sur le continent nécessiteront des compétences numériques d’ici 2030.
+Madagascar prévoit de déployer de nouveaux cen...
+- **Statut** : [ ] à trier
+
+### Orange Summer Challenge 2026 : ADIA, la solution assistant IA, gagne le premier prix et empoche 4 millions FCFA
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/orange-summer-challenge-2026-adia-la-solution-assistant-ia-gagne-le-premier-prix-et-empoche-4-millions-fcfa/
+- **Thèmes** : Économie (FCFA) ; Data et IA (IA)
+- **Résumé (extrait automatique)** : La 6e édition d’Orange Summer Challenge vient de livrer son verdict au terme d’une finale. Le groupe ADIA s’est démarqué en remportant le premier prix, salué par le jury pour l’utilité et l’originalité de sa solution technologique. Un assistant intelligent en langues locales remp...
+- **Statut** : [ ] à trier
+
+### Fintech : Flutterwave s’étend à Hong Kong pour connecter les entreprises chinoises à l’Afrique
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/fintech-flutterwave-setend-a-hong-kong-pour-connecter-les-entreprises-chinoises-a-lafrique/
+- **Thèmes** : Finance (fintech, paiement)
+- **Résumé (extrait automatique)** : Flutterwave s&#8217;associe à Nuvion en matière de licences à Hong Kong pour lancer son infrastructure, qui compte un vaste réseau de paiements africains. Objectif, connecter les entreprises chinoises aux marchés africains. Rappelons que la startup licorne africaine Flutterwave, ...
+- **Statut** : [ ] à trier
+
+### Egyptian fintech Bokra raises $7.4 million, eyes Nigerian expansion
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/16/bokra-raises-7-4-million-eyes-nigeria/
+- **Thèmes** : Finance (fintech)
+- **Résumé (extrait automatique)** : Bokra has raised $7.4 million in a Pre-Series A funding round to strengthen its operations in Egypt and expand to Nigeria in 2027....
+- **Statut** : [ ] à trier
+
+### Bourses universitaires au Bénin : le gouvernement veut privilégier certaines filières
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-bourses-universitaires-filieres-prioritaires-parakou-decembre-2026/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : À Parakou, le représentant des étudiants a également demandé un service local des bourses et un véhicule pour leurs stages à Baka....
+- **Statut** : [ ] à trier
+
+### Industrialisation du Bénin : l’IFC accompagne la mise en place d’un fonds de 100 milliards FCFA
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-letat-sassocie-a-la-societe-financiere-internationale-pour-batir-le-fonds-de-developpement-industriel/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le Bénin et la Société financière internationale (IFC) ont signé, mardi 15 décembre 2026 à Cotonou, un protocole d’accord pour accompagner la mise en place du Fonds de développement industriel. Le gouvernement entend s’appuyer sur l’expertise de l’institution pour faciliter l’acc...
+- **Statut** : [ ] à trier
+
+### UEMOA : pourquoi l’excédent commercial ne suffit pas à équilibrer le compte courant
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/uemoa-excedent-commercial-deficit-courant-troisieme-trimestre-2026/
+- **Thèmes** : Économie (PIB, déficit, UEMOA)
+- **Résumé (extrait automatique)** : Le déficit des services et celui des revenus absorbent les gains tirés des échanges de marchandises. Au troisième trimestre 2026, le compte courant de l’Union affiche un solde négatif de 4,5 % du PIB....
+- **Statut** : [ ] à trier
+
+### Sénégal : le programme du FMI de 2,2 milliards de dollars pourrait être examiné le 22 décembre
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-le-programme-du-fmi-de-22-milliards-de-dollars-pourrait-etre-examine-le-22-decembre/
+- **Thèmes** : Économie (FMI, budget)
+- **Résumé (extrait automatique)** : L’institution n’a pas confirmé la date évoquée par Reuters. Dakar a désormais mis en vigueur son budget 2027 par décret....
+- **Statut** : [ ] à trier
+
+### Intégration régionale: la carte nationale d’identité biométrique suffira pour voyager dans la CEDEAO dès janvier 2027
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/integration-regionale-la-carte-nationale-didentite-biometrique-suffira-pour-voyager-dans-la-cedeao-des-janvier-2027/
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Résumé (extrait automatique)** : À compter du 1er janvier 2027, les ressortissants des États membres de la Communauté économique des États de l’Afrique de l’Ouest (CEDEAO) pourront circuler librement au sein de l’espace communautaire sur simple présentation de leur carte nationale d’identité biométrique, sans ex...
+- **Statut** : [ ] à trier
+
+### Budget 2026 du Bénin : les députés examinent l’exécution des dépenses à fin septembre
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-deputes-execution-budget-septembre-2026-grand-popo/
+- **Thèmes** : Économie (budget)
+- **Résumé (extrait automatique)** : Réunis à Grand-Popo, les membres de la commission des finances préparent une note destinée à éclairer le contrôle parlementaire....
+- **Statut** : [ ] à trier
+
+### Bénin: les acteurs publics et la Banque mondiale mobilisés pour l’essor de l’AgriTech à Cotonou
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-les-acteurs-publics-et-la-banque-mondiale-mobilises-pour-lessor-de-lagritech-a-cotonou/
+- **Thèmes** : Économie (Banque mondiale) ; Finance (banque) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Réunis à Cotonou le lundi 14 décembre 2026 à l’occasion de la Journée AgriTechs du Bénin 2026, les pouvoirs publics, le Groupe de la Banque mondiale, les institutions financières et les entreprises technologiques ont appelé à renforcer leur synergie pour faire du numérique un vér...
+- **Statut** : [ ] à trier
+
