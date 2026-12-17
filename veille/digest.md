@@ -6499,3 +6499,183 @@ Madagascar prévoit de déployer de nouveaux cen...
 - **Résumé (extrait automatique)** : Réunis à Cotonou le lundi 14 décembre 2026 à l’occasion de la Journée AgriTechs du Bénin 2026, les pouvoirs publics, le Groupe de la Banque mondiale, les institutions financières et les entreprises technologiques ont appelé à renforcer leur synergie pour faire du numérique un vér...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-17
+
+### Maroc: Fitch abaisse la note de BMCI après le départ de BNP Paribas
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/17/maroc-fitch-abaisse-la-note-de-bmci-apres-le-depart-de-bnp-paribas/
+- **Thèmes** : Économie (Fitch, commerce) ; Finance (banque)
+- **Résumé (extrait automatique)** : Fitch Ratings a abaissé la note nationale à long terme de la Banque marocaine pour le commerce et l’industrie (BMCI) de AA+(mar) à AA−(mar), à la suite de la cession des 67 % détenus par BNP Paribas à Holmarcom Finance Company. La perspective reste stable et la note à court terme...
+- **Statut** : [ ] à trier
+
+### Namibie : l’industrialisation verte pourrait générer 1,2 milliard de dollars de valeur ajoutée et 7 900 emplois d’ici 2050
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/17/namibie-lindustrialisation-verte-pourrait-generer-12-milliard-de-dollars-de-valeur-ajoutee-et-7-900-emplois-dici-2050/
+- **Thèmes** : Finance climatique et durabilité (développement durable)
+- **Résumé (extrait automatique)** : Selon le rapport de l’Institut international du développement durable (IISD), le plan directeur d’industrialisation verte de la Namibie pourrait générer environ 1,2 milliard de dollars américains (USD), soit 20,4 milliards de dollars namibiens (NAD), de valeur ajoutée, et créer j...
+- **Statut** : [ ] à trier
+
+### Nigeria : le pari boursier de Dangote sur Jaiz Bank lui rapporte 15 millions USD en une semaine
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/17/nigeria-le-pari-boursier-de-dangote-sur-jaiz-bank-lui-rapporte-15-millions-usd-en-une-semaine/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : La participation d’Aliko Dangote dans Jaiz Bank atteint désormais une valeur estimée à 52,8 millions USD, portée par la hausse du titre à la Bourse nigériane après le renforcement de sa position au capital. Le 9 décembre 2026, Dangote Industries a acquis près de 5 milliards d’act...
+- **Statut** : [ ] à trier
+
+### Air Côte d’Ivoire : 35 milliards de FCFA pour bâtir un centre de maintenance aéronautique à Abidjan
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/17/air-cote-divoire-35-milliards-de-fcfa-pour-batir-un-centre-de-maintenance-aeronautique-a-abidjan/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le gouvernement ivoirien a franchi une étape décisive en adoptant, lors du conseil des ministres du mercredi 16 décembre 2026, un décret ratifiant un accord de prêt de 35 milliards de FCFA. Cette enveloppe permettra d’assurer le financement partiel du projet de construction d’un ...
+- **Statut** : [ ] à trier
+
+### Sanlam Life : AM Best confirme ses notes « A- » et souligne la solidité du groupe
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/17/sanlam-life-am-best-confirme-ses-notes-a-et-souligne-la-solidite-du-groupe/
+- **Thèmes** : Économie (notation) ; Finance (crédit)
+- **Résumé (extrait automatique)** : ‎L’agence internationale de notation AM Best a confirmé la note de solidité financière de « A- » (Excellente) et la note de crédit émetteur à long terme de « a- » (Excellente) de Sanlam Life Insurance Limited (Sanlam Life), en Afrique du Sud. Les perspectives associées à ces deux...
+- **Statut** : [ ] à trier
+
+### Continental Reinsurance : AM Best confirme ses notations avant son entrée en Bourse
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/17/continental-reinsurance-am-best-confirme-ses-notations-avant-son-entree-en-bourse/
+- **Thèmes** : Économie (notation) ; Finance (crédit, bourse)
+- **Résumé (extrait automatique)** : ‎Continental Reinsurance conserve la confiance de l’agence internationale de notation AM Best. Le réassureur a annoncé, le 17 décembre 2026, la confirmation de ses notes de solidité financière à « B+ » (Bonne) et de crédit émetteur à long terme à « bbb- » (Bonne). Les perspective...
+- **Statut** : [ ] à trier
+
+### Banquiers des États de l’UEMOA : qui finance qui ?
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/17/banquiers-des-etats-de-luemoa-qui-finance-qui/
+- **Thèmes** : Économie (économique, UEMOA)
+- **Résumé (extrait automatique)** : Ecobank, Coris Bank et Orabank occupent une position centrale dans les circuits de financement des huit États de l’Union économique et monétaire ouest-africaine (UEMOA). Le classement 2025 des spécialistes en valeurs du Trésor (SVT), croisé avec les dernières adjudications souver...
+- **Statut** : [ ] à trier
+
+### Burkina Faso : sur UMOA-Titres, Ouagadougou lève 92 % de son dernier emprunt sur son marché domestique
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/17/burkina-faso-sur-umoa-titres-ouagadougou-leve-92-de-son-dernier-emprunt-sur-son-marche-domestique/
+- **Thèmes** : Économie (UMOA, FCFA, UMOA-Titres)
+- **Résumé (extrait automatique)** : Le Trésor burkinabè, dont Coris Bank International et Ecobank Burkina sont les deux premiers spécialistes en valeurs du Trésor (SVT) au classement 2025, a mobilisé 30 milliards de FCFA (51 millions de dollars) le 16 décembre 2026. La place financière burkinabè concentre 92 % des ...
+- **Statut** : [ ] à trier
+
+### Michel Vialatte : « Le vrai saut du partenariat franco-marocain passe par la coproduction industrielle »
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/17/michel-vialatte-le-vrai-saut-du-partenariat-franco-marocain-passe-par-la-coproduction-industrielle/
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Entre rapprochement diplomatique et impératif de résultats économiques, le partenariat entre Paris et Rabat aborde une nouvelle phase. Dans cet entretien avec Financial Afrik, Michel Vialatte, consultant-expert en gouvernance et affaires publiques, décrypte les acquis, les points...
+- **Statut** : [ ] à trier
+
+### Terminal pétrolier de Kribi : comment PG & Partners a structuré le financement d’une infrastructure stratégique
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/16/terminal-petrolier-de-kribi-comment-pg-partners-a-structure-le-financement-dune-infrastructure-strategique/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Pour financer le futur terminal à hydrocarbures de Kribi, au Cameroun, PG &#38; Partners a conçu un montage financier de 257 milliards de FCFA reposant sur deux emprunteurs et des mécanismes de financement distincts. Une opération d’ingénierie financière qui illustre les enjeux d...
+- **Statut** : [ ] à trier
+
+### Le Nigeria mise sur le guichet unique pour accélérer les procédures d'exportations
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/1712-144535-le-nigeria-mise-sur-le-guichet-unique-pour-accelerer-les-procedures-dexportations
+- **Thèmes** : Économie (exportations)
+- **Résumé (extrait automatique)** : La multiplication des formalités administratives et le manque de coordination entre les organismes de contrôle complexifient les opérations commerciales au Nigeria. Abuja cherche à réduire ces contraintes, dans un contexte où la diversification des recettes extérieures passe auss...
+- **Statut** : [ ] à trier
+
+### Burkina Faso : 93 millions $ investis dans un nouveau centre de cancérologie à Ouagadougou
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1712-144534-burkina-faso-93-millions-investis-dans-un-nouveau-centre-de-cancerologie-a-ouagadougou
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Avec des équipements de médecine nucléaire, de radiothérapie et d'imagerie médicale avancée, la nouvelle infrastructure doit renforcer les capacités nationales de prise en charge des cancers. Le gouvernement entend notamment limiter les évacuations sanitaires à l'étranger et amél...
+- **Statut** : [ ] à trier
+
+### Sénégal : la Banque mondiale prépare 490 millions $ après le règlement des arriérés par Dakar
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1712-144529-senegal-la-banque-mondiale-prepare-490-millions-apres-le-reglement-des-arrieres-par-dakar
+- **Thèmes** : Économie (FMI, Banque mondiale) ; Finance (banque) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Mardi 22 décembre pourrait être une journée décisive pour les finances publiques sénégalaises. Alors que le FMI devrait se pencher sur un programme de 2,2 milliards&nbsp;$, la Banque mondiale prévoit d’examiner le même jour deux opérations, dont l’une ouvre la voie à une série de...
+- **Statut** : [ ] à trier
+
+### Zambie : MTN renforce son offre haut débit avec la fibre optique à domicile
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/1712-144528-zambie-mtn-renforce-son-offre-haut-debit-avec-la-fibre-optique-a-domicile
+- **Thèmes** : Data et IA (transformation numérique, numérique)
+- **Résumé (extrait automatique)** : La transformation numérique en Afrique s’accompagne d’une hausse des besoins en connectivité, tant pour les particuliers que pour les entreprises. Face à cette demande, les opérateurs télécoms cherchent à diversifier leurs infrastructures et à améliorer la qualité des accès à Int...
+- **Statut** : [ ] à trier
+
+### Afrique de l’Ouest : le pari de la BIDC pour transformer les économies
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1712-144526-afrique-de-l-ouest-le-pari-de-la-bidc-pour-transformer-les-economies
+- **Thèmes** : Économie (économie, économique, croissance, CEDEAO) ; Finance (banque) ; Finance climatique et durabilité (résilience)
+- **Résumé (extrait automatique)** : Dans une région où les besoins d’investissement se heurtent à la raréfaction des capitaux de long terme, la Banque d’Investissement et de Développement de la CEDEAO (BIDC) entend jouer un rôle plus structurant. Sa Stratégie «&nbsp;Croissance, Résilience et Optimisation&nbsp;» des...
+- **Statut** : [ ] à trier
+
+### Le Bénin s’associe à la SFI pour mettre en place un fonds de financement industriel
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1712-144515-le-benin-s-associe-a-la-sfi-pour-mettre-en-place-un-fonds-de-financement-industriel
+- **Thèmes** : Économie (croissance) ; Finance (banque)
+- **Résumé (extrait automatique)** : Le Bénin accélère sa politique d’industrialisation, notamment à travers la Zone industrielle de Glo-Djigbé (GDIZ), qui comptait plus de 20 unités industrielles en activité en septembre 2026. Cette dynamique s’est traduite par une croissance de 9,7&nbsp;% du secteur industriel en ...
+- **Statut** : [ ] à trier
+
+### Sénégal : le projet de loi de finances 2027 entre en vigueur par décret
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1712-144513-senegal-le-projet-de-loi-de-finances-2027-entre-en-vigueur-par-decret
+- **Thèmes** : Économie (budget, déficit, FCFA)
+- **Résumé (extrait automatique)** : Le président sénégalais, Bassirou Diomaye Faye (photo), a signé un décret mettant en vigueur le projet de Loi de finances initiale (LFI) pour l’exercice 2027, selon un  communiqué  de la présidence publié le lundi 14 décembre. Cela fait suite au rejet, le mercredi 18 novembre, de...
+- **Statut** : [ ] à trier
+
+### Irrigation : la Zambie accélère la réalisation de ses ambitions à l’horizon 2031
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-agro/1712-144511-irrigation-la-zambie-accelere-la-realisation-de-ses-ambitions-a-l-horizon-2031
+- **Thèmes** : Finance climatique et durabilité (climat, résilience)
+- **Résumé (extrait automatique)** : En Afrique subsaharienne, l’irrigation est identifiée comme un levier majeur d’amélioration de la productivité agricole. Malgré son important potentiel, la Zambie peine encore à exploiter pleinement ses ressources hydriques pour développer les cultures irriguées.
+Le gouvernement ...
+- **Statut** : [ ] à trier
+
+### 153e session du CA : la BOAD porte ses financements approuvés en 2026 à 1 441,74 milliards FCFA
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1612-144509-153e-session-du-ca-la-boad-porte-ses-financements-approuves-en-2026-a-1-441-74-milliards-fcfa
+- **Thèmes** : Économie (FCFA) ; Finance (banque, BOAD)
+- **Résumé (extrait automatique)** : Monsieur Serge EKUE, Président du Conseil d’Administration, Président de l’Institution, a présidé les travaux de la 153ème réunion du Conseil d’Administration de la Banque Ouest Africaine de Développement (BOAD), tenue en son siège à Lomé, au Togo.
+Après avoir adopté l’ordre du j...
+- **Statut** : [ ] à trier
+
+### Télécom : 5 cas pratiques de transformation du quotidien des Africains par la connectivité (GSMA)
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/telecom-5-cas-pratiques-de-transformation-du-quotidien-des-africains-par-la-connectivite-gsma/
+- **Thèmes** : Économie (économique) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : La connectivité apporte des changements au niveau économique et social lorsqu&#8217;elle répond aux besoins de la population. Le rapport de la GSMA Advancing digital Connectivity in Africa révèle comment 5 pays africains se servent du numérique pour soigner à distance, renforcer ...
+- **Statut** : [ ] à trier
+
+### Tunisia Tech Week – Dakar 2026 : le numérique et l’IA au cœur de la coopération tuniso-sénégalaise
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/tunisia-tech-week-dakar-2026-le-numerique-et-lia-au-coeur-de-la-cooperation-tuniso-senegalaise/
+- **Thèmes** : Économie (économique) ; Data et IA (IA, numérique)
+- **Résumé (extrait automatique)** : La Tunisia Tech Week 2026 s&#8217;est ouverte, ce mercredi 16 décembre, à Dakar, avec une conférence économique et technologique et des rencontres B2B. L&#8217;événement se tient jusqu’au 19 décembre et réunit une forte délégation tunisienne et des acteurs sénégalais autour du nu...
+- **Statut** : [ ] à trier
+
+### Sénégal : Diomaye Faye exige le paiement à temps des producteurs d’arachide
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-diomaye-faye-exige-le-paiement-a-temps-des-producteurs-darachide/
+- **Thèmes** : Économie (FCFA) ; Finance (paiement)
+- **Résumé (extrait automatique)** : Le chef de l’État demande un suivi rapproché de la collecte, ouverte depuis le 3 décembre, et le respect du prix plancher de 305 FCFA le kilo....
+- **Statut** : [ ] à trier
+
+### UEMOA : le déficit budgétaire se creuse de 702 milliards FCFA en neuf mois
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/uemoa-deficit-budgetaire-neuf-mois-septembre-2026-bceao/
+- **Thèmes** : Économie (déficit, UEMOA, BCEAO, FCFA)
+- **Résumé (extrait automatique)** : La hausse des dépenses de personnel, des transferts et des investissements dépasse celle des ressources publiques, selon le rapport monétaire de décembre de la BCEAO....
+- **Statut** : [ ] à trier
+
+### Grand-Popo : les recettes propres progressent de 25,5 millions FCFA à fin novembre
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/grand-popo-recettes-propres-hausse-25-millions-novembre-2026/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le bilan présenté le 15 décembre lors de la tournée préfectorale fait ressortir une hausse de 8,8 % sur un an, malgré un objectif de mobilisation encore loin d’être atteint....
+- **Statut** : [ ] à trier
+
+### Après ses projets de raffineries en Afrique, Dangote va construire une clinique pour la CEDEAO
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/apres-ses-projets-de-raffineries-en-afrique-dangote-va-construire-une-clinique-pour-la-cedeao/
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Résumé (extrait automatique)** : Le groupe Dangote s&#8217;apprête à réaliser une infrastructure sanitaire pour la Communauté économique des États de l&#8217;Afrique de l&#8217;Ouest (CEDEAO). Le projet porte sur la construction d&#8217;une clinique moderne au siège de l&#8217;organisation régionale, à Abuja, au...
+- **Statut** : [ ] à trier
+
