@@ -6679,3 +6679,244 @@ Après avoir adopté l’ordre du j...
 - **Résumé (extrait automatique)** : Le groupe Dangote s&#8217;apprête à réaliser une infrastructure sanitaire pour la Communauté économique des États de l&#8217;Afrique de l&#8217;Ouest (CEDEAO). Le projet porte sur la construction d&#8217;une clinique moderne au siège de l&#8217;organisation régionale, à Abuja, au...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-18
+
+### Égypte : la Banque Centrale maintient ses taux directeurs à 20 %
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/18/egypte-la-banque-centrale-maintient-ses-taux-directeurs-a-20/
+- **Thèmes** : Économie (inflation, taux directeur, politique monétaire) ; Finance (banque)
+- **Résumé (extrait automatique)** : Le Comité de politique monétaire (MPC) de la Banque centrale d’Égypte (CBE), réuni jeudi 17 décembre au Caire pour sa dernière séance de l’année, a décidé de maintenir ses principaux taux d’intérêt inchangés, sur fond de regain des tensions inflationnistes. Le taux des dépôts au ...
+- **Statut** : [ ] à trier
+
+### Bourse de Lagos : le secteur assurantiel repousse la capitalisation au-delà des 220 000 milliards de nairas
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/18/bourse-de-lagos-le-secteur-assurantiel-repousse-la-capitalisation-au-dela-des-220-000-milliards-de-nairas/
+- **Thèmes** : Finance (assurance, bourse)
+- **Résumé (extrait automatique)** : Les compagnies d&#8217;assurance ont figuré parmi les principales locomotives de la Bourse nigériane (NGX) le mercredi 16 décembre 2026. Dans un marché en progression de 462,03 milliards de nairas (330,29 millions USD), Cornerstone Insurance, Mutual Benefits Assurance et Lasaco A...
+- **Statut** : [ ] à trier
+
+### Namibie : les actifs de l’assurance-vie atteignent 5,5 milliards de dollars à fin septembre 2026
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/18/namibie-les-actifs-de-lassurance-vie-atteignent-55-milliards-de-dollars-a-fin-septembre-2026/
+- **Thèmes** : Économie (croissance) ; Finance (assurance, obligation)
+- **Résumé (extrait automatique)** : Le secteur namibien de l’assurance-vie poursuit sa progression. Ses actifs totaux ont augmenté de 5,3 % sur un an pour atteindre 98,1 milliards de dollars namibiens (environ 5,54 milliards de dollars) à fin septembre 2026. Cette évolution s&#8217;explique principalement par la cr...
+- **Statut** : [ ] à trier
+
+### Equity Group franchit le cap des 25 millions de clients
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/18/equity-group-franchit-le-cap-des-25-millions-de-clients/
+- **Thèmes** : Finance (banque, bancaire) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Equity Group Holdings a dépassé les 25 millions de clients au 14 décembre 2026, atteignant avec 17 jours d&#8217;avance son objectif annuel. Le groupe bancaire kényan, dirigé par James Mwangi, renforce ainsi sa position parmi les principaux établissements financiers d&#8217;Afriq...
+- **Statut** : [ ] à trier
+
+### Nigéria : AIICO frappe fort avec InsureGo, l’assurance qui tient dans une application mobile
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/18/nigeria-aiico-frappe-fort-avec-insurego-lassurance-qui-tient-dans-une-application-mobile/
+- **Thèmes** : Finance (assurance) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : AIICO Insurance Plc a lancé, le 17 décembre 2026 à Lagos, InsureGo, une application mobile en libre-service destinée à simplifier l&#8217;accès aux services d&#8217;assurance et à enrichir l&#8217;expérience client. Cette plateforme numérique permet aux assurés de souscrire des c...
+- **Statut** : [ ] à trier
+
+### Maroc / Marchés des capitaux : la CDG passe la main à CIH Bank sur la bourse et la gestion d’actifs
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/18/maroc-marches-des-capitaux-la-cdg-passe-la-main-a-cih-bank-sur-la-bourse-et-la-gestion-dactifs/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : Le paysage marocain du marché des capitaux poursuit sa recomposition. La CDG a annoncé la finalisation, par sa filiale CDG Capital, de la cession de la totalité de sa participation dans CDG Capital Bourse et de 70 % de celle détenue dans CDG Capital Gestion au profit de CIH Bank....
+- **Statut** : [ ] à trier
+
+### Banques : Abdellatif Jouahri pousse les établissements marocains vers le modèle des néobanques
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/18/banques-abdellatif-jouahri-pousse-les-etablissements-marocains-vers-le-modele-des-neobanques/
+- **Thèmes** : Finance (banque, bancaire) ; Data et IA (transformation numérique, numérique)
+- **Résumé (extrait automatique)** : Le secteur bancaire marocain est appelé à franchir une nouvelle étape dans sa transformation numérique. Lors d’un point de presse tenu le 15 décembre à Rabat, à l’issue de la quatrième et dernière réunion trimestrielle du Conseil de Bank Al-Maghrib (BAM) au titre de 2026, Abdella...
+- **Statut** : [ ] à trier
+
+### Namibie : 33,8 milliards de gigaoctets consommés et 56 millions de dollars de revenus des données mobiles au troisième trimestre 2026
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/17/namibie-338-milliards-de-gigaoctets-consommes-et-56-millions-de-dollars-de-revenus-des-donnees-mobiles-au-troisieme-trimestre-2026/
+- **Thèmes** : Data et IA (données)
+- **Résumé (extrait automatique)** : Selon l’Autorité de régulation des communications de Namibie (CRAN), les utilisateurs ont consommé 33,8 milliards de gigaoctets (Go) de données mobiles au troisième trimestre 2026, contre 30,8 milliards de Go au trimestre précédent, soit une hausse de 10 %. Cette progression a co...
+- **Statut** : [ ] à trier
+
+### Nigéria : l’assurance maladie gagne 7,3 millions d’adhérents en trois ans
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/17/nigeria-lassurance-maladie-gagne-73-millions-dadherents-en-trois-ans/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : L’Autorité nationale d’assurance maladie du Nigéria (NHIA) a annoncé une progression de 7,3 millions du nombre de personnes assurées entre 2023 et septembre 2026. Les effectifs sont ainsi passés de 16,8 millions à 24,1 millions d’adhérents, traduisant les avancées du pays dans l’...
+- **Statut** : [ ] à trier
+
+### Pepkor obtient une autorisation réglementaire pour lancer sa banque en Afrique du Sud
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/17/pepkor-obtient-une-autorisation-reglementaire-pour-lancer-sa-banque-en-afrique-du-sud/
+- **Thèmes** : Finance (banque, bourse)
+- **Résumé (extrait automatique)** : Pepkor Holdings a obtenu l’accord de l’Autorité prudentielle sud-africaine pour créer une banque, une étape qui lui permet de poursuivre les préparatifs du lancement de PlusB, prévu au second semestre de son exercice 2027. Dans un communiqué adressé à la Bourse, Pepkor indique av...
+- **Statut** : [ ] à trier
+
+### Renouvelables : l’Afrique aborde 2027 avec un accès encore limité aux capitaux
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/1812-144580-renouvelables-l-afrique-aborde-2027-avec-un-acces-encore-limite-aux-capitaux
+- **Thèmes** : Finance (banque) ; Finance climatique et durabilité (énergies renouvelables)
+- **Résumé (extrait automatique)** : La recherche d’une plus grande indépendance énergétique soutient le développement mondial des énergies renouvelables. Cette dynamique intervient alors que l’Afrique doit répondre à des besoins croissants en infrastructures électriques.
+Sur 100&nbsp;dollars investis dans la produc...
+- **Statut** : [ ] à trier
+
+### Afrique de l’Ouest : Orange multiplie par six la capacité de son réseau terrestre Djoliba, portée à 2,4 Tbit/s
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/1812-144578-afrique-de-l-ouest-orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-portee-a-2-4-tbit/s
+- **Thèmes** : Finance (assurance) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : La continuité des services numériques en Afrique ne peut plus reposer uniquement sur les liaisons maritimes. Doubler ces axes par des boucles continentales robustes devient une assurance indispensable pour les entreprises comme pour les États.
+Les interruptions des câbles sous-ma...
+- **Statut** : [ ] à trier
+
+### L'Afrique de l'Est envisage des exercices régionaux pour tester la réponse aux cyberattaques
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/1812-144575-lafrique-de-lest-envisage-des-exercices-regionaux-pour-tester-la-reponse-aux-cyberattaques
+- **Thèmes** : Data et IA (cybersécurité, numérique)
+- **Résumé (extrait automatique)** : La multiplication des services numériques renforce les enjeux de sécurité pour les pays. Face à des risques qui ne s'arrêtent pas aux frontières nationales, la coopération entre États devient un sujet de plus en plus important.
+La coopération régionale en cybersécurité prend une ...
+- **Statut** : [ ] à trier
+
+### L’Afrique du Sud mise sur le gaz pour accompagner l’essor du renouvelable et le recul du charbon
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/1812-144572-l-afrique-du-sud-mise-sur-le-gaz-pour-accompagner-l-essor-du-renouvelable-et-le-recul-du-charbon
+- **Thèmes** : Finance climatique et durabilité (énergies renouvelables)
+- **Résumé (extrait automatique)** : La diversification du mix électrique sud-africain ne repose pas uniquement sur le développement des énergies renouvelables. Le pays doit également faire évoluer les moyens de production qui assurent la stabilité de son système énergétique.&nbsp;
+La compagnie publique d’électricit...
+- **Statut** : [ ] à trier
+
+### Sénégal : l’APIX veut faire gagner du temps aux investisseurs, du registre au foncier
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1812-144567-senegal-l-apix-veut-faire-gagner-du-temps-aux-investisseurs-du-registre-au-foncier
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : Après avoir immatriculé près de 164&nbsp;000 entreprises en sept ans, l’Agence de promotion des investissements et des grands travaux prépare une nouvelle génération de services numériques. Création d’entreprise, agréments, accès au foncier&nbsp;: Dakar veut simplifier les démarc...
+- **Statut** : [ ] à trier
+
+### La Côte d’Ivoire annonce 109,5 millions $ pour renforcer le réseau électrique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1812-144566-la-cote-d-ivoire-annonce-109-5-millions-pour-renforcer-le-reseau-electrique
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : À travers la deuxième phase du PROSER, le gouvernement ivoirien prévoit notamment 100&nbsp;000 branchements sociaux, dont la moitié en milieu rural. Le projet vise à améliorer l’accès effectif à l’électricité, alors que 70,8&nbsp;% des ménages étaient raccordés au réseau à fin 20...
+- **Statut** : [ ] à trier
+
+### Au Mali, l'emploi augmente, mais la précarité résiste
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/1812-144563-au-mali-lemploi-augmente-mais-la-precarite-resiste
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Alors que le Mali prépare une nouvelle Politique nationale de l’emploi, les difficultés du marché du travail dépassent la question du chômage. La faible formalisation des activités économiques limite l’accès des travailleurs aux revenus stables et à la protection sociale.
+Le défi...
+- **Statut** : [ ] à trier
+
+### Ghana : le régulateur veut renforcer les exigences imposées aux opérateurs de tours télécoms
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/1812-144560-ghana-le-regulateur-veut-renforcer-les-exigences-imposees-aux-operateurs-de-tours-telecoms
+- **Thèmes** : Économie (économique) ; Finance (obligation)
+- **Résumé (extrait automatique)** : Les coupures de réseau ont des conséquences qui dépassent les seuls opérateurs télécoms. Elles affectent les usagers et les activités économiques, tout en posant la question de la responsabilité des différents acteurs qui interviennent dans l'exploitation des infrastructures.
+Le ...
+- **Statut** : [ ] à trier
+
+### PME, industrie, énergie : les nouveaux paris de la BIDC sur le secteur privé ouest-africain
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1812-144557-pme-industrie-energie-les-nouveaux-paris-de-la-bidc-sur-le-secteur-prive-ouest-africain
+- **Thèmes** : Économie (Banque mondiale) ; Finance (banque, crédit)
+- **Résumé (extrait automatique)** : La BIDC entend consacrer 63&nbsp;% de ses nouveaux engagements au secteur privé entre 2026 et 2030, contre 54,9&nbsp;% entre 2021 et 2025. Avec le financement des PME, de la transformation industrielle et de la sécurité énergétique, elle entend aider les entreprises ouest-africai...
+- **Statut** : [ ] à trier
+
+### Togo : l’État mise sur les capitaux privés pour développer l’économie du sport
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1712-144551-togo-l-etat-mise-sur-les-capitaux-prives-pour-developper-l-economie-du-sport
+- **Thèmes** : Économie (économie)
+- **Résumé (extrait automatique)** : Les organisations sportives togolaises restent largement dépendantes des subventions publiques. Cette situation limite leur autonomie financière et leurs capacités à développer durablement leurs activités.
+L’économie sportive est un secteur d’investissement comme un autre, a décl...
+- **Statut** : [ ] à trier
+
+### Côte d'Ivoire : le métro d'Abidjan avance, mais le défi de la mobilité de masse reste entier
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/1712-144547-cote-divoire-le-metro-dabidjan-avance-mais-le-defi-de-la-mobilite-de-masse-reste-entier
+- **Thèmes** : Économie (croissance, déficit, FCFA) ; Finance (banque, BOAD)
+- **Résumé (extrait automatique)** : A Abidjan, la multiplication des projets d'infrastructures ne suffit pas encore à garantir une mobilité fluide. Entre déficit de desserte périphérique, prédominance des transports informels et croissance démographique, la métropole ivoirienne doit encore relever le défi de l'orga...
+- **Statut** : [ ] à trier
+
+### Nigeria : l'inflation alimentaire ralentit à 17,9 % en novembre, en glissement annuel
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1712-144546-nigeria-linflation-alimentaire-ralentit-a-17-9-en-novembre-en-glissement-annuel
+- **Thèmes** : Économie (inflation)
+- **Résumé (extrait automatique)** : Après deux mois de baisse, les prix alimentaires sont repartis à la hausse au Nigeria en novembre 2026, avec une progression mensuelle de 0,12&nbsp;%. Malgré ce rebond, l'inflation alimentaire annuelle poursuit son ralentissement, dans un contexte où les autorités multiplient les...
+- **Statut** : [ ] à trier
+
+### L’Union africaine des télécoms (UAT) s’allie à l’ICANN et Microsoft pour le numérique en Afrique
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/lunion-africaine-des-telecoms-uat-sallie-a-licann-et-microsoft-pour-le-numerique-en-afrique/
+- **Thèmes** : Data et IA (intelligence artificielle, IA, numérique)
+- **Résumé (extrait automatique)** : L’Union africaine des télécommunications (ATU) renforce ses alliances mondiales. Elle a tenu des réunions clés avec l’ICANN et Microsoft. Objectif, accélérer le développement de l’intelligence artificielle (IA), des technologies et les compétences numériques.  Accroître la présen...
+- **Statut** : [ ] à trier
+
+### Burkina Faso : le budget 2027 financera 89,84 milliards FCFA de projets universitaires
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/burkina-faso-le-budget-2027-financera-8984-milliards-fcfa-de-projets-universitaires/
+- **Thèmes** : Économie (budget, FCFA)
+- **Résumé (extrait automatique)** : Les investissements prévus à Ouagadougou et à Bobo-Dioulasso seront intégralement financés par le budget de l’État....
+- **Statut** : [ ] à trier
+
+### Bénin: une forte délégation officielle à Abidjan pour les 30 ans de la BRVM
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-une-forte-delegation-officielle-a-abidjan-pour-les-30-ans-de-la-brvm/
+- **Thèmes** : Économie (UEMOA) ; Finance (BRVM, bourse, marché financier)
+- **Résumé (extrait automatique)** : Le Bénin prend part, ce vendredi 18 décembre 2026 à Abidjan, à la grande conférence internationale célébrant les 30 ans de la Bourse régionale des valeurs mobilières (BRVM) de l’UEMOA. L’événement se tient à l’auditorium du Sofitel Abidjan Hôtel Ivoire, réunissant les principaux ...
+- **Statut** : [ ] à trier
+
+### Bénin: lancement à Parakou du projet PARGIS-PEV de 2,65 millions d’euros pour renforcer la résilience dans le Nord
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-lancement-a-parakou-du-projet-pargis-pev-de-265-millions-deuros-pour-renforcer-la-resilience-dans-le-nord/
+- **Thèmes** : Finance climatique et durabilité (résilience)
+- **Résumé (extrait automatique)** : Le gouvernement du Bénin, le Royaume des Pays-Bas et le Programme des Nations unies pour le développement (PNUD) ont officiellement lancé, ce jeudi 17 décembre 2026 à Parakou, le Projet d’appui à la résilience, à la gouvernance inclusive pour la sécurité, la stabilité et la préve...
+- **Statut** : [ ] à trier
+
+### BRVM : les services publics subissent le plus fort recul sectoriel depuis fin septembre
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/brvm-services-publics-recul-sectoriel-septembre-decembre-2026/
+- **Thèmes** : Finance (BRVM)
+- **Résumé (extrait automatique)** : Après une hausse de 17,9 % au troisième trimestre, l’indice du secteur a cédé près d’un tiers de sa valeur entre le 30 septembre et le 17 décembre....
+- **Statut** : [ ] à trier
+
+### Burkina Faso : un crédit de 57,79 milliards FCFA pour renforcer les services essentiels
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/burkina-faso-un-credit-de-5779-milliards-fcfa-pour-renforcer-les-services-essentiels/
+- **Thèmes** : Économie (FCFA) ; Finance (crédit)
+- **Résumé (extrait automatique)** : Le Conseil des ministres a autorisé la ratification d’un accord de crédit de 88,1 millions d’euros, destiné à renforcer les services essentiels dans six régions prioritaires....
+- **Statut** : [ ] à trier
+
+### Bénin : les dessous d’un projet de prêt de 229 milliards FCFA pour l’hôpital d’Abomey-Calavi
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-hopital-abomey-calavi-projet-pret-229-milliards-fcfa/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Des défaillances dans les procédures de contrôle de la Deutsche Bank auraient compromis un projet de financement de 350 millions d’euros destiné à la construction de l’hôpital de référence d’Abomey-Calavi, selon une enquête de la Cellule Norbert Zongo pour le journalisme d’invest...
+- **Statut** : [ ] à trier
+
+### Bénin : la réduction des entraves commerciales à la frontière de Sèmè-Kraké au cœur des échanges avec la CEDEAO
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-cedeao-obstacles-commerce-seme-krake-decembre-2026/
+- **Thèmes** : Économie (CEDEAO)
+- **Résumé (extrait automatique)** : Le fonctionnement du poste conjoint avec le Nigeria doit être réexaminé par son comité de gestion dans le cadre des travaux préparatoires à 2027....
+- **Statut** : [ ] à trier
+
+### Bénin : la BOAD soutient la supplémentation nutritionnelle des enfants de 6 à 59 mois
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-boad-supplementation-nutritionnelle-enfants-6-59-mois/
+- **Thèmes** : Économie (FCFA) ; Finance (BOAD)
+- **Résumé (extrait automatique)** : Une enveloppe de 15 milliards de FCFA a été approuvée le 16 décembre à Lomé pour prévenir les carences alimentaires chez les jeunes enfants....
+- **Statut** : [ ] à trier
+
+### Togo : la Banque mondiale finance de nouvelles réformes agricoles et énergétiques
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/togo-la-banque-mondiale-finance-de-nouvelles-reformes-agricoles-et-energetiques/
+- **Thèmes** : Économie (Banque mondiale) ; Finance (banque, crédit)
+- **Résumé (extrait automatique)** : Une deuxième opération de 119,8 millions de dollars doit accompagner notamment l’accès au crédit des agriculteurs, la modernisation de la CEET et la simplification des formalités commerciales....
+- **Statut** : [ ] à trier
+
+### Bénin : la BOAD approuve 15 milliards FCFA pour lutter contre la malnutrition infantile
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/benin-la-boad-approuve-15-milliards-fcfa-pour-lutter-contre-la-malnutrition-infantile/
+- **Thèmes** : Économie (FCFA) ; Finance (banque, BOAD)
+- **Résumé (extrait automatique)** : Le 16 décembre à Lomé, les administrateurs de la Banque ouest-africaine de développement ont validé, une enveloppe de 15 milliards de FCFA en faveur du Bénin. Réunis sous la présidence de Serge Ekue, ils ont donné leur accord à un programme qui permettra d&#8217;acheter puis de d...
+- **Statut** : [ ] à trier
+
