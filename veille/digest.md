@@ -6920,3 +6920,171 @@ L’économie sportive est un secteur d’investissement comme un autre, a décl
 - **Résumé (extrait automatique)** : Le 16 décembre à Lomé, les administrateurs de la Banque ouest-africaine de développement ont validé, une enveloppe de 15 milliards de FCFA en faveur du Bénin. Réunis sous la présidence de Serge Ekue, ils ont donné leur accord à un programme qui permettra d&#8217;acheter puis de d...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-19
+
+### Trente ans de la BRVM : cap sur un marché des capitaux plus profond et inclusif
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/18/trente-ans-de-la-brvm-cap-sur-un-marche-des-capitaux-plus-profond-et-inclusif/
+- **Thèmes** : Économie (économique, croissance, UEMOA) ; Finance (BRVM, bourse, marché financier)
+- **Résumé (extrait automatique)** : Réunis à Abidjan à l&#039;occasion du trentième anniversaire de la Bourse Régionale des Valeurs Mobilières (BRVM), créée le 18 décembre 1996, les acteurs du marché financier de l&#039;Union économique et monétaire ouest-africaine (UEMOA) et leurs partenaires internationaux ont dr...
+- **Statut** : [ ] à trier
+
+### Pepkor nomme Mteto Nyati, président d’Eskom, à son conseil d’administration
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/18/pepkor-nomme-mteto-nyati-president-deskom-a-son-conseil-dadministration/
+- **Thèmes** : Finance (bancaire)
+- **Résumé (extrait automatique)** : Le groupe sud-africain Pepkor a nommé Mteto Nyati comme administrateur indépendant non exécutif de son conseil d’administration. Cette décision intervient alors que le distributeur prépare son entrée dans le secteur bancaire avec le lancement de PlusB, prévu avant fin septembre 2...
+- **Statut** : [ ] à trier
+
+### AXIAN Energy poursuit son expansion sur le marché africain des énergies renouvelables
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/1912-144609-axian-energy-poursuit-son-expansion-sur-le-marche-africain-des-energies-renouvelables
+- **Thèmes** : Finance climatique et durabilité (énergies renouvelables, énergie renouvelable)
+- **Résumé (extrait automatique)** : Le malgache AXIAN poursuit ses investissements dans la production d'énergie renouvelable en Afrique. Son expansion bénéficie notamment du soutien de plusieurs institutions de financement du développement.
+L’Emerging Africa & Asia Infrastructure Fund (EAAIF) a annoncé, le jeudi 17...
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : la BAD accorde 182 millions € pour soutenir l’agriculture et l’eau potable
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-agro/1912-144607-cote-d-ivoire-la-bad-accorde-182-millions-pour-soutenir-l-agriculture-et-l-eau-potable
+- **Thèmes** : Finance (banque, BAD)
+- **Résumé (extrait automatique)** : Le Conseil d’administration du Groupe de la Banque africaine de développement a approuvé, le 16 décembre 2026 à Abidjan, l’octroi d’un appui budgétaire sectoriel de 182,08 millions d’euros à la Côte d’Ivoire dans le but d’atténuer les chocs affectant les secteurs de l’agriculture...
+- **Statut** : [ ] à trier
+
+### Bénin : la BAD, l’AIIB et la BOAD s’allient pour soutenir un programme de 3 milliards $ pour l’eau
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/1912-144606-benin-la-bad-l-aiib-et-la-boad-s-allient-pour-soutenir-un-programme-de-3-milliards-pour-l-eau
+- **Thèmes** : Finance (banque, BOAD, BAD) ; Finance climatique et durabilité (climat)
+- **Résumé (extrait automatique)** : Le gouvernement béninois et le Groupe de la Banque africaine de développement ont signé une lettre d’intention visant à explorer un accompagnement stratégique et financier à un vaste programme de trois milliards de dollars américains destiné à accélérer l’accès universel à l’eau ...
+- **Statut** : [ ] à trier
+
+### Cameroun : Socapalm tire ses volumes à la hausse, mais ses profits plafonnent
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1812-144601-cameroun-socapalm-tire-ses-volumes-a-la-hausse-mais-ses-profits-plafonnent
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : A fin septembre 2025, la Socapalm affichait un chiffre d’affaires de 76,2 milliards de FCFA et un bénéfice net de 10,04 milliards de FCFA. Un an plus tard, le bénéfice net n’a pas évolué et s’est établi à 10,2 milliards de FCFA.&nbsp; 
+Au cours des neuf premiers mois de l’année 2...
+- **Statut** : [ ] à trier
+
+### Bénin : Coris Bank décroche une ligne de financement de 21,3 millions $ auprès de la BERD
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/1812-144600-benin-coris-bank-decroche-une-ligne-de-financement-de-21-3-millions-aupres-de-la-berd
+- **Thèmes** : Économie (commerce) ; Finance (banque)
+- **Résumé (extrait automatique)** : Ce premier partenariat entre la BERD et le groupe Coris permettra à sa filiale béninoise de renforcer le financement des opérations d’importation et d’exportation des entreprises locales. Il constitue également la deuxième intervention de l’institution européenne au Bénin dans le...
+- **Statut** : [ ] à trier
+
+### Sénégal : le chantier de l’identité numérique SenIN relancé, quatre ans après son annonce initiale
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/1812-144599-senegal-le-chantier-de-l-identite-numerique-senin-relance-quatre-ans-apres-son-annonce-initiale
+- **Thèmes** : Économie (économie) ; Data et IA (numérique, identité numérique)
+- **Résumé (extrait automatique)** : Sans preuve d’identité fiable en ligne, la dématérialisation des démarches administratives reste incomplète. Le Sénégal veut combler ce maillon manquant en dotant les citoyens d’un sésame numérique reconnu dans toute l’économie.
+Le Sénégal prépare une nouvelle étape dans la numér...
+- **Statut** : [ ] à trier
+
+### Cameroun : un terminal à hydrocarbures de 400 millions USD pour mutualiser les flux pétroliers
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/1812-144598-cameroun-un-terminal-a-hydrocarbures-de-400-millions-usd-pour-mutualiser-les-flux-petroliers
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Dès le 18 décembre 2025, le Port autonome de Kribi (PAK), la SCDP et le consortium Parlym-Negri ont scellé un protocole d’accord tripartite de 12 mois portant sur le quai et la zone manifold. Depuis, le projet s’est nettement accéléré et a franchi de nouvelles étapes décisives.
+L...
+- **Statut** : [ ] à trier
+
+### Le Kenya renforce son parc géothermique en modernisant la plus vieille centrale d’Afrique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/1812-144596-le-kenya-renforce-son-parc-geothermique-en-modernisant-la-plus-vieille-centrale-d-afrique
+- **Thèmes** : Économie (croissance)
+- **Résumé (extrait automatique)** : La géothermie occupe une place centrale dans le système électrique kényan. Face à la croissance de la demande, le pays investit dans de nouvelles capacités de production, mais aussi dans la modernisation de ses installations existantes.
+
+Le Kenya a prolongé de plus de 25 ans la d...
+- **Statut** : [ ] à trier
+
+### Données personnelles : le Mozambique avance vers un encadrement des usages numériques
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/1812-144593-donnees-personnelles-le-mozambique-avance-vers-un-encadrement-des-usages-numeriques
+- **Thèmes** : Data et IA (données, numérique)
+- **Résumé (extrait automatique)** : Longtemps cantonnée au terrain juridique, la protection des données personnelles est devenue un levier de souveraineté numérique en Afrique. Plusieurs pays accélèrent l’adoption de lois dédiées pour reprendre la main sur ces flux.
+Au Mozambique, l’Assemblée de la République a app...
+- **Statut** : [ ] à trier
+
+### Trade Finance : NSIA Banque CI et CI-Export sensibilisent les PME au commerce international sécurisé
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1812-144591-trade-finance-nsia-banque-ci-et-ci-export-sensibilisent-les-pme-au-commerce-international-securise
+- **Thèmes** : Économie (commerce) ; Finance (banque)
+- **Résumé (extrait automatique)** : Le 10 décembre 2026, NSIA Banque Côte d'Ivoire a organisé la dernière édition 2026 de son Business Club – L'Afterwork, consacrée aux enjeux du Trade Finance. Organisée en partenariat avec CI-Export, cette rencontre a réuni des dirigeants de PME autour des solutions permettant de ...
+- **Statut** : [ ] à trier
+
+### Nigeria : le budget 2026 réduit de 2,74 %, à 48 milliards $
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/1812-144589-nigeria-le-budget-2026-reduit-de-2-74-a-48-milliards
+- **Thèmes** : Économie (budget)
+- **Résumé (extrait automatique)** : Cette révision intervient alors que les autorités cherchent à concilier le poids des engagements financiers de l’État, le financement des investissements publics et les préparatifs des élections générales de 2027.
+Le gouvernement nigérian a promulgué, le mercredi 16 décembre 2026...
+- **Statut** : [ ] à trier
+
+### GRIPS Energy mobilise de nouveaux financements pour développer le solaire C&I en Afrique subsaharienne
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/1812-144588-grips-energy-mobilise-de-nouveaux-financements-pour-developper-le-solaire-c-i-en-afrique-subsaharienne
+- **Thèmes** : Finance climatique et durabilité (énergies renouvelables)
+- **Résumé (extrait automatique)** : Les difficultés d’approvisionnement en électricité fiable motivent le développement de solutions solaires décentralisées en Afrique, particulièrement dans la zone subsaharienne. Plusieurs investisseurs accompagnent les entreprises spécialisées dans ce segment.
+Deux mois après avo...
+- **Statut** : [ ] à trier
+
+### Solarcentury sécurise le financement de 59 MWc de capacités solaires pour les marchés d'Afrique australe
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/1812-144586-solarcentury-securise-le-financement-de-59-mwc-de-capacites-solaires-pour-les-marches-dafrique-australe
+- **Thèmes** : Finance (banque) ; Finance climatique et durabilité (énergies renouvelables)
+- **Résumé (extrait automatique)** : L’ouverture des marchés électriques d'Afrique australe aux producteurs indépendants offre de nouvelles perspectives au développement des énergies renouvelables. Les banques, locales comme internationales, accompagnent progressivement cette dynamique.
+Le développeur britannique So...
+- **Statut** : [ ] à trier
+
+### Burkina Faso : une task force de 40 experts aux commandes du futur modèle d’IA locale
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/1812-144585-burkina-faso-une-task-force-de-40-experts-aux-commandes-du-futur-modele-d-ia-locale
+- **Thèmes** : Data et IA (intelligence artificielle, IA, numérique)
+- **Résumé (extrait automatique)** : L’intelligence artificielle occupe une place importante dans l’agenda numérique burkinabè. Les autorités formalisent cette priorité à travers une feuille de route nationale dédiée et divers projets.
+Le Burkina Faso mise sur une approche frugale pour développer son grand modèle d’...
+- **Statut** : [ ] à trier
+
+### Fintech en Afrique : 7 startups à surveiller absolument en 2027
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/fintech-en-afrique-7-startups-a-surveiller-absolument-en-2027/
+- **Thèmes** : Finance (fintech) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : En Afrique il y a de des startups qui font bouger le secteur de la finance technologie (Fintech). Ils mettent le numérique au service de l&#8217;inclusion financière en Afrique par l&#8217;innovation. Voici 7 startups fintech africaine à surveiller absolument en 2027. Répondre au...
+- **Statut** : [ ] à trier
+
+### Sénégal : 45 millions FCFA pour former 336 éleveurs à Sédhiou
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-45-millions-fcfa-pour-former-336-eleveurs-a-sedhiou/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le programme de formation, mené avec le Fonds d’appui à la stabulation, concerne les filières bovine, ovine et porcine et vise à améliorer la rentabilité des exploitations....
+- **Statut** : [ ] à trier
+
+### La BRVM fête ses 30 ans avec un marché de plus de 32 000 milliards FCFA
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/la-brvm-fete-ses-30-ans-avec-un-marche-de-plus-de-32-000-milliards-fcfa/
+- **Thèmes** : Économie (UEMOA, FCFA) ; Finance (BRVM)
+- **Résumé (extrait automatique)** : La place boursière commune aux huit pays de l’UEMOA compte désormais 48 sociétés cotées, contre 35 à ses débuts....
+- **Statut** : [ ] à trier
+
+### Togo : 68 milliards FCFA de la Banque mondiale pour soutenir l’investissement privé et l’emploi
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/togo-68-milliards-fcfa-de-la-banque-mondiale-pour-soutenir-linvestissement-prive-et-lemploi/
+- **Thèmes** : Économie (Banque mondiale, FCFA) ; Finance (banque)
+- **Résumé (extrait automatique)** : La deuxième opération du programme Invest-4-Jobs accompagne des réformes agricoles, énergétiques et fiscales. L’objectif est d’attirer davantage de capitaux privés d’ici à 2031....
+- **Statut** : [ ] à trier
+
+### ECO : la CEDEAO clarifie le calendrier et écarte une mise en circulation des billets en 2027
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/eco-la-cedeao-clarifie-le-calendrier-et-ecarte-une-mise-en-circulation-des-billets-en-2027/
+- **Thèmes** : Économie (économique, CEDEAO)
+- **Résumé (extrait automatique)** : La Communauté économique des États de l’Afrique de l’Ouest (CEDEAO) a apporté des précisions sur le calendrier de lancement de l’ECO, sa future monnaie unique. Dans un communiqué rendu public le 18 décembre 2026, l&#8217;organisation régionale indique, que l’année 2027 ne corresp...
+- **Statut** : [ ] à trier
+
+### Sénégal : la justice est déjà saisie sur la dette, les prêts Santander et le CESE, selon le ministre de la Justice
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/senegal-la-justice-est-deja-saisie-sur-la-dette-les-prets-santander/
+- **Thèmes** : Économie (dette)
+- **Résumé (extrait automatique)** : Au Sénégal, le ministre de la Justice a indiqué à l&#8217;Assemblée nationale, dans une lettre du 11 décembre 2026, que la justice est déjà saisie d&#8217;une partie des dossiers visés par les futures commissions d&#8217;enquête parlementaires. Trois des quatre sujets sont concer...
+- **Statut** : [ ] à trier
+
