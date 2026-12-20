@@ -7088,3 +7088,62 @@ Le Burkina Faso mise sur une approche frugale pour développer son grand modèle
 - **Résumé (extrait automatique)** : Au Sénégal, le ministre de la Justice a indiqué à l&#8217;Assemblée nationale, dans une lettre du 11 décembre 2026, que la justice est déjà saisie d&#8217;une partie des dossiers visés par les futures commissions d&#8217;enquête parlementaires. Trois des quatre sujets sont concer...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-20
+
+### Microfinance dans l’UEMOA : pourquoi la croissance des bilans masque une érosion structurelle des fonds propres
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/20/microfinance-dans-luemoa-pourquoi-la-croissance-des-bilans-masque-une-erosion-structurelle-des-fonds-propres/
+- **Thèmes** : Économie (croissance, UEMOA, BCEAO) ; Finance (bancaire, microfinance, Commission bancaire)
+- **Résumé (extrait automatique)** : Par Olivier M. Lumenganeso, Founder &#38; Chief Investment Engineer &#8211;OML Partners* Alors que la BCEAO clôture son cycle monétaire de décembre 2026 et que la Commission Bancaire resserre sa supervision des grands systèmes financiers décentralisés, une étude longitudinale sur...
+- **Statut** : [ ] à trier
+
+### CEDEAO : l’ARCC, nouveau passage obligé des acquisitions bancaires
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/20/cedeao-larcc-nouveau-passage-oblige-des-acquisitions-bancaires/
+- **Thèmes** : Économie (CEDEAO) ; Finance (banque, bancaire)
+- **Résumé (extrait automatique)** : D’Attijariwafa bank à Nedbank en passant par Axian, l’Autorité régionale de la concurrence de la CEDEAO (ARCC) étend son contrôle sur les grandes opérations de concentration financière. Les banques d’affaires et les cabinets juridiques doivent désormais intégrer le régulateur de ...
+- **Statut** : [ ] à trier
+
+### RDC : le FMI débloque 755 millions de dollars sur fond de tensions budgétaires
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/19/rdc-le-fmi-debloque-755-millions-de-dollars-sur-fond-de-tensions-budgetaires/
+- **Thèmes** : Économie (FMI)
+- **Résumé (extrait automatique)** : Le ministre congolais des Finances, Doudou Fwamba Likunde Li-Botayi, termine l’année 2026 avec un nouveau soutien du Fonds monétaire international (FMI). L’institution de Bretton Woods accroît son exposition à la République démocratique du Congo (RDC), confrontée au coût du confl...
+- **Statut** : [ ] à trier
+
+### Banque mondiale : Ajay Banga ouvre la succession de Makhtar Diop à la SFI
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/19/banque-mondiale-ajay-banga-ouvre-la-succession-de-makhtar-diop-a-la-sfi/
+- **Thèmes** : Économie (Banque mondiale) ; Finance (banque)
+- **Résumé (extrait automatique)** : Le Sénégalais Makhtar Diop quittera la direction générale de la Société financière internationale (SFI) le 30 juin 2027. Le président du Groupe de la Banque mondiale, Ajay Banga, engagera dès janvier le processus de désignation de son successeur à la tête d&#8217;une institution ...
+- **Statut** : [ ] à trier
+
+### Dette sénégalaise : les banquiers de Dakar et le poids prépondérant d’Abidjan
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/19/dette-senegalaise-les-banquiers-de-dakar-et-le-poids-preponderant-dabidjan/
+- **Thèmes** : Économie (dette)
+- **Résumé (extrait automatique)** : Alors que le Sénégal emprunte désormais à plus de 8 % sur le marché régional des titres publics, la cartographie de ses créanciers révèle le poids prépondérant de la place financière ivoirienne. Ecobank, Attijariwafa Bank, Bank of Africa et Coris figurent parmi les principaux int...
+- **Statut** : [ ] à trier
+
+### BRVM : après 30 ans de croissance, trois révolutions pour bâtir la bourse africaine de demain
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/19/brvm-apres-30-ans-de-croissance-trois-revolutions-pour-batir-la-bourse-africaine-de-demain/
+- **Thèmes** : Économie (croissance) ; Finance (BRVM, bourse)
+- **Résumé (extrait automatique)** : Trente ans après sa création, la Bourse régionale des valeurs mobilières (BRVM) entend franchir une nouvelle étape de son développement. L&#8217;institution financière régionale, qui célèbre trois décennies d&#8217;existence, affiche aujourd&#8217;hui des indicateurs en nette pro...
+- **Statut** : [ ] à trier
+
+### Sénégal : cinq pays valident les données d’une interconnexion électrique régionale
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-cinq-pays-valident-les-donnees-dune-interconnexion-electrique-regionale/
+- **Thèmes** : Data et IA (données)
+- **Résumé (extrait automatique)** : Le rapport commun de collecte des données a été approuvé à Dakar. Il servira de base à l’étude de préfaisabilité de la future liaison électrique régionale....
+- **Statut** : [ ] à trier
+
+### Sénégal : les créanciers officiels donnent leurs assurances pour le programme du FMI
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-les-creanciers-officiels-donnent-leurs-assurances-pour-le-programme-du-fmi/
+- **Thèmes** : Économie (FMI) ; Finance (assurance)
+- **Résumé (extrait automatique)** : Le comité des créanciers publics a annoncé son soutien au programme de financement négocié avec le Fonds monétaire international. L’approbation du conseil d’administration reste nécessaire....
+- **Statut** : [ ] à trier
+
