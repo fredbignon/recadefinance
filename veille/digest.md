@@ -7147,3 +7147,200 @@ Le Burkina Faso mise sur une approche frugale pour développer son grand modèle
 - **Résumé (extrait automatique)** : Le comité des créanciers publics a annoncé son soutien au programme de financement négocié avec le Fonds monétaire international. L’approbation du conseil d’administration reste nécessaire....
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-21
+
+### Afrique en 2027 : l’illusion d’une croissance résiliente face aux vulnérabilités structurelles
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/21/afrique-en-2027-lillusion-dune-croissance-resiliente-face-aux-vulnerabilites-structurelles/
+- **Thèmes** : Économie (économique, croissance, inflation, dette)
+- **Résumé (extrait automatique)** : Par Dr Guy Gweth* Une croissance moyenne projetée à 4,5% pour 2026-2027 ne suffira pas à masquer l&#8217;essoufflement socio-économique d&#8217;un continent pris en étau entre le refinancement coûteux de sa dette souveraine, le retour des tensions inflationnistes et le recul hist...
+- **Statut** : [ ] à trier
+
+### Kevin Kariuki quitte la BAD pour diriger les opérations africaines d’Acwa
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/21/kevin-kariuki-quitte-la-bad-pour-diriger-les-operations-africaines-dacwa/
+- **Thèmes** : Finance (banque, BAD)
+- **Résumé (extrait automatique)** : Le groupe saoudien Acwa a nommé Kevin Kanina Kariuki à la tête de ses activités en Afrique. Basé à Johannesburg, il sera chargé du suivi des opérations et du développement des projets du groupe sur le continent. Ancien vice-président de la Banque africaine de développement (BAD),...
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : les enjeux de la nouvelle présidence de la Cour d’appel de commerce d’Abidjan
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/21/cote-divoire-les-enjeux-de-la-nouvelle-presidence-de-la-cour-dappel-de-commerce-dabidjan/
+- **Thèmes** : Économie (commerce)
+- **Résumé (extrait automatique)** : La Cour d&#8217;appel de commerce d&#8217;Abidjan s&#8217;est dotée d&#8217;une nouvelle première présidente en la personne d&#8217;Aminata Touré, officiellement installée dans ses fonctions le 11 décembre 2026. Elle succède au Dr François Komoin, nommé procureur général près la ...
+- **Statut** : [ ] à trier
+
+### Les bourses de Casablanca, d’Abidjan et de Kigali s’associent autour d’un dispositif de double cotation
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/21/les-bourses-de-casablanca-dabidjan-et-de-kigali-sassocient-autour-dun-dispositif-de-double-cotation/
+- **Thèmes** : Finance (BRVM, bourse)
+- **Résumé (extrait automatique)** : La Bourse de Casablanca, la Bourse régionale des valeurs mobilières (BRVM) et la Rwanda Stock Exchange ont signé, le 18 décembre 2026 à Abidjan, un accord prévoyant la cotation de titres en monnaie locale sur deux de leurs marchés. Baptisée African Markets 30, l&#8217;initiative ...
+- **Statut** : [ ] à trier
+
+### Nigéria : Prestige Assurance table sur 11,2 milliards de nairas de revenus d’assurance au premier trimestre 2027
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/21/nigeria-prestige-assurance-table-sur-112-milliards-de-nairas-de-revenus-dassurance-au-premier-trimestre-2027/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : Prestige Assurance Plc anticipe un bénéfice net de 1,187 milliard de nairas (environ 851 000 USD) pour le premier trimestre de son exercice 2027, qui s&#8217;achèvera le 31 mars 2027. Cette prévision repose notamment sur des revenus d&#8217;assurance estimés à 11,2 milliards de n...
+- **Statut** : [ ] à trier
+
+### Koudus Zounon prend les commandes de SUNU Assurances Vie Togo
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/21/koudus-zounon-prend-les-commandes-de-sunu-assurances-vie-togo/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : Nommé par le conseil d&#8217;administration de SUNU Assurances Vie Togo le 24 novembre 2026, Koudus Zounon, jusque-là directeur général adjoint, a officiellement reçu les commandes de la compagnie lors d&#8217;une cérémonie de passation de charges organisée le 17 décembre à Lomé....
+- **Statut** : [ ] à trier
+
+### Nigéria : Agusto & Co. relève la notation de Stanbic IBTC Insurance à A+
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/21/nigeria-agusto-co-releve-la-notation-de-stanbic-ibtc-insurance-a-a/
+- **Thèmes** : Économie (notation) ; Finance (crédit)
+- **Résumé (extrait automatique)** : L&#8217;agence de notation Agusto &#38; Co. a relevé la notation de crédit à long terme de Stanbic IBTC Insurance Limited à A+, contre une note inférieure précédemment. Cette amélioration traduit le renforcement de la situation financière de l&#8217;assureur, la qualité de sa ges...
+- **Statut** : [ ] à trier
+
+### RDC : 15 millions USD du FPI pour redynamiser la CADECO et apurer la dette de l’État
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/21/rdc-15-millions-usd-du-fpi-pour-redynamiser-la-cadeco-et-apurer-la-dette-de-letat/
+- **Thèmes** : Économie (dette)
+- **Résumé (extrait automatique)** : La Caisse Générale d&#8217;Épargne du Congo (CADECO) s&#8217;apprête à bénéficier d&#8217;une bouffée d&#8217;oxygène financière déterminante pour son redressement. Les autorités de la République démocratique du Congo (RDC) projettent de mobiliser 15 millions de dollars américain...
+- **Statut** : [ ] à trier
+
+### UEMOA-CEMAC : ces frais que votre banque n’a pas le droit de vous facturer
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/21/uemoa-cemac-ces-frais-que-votre-banque-na-pas-le-droit-de-vous-facturer/
+- **Thèmes** : Économie (UEMOA) ; Finance (banque, bancaire, Commission bancaire)
+- **Résumé (extrait automatique)** : Ouvrir un compte, recevoir son salaire, retirer de l’argent, encaisser un chèque ou obtenir un relevé bancaire : autant d’opérations que les banques des deux zones CFA sont tenues, sous certaines conditions, d’effectuer gratuitement. Alors que la Commission bancaire de l’Afrique ...
+- **Statut** : [ ] à trier
+
+### Ghana : la Banque centrale encadre le recouvrement des créances bancaires sans recours préalable au juge
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/21/ghana-la-banque-centrale-encadre-le-recouvrement-des-creances-bancaires-sans-recours-prealable-au-juge/
+- **Thèmes** : Finance (banque, bancaire)
+- **Résumé (extrait automatique)** : La Bank of Ghana a délivré 46 certificats permettant aux établissements financiers d&#039;engager la réalisation de garanties au troisième trimestre 2026, selon son dernier rapport publié en décembre. Ces autorisations, en baisse de 20,7 % sur un an, illustrent un dispositif de r...
+- **Statut** : [ ] à trier
+
+### FIFIS 2026 : LA Finance Islamique s’affirme comme un levier majeur d’inclusion financière
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/21/fifis-2026-la-finance-islamique-saffirme-comme-un-levier-majeur-dinclusion-financiere/
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : Le 26 novembre 2026, Dakar a accueilli la première édition du Forum international sur la finance islamique du Sénégal (FIFIS 2026), à l’initiative de la Banque Islamique du Sénégal (BIS). L’événement a réuni plus de 600 participants, régulateurs, banquiers, assureurs, sociétés de...
+- **Statut** : [ ] à trier
+
+### Mozambique : Carla Loveira s’attaque à la fiscalité des géants du gaz et des mines
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/21/mozambique-carla-loveira-sattaque-a-la-fiscalite-des-geants-du-gaz-et-des-mines/
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : La ministre mozambicaine des Finances, Carla Loveira, passe à l&#039;offensive contre les niches fiscales des industries extractives. Depuis son arrivée au gouvernement de Daniel Chapo, en janvier 2025, cette ancienne cadre de la Banque du Mozambique s&#039;emploie à élargir l&#0...
+- **Statut** : [ ] à trier
+
+### Togo : un projet d’échange dette-développement de 180 millions € pour étendre l’accès à l’électricité
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/2112-144630-togo-un-projet-d-echange-dette-developpement-de-180-millions-pour-etendre-l-acces-a-l-electricite
+- **Thèmes** : Économie (économie, dette, Banque mondiale, FCFA) ; Finance (banque)
+- **Résumé (extrait automatique)** : L’opération pourrait permettre au Trésor togolais d’économiser jusqu’à 50 millions d’euros sur le coût de sa dette. Le gouvernement s’est engagé à consacrer plus de la moitié de ces économies à l’accès à l’électricité.
+Le Togo prépare, avec l’appui du groupe de la Banque mondiale...
+- **Statut** : [ ] à trier
+
+### Le Ghana place les aéroports régionaux au cœur de sa stratégie de relance du transport aérien
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/2112-144626-le-ghana-place-les-aeroports-regionaux-au-c-ur-de-sa-strategie-de-relance-du-transport-aerien
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Longtemps concentré autour de quelques plateformes majeures, le transport aérien ghanéen est appelé à jouer un rôle plus important dans l'intégration territoriale et les échanges économiques. Une ambition qui suppose de rapprocher les infrastructures des bassins d'activité, et de...
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : 19 millions $ pour soutenir les populations touchées par le changement climatique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/2112-144625-cote-d-ivoire-19-millions-pour-soutenir-les-populations-touchees-par-le-changement-climatique
+- **Thèmes** : Économie (FCFA) ; Finance climatique et durabilité (climat)
+- **Résumé (extrait automatique)** : Quatre ans après sa création lors de la COP27, le Fonds pour répondre aux pertes et préjudices climatiques a approuvé ses premiers financements. La Côte d’Ivoire et la Somalie sont les deux premiers pays africains bénéficiaires de ce mécanisme.
+La Côte d’Ivoire bénéficie d’un fin...
+- **Statut** : [ ] à trier
+
+### Sénégal : la SFI étudie un prêt-relais de 200 millions € pour l’usine de dessalement d’ACWA Power
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/2112-144624-senegal-la-sfi-etudie-un-pret-relais-de-200-millions-pour-l-usine-de-dessalement-d-acwa-power
+- **Thèmes** : Économie (Banque mondiale) ; Finance (banque)
+- **Résumé (extrait automatique)** : D’un coût estimé à 800 millions d’euros, l’usine de dessalement de la Grande Côte doit produire 200&nbsp;000 mètres cubes d’eau potable par jour dans une première phase, puis doubler sa capacité.
+Pour financer sa part dans l’usine de dessalement de la Grande Côte, le saoudien ACW...
+- **Statut** : [ ] à trier
+
+### Ghana : après deux ans d’attente, la 5G grand public se précise
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/2112-144618-ghana-apres-deux-ans-d-attente-la-5g-grand-public-se-precise
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : En octobre 2026, 66 opérateurs avaient déjà lancé des services commerciaux de 5G sur 37 marchés africains, selon GSMA Intelligence. Le Ghana, qui avait officiellement lancé cette technologie en novembre 2024, peine encore à la rendre accessible au grand public.
+Le ministre ghanée...
+- **Statut** : [ ] à trier
+
+### Le Sénégal obtient l’appui de 20 pays créanciers avant son passage au FMI
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/2112-144617-le-senegal-obtient-l-appui-de-20-pays-creanciers-avant-son-passage-au-fmi
+- **Thèmes** : Économie (dette, FMI)
+- **Résumé (extrait automatique)** : La Chine, la France et 18 autres pays acceptent de négocier avec Dakar les conditions de remboursement de sa dette. Leur engagement lève l’un des obstacles à l’examen du programme de 2,2 milliards&nbsp;$ négocié avec le FMI. Le montant des créances concernées et l’allègement que ...
+- **Statut** : [ ] à trier
+
+### Guinée : comment le fer de Simandou peut redessiner la structure des exportations
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/2012-144612-guinee-comment-le-fer-de-simandou-peut-redessiner-la-structure-des-exportations
+- **Thèmes** : Économie (économie, exportations)
+- **Résumé (extrait automatique)** : Longtemps présenté comme le plus important gisement de minerai de fer non exploité au monde, Simandou est finalement entré en production fin 2025. Une avancée majeure pour la Guinée, qui voit en ce mégaprojet un levier potentiel de transformation de son économie.
+La montée en rég...
+- **Statut** : [ ] à trier
+
+### RECAP de l’actualité numérique de la semaine en Côte d’Ivoire (14-20 décembre 2026)
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/recap-de-lactualite-numerique-de-la-semaine-en-cote-divoire-14-20-decembre-2026/
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : Nouvelles nominations à la CENED-CGECI, l’Inde qui s’intéresse aux investissements numériques en Côte d’Ivoire, la plateforme Yiri qui cherche à étendre son réseau d’utilisateurs, le roaming entre la Côte d’Ivoire et le Sénégal… Autant de faits qui ont rythmé l’actualité numériqu...
+- **Statut** : [ ] à trier
+
+### How Nigeria can build West Africa’s premier cloud hub from home
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/21/how-nigeria-can-build-west-africas-premier-cloud-hub-from-home/
+- **Thèmes** : Data et IA (data, cloud)
+- **Résumé (extrait automatique)** : Following the Central Bank of Nigeria’s mandate for financial institutions to store payment data locally by 2027, this data localisation presents itself as a strategic opportunity rather than a mere compliance burden....
+- **Statut** : [ ] à trier
+
+### Bénin: près de 3 millions de FCFA emportés et une femme blessée par balle lors d’un braquage à Sinendé
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-pres-de-3-millions-de-fcfa-emportes-et-une-femme-blessee-par-balle-lors-dun-braquage-a-sinende/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Une violente attaque à main armée a semé l’émoi dans la localité de Guessou-Bani Peul, dans la commune de Sinendé. Dans la nuit du jeudi 18 au vendredi 19 décembre 2026, aux environs de 3 heures du matin, des individus armés ont fait irruption au domicile d’un habitant. Selon les...
+- **Statut** : [ ] à trier
+
+### Coris Bank Bénin : 24 725 investisseurs ont participé à l’offre en Bourse
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/coris-bank-benin-opv-24725-investisseurs-decembre-2026/
+- **Thèmes** : Économie (FCFA) ; Finance (bourse)
+- **Résumé (extrait automatique)** : Les demandes de titres ont représenté 56,35 milliards FCFA, près de trois fois la valeur des actions mises en vente. Leur attribution définitive reste soumise aux formalités réglementaires....
+- **Statut** : [ ] à trier
+
+### BRVM : Abdoulaye Bio Tchané distingué pour son rôle dans la création de la Bourse
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/brvm-abdoulaye-bio-tchane-hommage-creation-bourse-decembre-2026/
+- **Thèmes** : Économie (économique) ; Finance (BRVM, bourse)
+- **Résumé (extrait automatique)** : Le président du Conseil économique et social du Bénin a reçu un hommage à Abidjan le 18 décembre, trente ans après la constitution juridique de l’institution à Cotonou....
+- **Statut** : [ ] à trier
+
+### Prêt du FMI : les créanciers du Sénégal, France et Chine en tête, demandent une approbation rapide
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/pret-du-fmi-les-creanciers-du-senegal-france-et-chine-en-tete-demandent-une-approbation-rapide/
+- **Thèmes** : Économie (FMI)
+- **Résumé (extrait automatique)** : Les créanciers officiels du Sénégal demandent au Fonds monétaire international (FMI) d&#8217;approuver rapidement le programme de 2,2 milliards de dollars négocié avec Dakar. Leur comité l&#8217;a écrit dans une déclaration commune publiée le vendredi 18 décembre 2026, après une ...
+- **Statut** : [ ] à trier
+
+### Le Burkina Faso vise 4 157 milliards FCFA de recettes en 2027 après avoir dépassé son objectif de 2026
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/le-burkina-faso-vise-4-157-milliards-fcfa-de-recettes-en-2027-apres-avoir-depasse-son-objectif-de-2026/
+- **Thèmes** : Économie (économie, FCFA)
+- **Résumé (extrait automatique)** : Le Burkina Faso vise 4 157,455 milliards de FCFA de recettes propres en 2027, a annoncé le ministre de l&#8217;Économie et des Finances, Aboubakar Nacanabo, le 16 décembre 2026 à Ouagadougou. L&#8217;annonce a eu lieu lors de la deuxième session de l&#8217;année du conseil d&#821...
+- **Statut** : [ ] à trier
+
+### BRVM : Abdoulaye Bio Tchané honoré à Abidjan pour son rôle dans la création du marché financier régional
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/brvm-abdoulaye-bio-tchane-honore-a-abidjan-pour-son-role-dans-la-creation-du-marche-financier-regional/
+- **Thèmes** : Économie (UEMOA) ; Finance (BRVM, bourse, marché financier)
+- **Résumé (extrait automatique)** : À l’occasion des 30 ans de la Bourse régionale des valeurs mobilières (BRVM), Abdoulaye Bio Tchané a reçu un hommage à Abidjan pour sa contribution à la conception et à la mise en place de cette institution financière commune aux huit États de l’UEMOA. Trente ans après la signatu...
+- **Statut** : [ ] à trier
+
