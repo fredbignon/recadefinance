@@ -7344,3 +7344,189 @@ La montée en rég...
 - **Résumé (extrait automatique)** : À l’occasion des 30 ans de la Bourse régionale des valeurs mobilières (BRVM), Abdoulaye Bio Tchané a reçu un hommage à Abidjan pour sa contribution à la conception et à la mise en place de cette institution financière commune aux huit États de l’UEMOA. Trente ans après la signatu...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-22
+
+### Algérie : le marché des assurances attendu à plus de 1,5 milliard de dollars de chiffre d’affaires en 2026
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/22/algerie-le-marche-des-assurances-attendu-a-plus-de-15-milliard-de-dollars-de-chiffre-daffaires-en-2026/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : Le marché algérien des assurances devrait clôturer l&#8217;exercice 2026 avec un chiffre d&#8217;affaires supérieur à 211 milliards de dinars (environ 1,51 milliard USD), toutes activités confondues, y compris les acceptations internationales en réassurance. Selon les prévisions ...
+- **Statut** : [ ] à trier
+
+### Nigéria : la NAICOM veut faire passer l’assurance de moins de 1 % à 10 % de pénétration
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/22/nigeria-la-naicom-veut-faire-passer-lassurance-de-moins-de-1-a-10-de-penetration/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : La Commission nationale des assurances du Nigéria (NAICOM) ambitionne de porter le taux de pénétration de l&#8217;assurance à 10 % à moyen et long terme, contre moins de 1 % actuellement. Cet objectif a été réaffirmé le 18 décembre 2026, lors d&#8217;un séminaire réunissant des j...
+- **Statut** : [ ] à trier
+
+### SanlamAllianz : les hommes de la fusion à l’épreuve du marché
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/22/sanlamallianz-les-hommes-de-la-fusion-a-lepreuve-du-marche/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : Départs à la retraite, promotions, désengagements géographiques, contre-performances dans l’assurance non-vie et déboires dans la réassurance. Trois ans après sa constitution, le géant panafricain de l’assurance SanlamAllianz entre dans une phase de vérité. Du Cap à Munich, en pa...
+- **Statut** : [ ] à trier
+
+### Mauritanie : Aura Energy mobilise les réseaux du pouvoir pour financer son uranium
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/22/mauritanie-aura-energy-mobilise-les-reseaux-du-pouvoir-pour-financer-son-uranium/
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : De la Banque centrale de Mauritanie aux arcanes de l’administration de Nouakchott, la junior minière australienne étoffe ses relais institutionnels. En quête de 400 millions de dollars pour développer le gisement d’uranium de Tiris, Aura Energy vient de recruter un deuxième ancie...
+- **Statut** : [ ] à trier
+
+### AXA XL apporte une couverture d’assurance-crédit de 25 millions de dollars à GuarantCo pour soutenir les infrastructures durables en Afrique
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/22/axa-xl-apporte-une-couverture-dassurance-credit-de-25-millions-de-dollars-a-guarantco-pour-soutenir-les-infrastructures-durables-en-afrique/
+- **Thèmes** : Finance (assurance, crédit)
+- **Résumé (extrait automatique)** : GuarantCo a obtenu une couverture d&#8217;assurance-crédit de 25 millions de dollars auprès d&#8217;AXA XL, à travers ses activités au Royaume-Uni et sur le marché de Lloyd&#8217;s. Négociée par le courtier WTW, cette opération vise à renforcer la capacité de l&#8217;institution ...
+- **Statut** : [ ] à trier
+
+### UMOA : les banques devront répondre aux réclamations des clients sous un mois dès janvier 2027
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/22/umoa-les-banques-devront-repondre-aux-reclamations-des-clients-sous-un-mois-des-janvier-2027/
+- **Thèmes** : Économie (UMOA) ; Finance (banque, bancaire, obligation, paiement, monnaie électronique, Commission bancaire)
+- **Résumé (extrait automatique)** : La Commission bancaire de l’UMOA impose de nouvelles obligations aux banques, établissements de monnaie électronique et sociétés de paiement à compter du 1er janvier 2027. Désormais, les réclamations des clients devront recevoir une réponse dans un délai maximal d’un mois, ramené...
+- **Statut** : [ ] à trier
+
+### Breaking News – Sénégal : le FMI approuve le programme de 2,1 milliards de dollars sur trois ans
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/22/breaking-news-senegal-le-fmi-approuve-le-programme-de-21-milliards-de-dollars-sur-trois-ans/
+- **Thèmes** : Économie (économique, FMI) ; Finance (assurance)
+- **Résumé (extrait automatique)** : Le conseil d’administration du Fonds monétaire international (FMI) a approuvé, lundi 21 décembre 2026, un nouveau programme économique et financier de 2,1 milliards de dollars sur trois ans. En stand by depuis sa signature préliminaire septembre dernier, cet accord franchit une é...
+- **Statut** : [ ] à trier
+
+### PME ivoiriennes : le crédit ne fait pas, à lui seul, la croissance [Tribune]
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/22/pme-ivoiriennes-le-credit-ne-fait-pas-a-lui-seul-la-croissance-tribune/
+- **Thèmes** : Économie (croissance) ; Finance (crédit)
+- **Résumé (extrait automatique)** : Par Sié Amed Touré, directeur général de COFINA Côte d’Ivoire En Côte d’Ivoire, les créations d’entreprises enregistrées par le CEPICI ont progressé de près de 6 % en 2025. Derrière cette hausse, il y a des projets qui prennent forme, des savoir-faire qui cherchent leur place, de...
+- **Statut** : [ ] à trier
+
+### Cameroun : près de 815 milliards de FCFA de risques judiciaires en 2027
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/22/cameroun-pres-de-815-milliards-de-fcfa-de-risques-judiciaires-en-2027/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le ministère camerounais des Finances évalue à 814,8 milliards de FCFA les engagements potentiels du Cameroun liés aux contentieux judiciaires. L’information est contenue dans le rapport annexé à la loi de finances 2027 couvre la période 2027-2029. Les condamnations pécuniaires d...
+- **Statut** : [ ] à trier
+
+### Libye : Washington bloque les transactions en dollars via SWIFT sur fond de guerre des clans
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/21/libye-washington-bloque-les-transactions-en-dollars-via-swift-sur-fond-de-guerre-des-clans/
+- **Thèmes** : Finance (banque, paiement)
+- **Résumé (extrait automatique)** : La prise de contrôle de l’appareil financier libyen devient le principal enjeu des négociations entre les familles Haftar et Dbeibah. Alors que Saddam Haftar succède à son père à la tête de l’armée de l’Est, ce 21 décembre 2026, Washington prive la Banque centrale de Libye d’une ...
+- **Statut** : [ ] à trier
+
+### Emplois et carrières : la BCEAO recrute 18 collaborateurs, du Bac+2 au Bac+5, jusqu’au 28 décembre
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/21/emplois-et-carrieres-la-bceao-recrute-18-collaborateurs-du-bac2-au-bac5-jusquau-28-decembre/
+- **Thèmes** : Économie (BCEAO) ; Finance (banque)
+- **Résumé (extrait automatique)** : Vous avez entre 18 et 40 ans, au moins deux années d’expérience professionnelle et souhaitez faire carrière dans une institution financière internationale ? La Banque centrale des États de l’Afrique de l’Ouest (BCEAO) recrute 18 collaborateurs dans huit métiers différents, dont n...
+- **Statut** : [ ] à trier
+
+### Kenya : un nouvel acteur prépare son entrée sur un marché dominé par Safaricom
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/2212-144642-kenya-un-nouvel-acteur-prepare-son-entree-sur-un-marche-domine-par-safaricom
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : La demande croissante et diversifiée en connectivité en Afrique pousse les opérateurs télécoms à adapter leurs offres et à explorer de nouveaux modèles économiques. Cette évolution favorise l'émergence de nouveaux acteurs, qui cherchent à se positionner aux côtés des opérateurs d...
+- **Statut** : [ ] à trier
+
+### Fidelity Bank signe la plus grosse entrée en Bourse d’une banque au Ghana
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/2212-144636-fidelity-bank-signe-la-plus-grosse-entree-en-bourse-d-une-banque-au-ghana
+- **Thèmes** : Finance (banque, bourse)
+- **Résumé (extrait automatique)** : La banque ne conserve que 250 millions de cedis (20,8 millions&nbsp;$) sur les 1,65 milliard de cedis (137,1 millions&nbsp;$) levés. L’opération a surtout permis à ses investisseurs historiques, portés par la demande des fonds de pension, de céder une partie de leurs participatio...
+- **Statut** : [ ] à trier
+
+### Le FMI débloque 2 milliards $ pour le Sénégal, qui échappe à 882 millions $ de remboursements anticipés
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/2212-144634-le-fmi-debloque-2-milliards-pour-le-senegal-qui-echappe-a-882-millions-de-remboursements-anticipes
+- **Thèmes** : Économie (dette, FMI)
+- **Résumé (extrait automatique)** : Dakar retrouve un programme avec le Fonds et obtient les dérogations demandées. La négociation avec ses créanciers extérieurs, elle, commence à peine.
+Deux ans après la révélation des dettes cachées, le Sénégal renoue avec les financements du Fonds monétaire international (FMI). ...
+- **Statut** : [ ] à trier
+
+### Mobile money : en Afrique, la taxe ne disparaît pas, elle change d’adresse
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/reflexion/2112-144632-mobile-money-en-afrique-la-taxe-ne-disparait-pas-elle-change-d-adresse
+- **Thèmes** : Économie (BCEAO) ; Finance (mobile money)
+- **Résumé (extrait automatique)** : Au Sénégal, l’État taxe désormais le chiffre d’affaires des opérateurs de mobile money, au moment où la BCEAO encadre leurs tarifs de transfert. Le précédent ivoirien montre comment une telle charge peut revenir au client. Au Kenya, elle se lit déjà dans les frais d’encaissement ...
+- **Statut** : [ ] à trier
+
+### Digitalisation : La Côte d’Ivoire se forme à l’intelligence artificielle
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/digitalisation-la-cote-divoire-se-forme-a-lintelligence-artificielle/
+- **Thèmes** : Data et IA (intelligence artificielle, IA, numérique)
+- **Résumé (extrait automatique)** : Les formations liées au numérique et à l’IA se multiplient en Côte d’Ivoire. Elles se font aussi bien à Abidjan qu’à l’intérieur. Le pays prépare ainsi sa population et ses décideurs au plus haut niveau, aux usages technologiques. &#160; La formation aux outils numériques et à l’...
+- **Statut** : [ ] à trier
+
+### Fin d’année Côte d’Ivoire : Ruée vers les vitrines numériques, 248 milliards FCFA sur le marché du e-commerce
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/fin-dannee-cote-divoire-ruee-vers-les-vitrines-numeriques-248-milliards-fcfa-sur-le-marche-du-e-commerce/
+- **Thèmes** : Économie (commerce, FCFA) ; Data et IA (données, numérique)
+- **Résumé (extrait automatique)** : Les compteurs du commerce électronique s’affolent en Côte d’Ivoire. En cette période de fêtes de fin d’année 2026, c’est la haute saison de ce secteur. 248 milliards de FCFA ! C’est la taille du marché ivoirien du e-commerce, selon les données communiquées, début décembre 2026, p...
+- **Statut** : [ ] à trier
+
+### Nigeria’s fintechs are ignoring the fraudster inside their existing databases
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/22/nigeria-fintech-fraud-risks/
+- **Thèmes** : Finance (fintech) ; Data et IA (data)
+- **Résumé (extrait automatique)** : Nigeria’s fintechs have invested heavily in customer verification, but a major fraud vulnerability remains: suspicious identities and hidden account connections buried in databases built under older KYC standards....
+- **Statut** : [ ] à trier
+
+### Why Nigerian receiving banks are blind to active scams today
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/22/fixing-nigeria-real-time-banking-fraud/
+- **Thèmes** : Finance (fintech)
+- **Résumé (extrait automatique)** : While Nigerian fintechs can spot social engineering fraud in real-time, only receiving banks have the legal authority to freeze funds. This structural disconnect leaves institutions vulnerable and demands a shared interbank risk metadata framework....
+- **Statut** : [ ] à trier
+
+### The investments that delivered the highest returns in 2026
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/21/highest-investment-returns-2026/
+- **Thèmes** : Finance (crypto)
+- **Résumé (extrait automatique)** : The results show how far investment choices separated Nigerian savers this year. Local shares generated substantial gains, while gold and cryptocurrencies lost value. Holding dollars offered no automatic protection either: since the start of the year through November, the naira s...
+- **Statut** : [ ] à trier
+
+### Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/
+- **Thèmes** : Data et IA (data)
+- **Résumé (extrait automatique)** : Omni has acquired Pika Insights, a Lagos-based startup that digitises sales data from informal retailers, for an undisclosed amount....
+- **Statut** : [ ] à trier
+
+### Bénin : le suivi des dépenses publiques au ministère du Budget va être modernisé
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-mpro-finance-suivi-depenses-ministere-budget-decembre-2026/
+- **Thèmes** : Économie (budget)
+- **Résumé (extrait automatique)** : Un atelier de trois jours doit permettre aux régisseurs de mieux utiliser MPRO-Finance, notamment pour sécuriser les accès et retracer les opérations....
+- **Statut** : [ ] à trier
+
+### Sénégal : le FMI approuve un financement de deux milliards de dollars
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-le-fmi-approuve-un-financement-de-deux-milliards-de-dollars/
+- **Thèmes** : Économie (FMI)
+- **Résumé (extrait automatique)** : Le conseil d’administration du Fonds a validé lundi un programme de trois ans qui ouvre à Dakar un accès immédiat à 365,6 millions de dollars....
+- **Statut** : [ ] à trier
+
+### Texas : le FBI arrête une nigériane, soupçonnée d'avoir fraudé trois banques
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/texas-le-fbi-arrete-une-nigeriane-soupconnee-davoir-fraude-trois-banques/
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : Trois grandes banques présentes aux États-Unis, Bank of America, Wells Fargo et Frost Bank, auraient été la cible d&#8217;un réseau dans lequel la justice américaine met en cause Oluwakemi Lee Adeyemi. Cette femme née au Nigeria a été arrêtée le vendredi 18 décembre 2026 par le F...
+- **Statut** : [ ] à trier
+
+### Sénégal : Idrissa Seck salue l'accord du FMI et réclame le paiement de la dette intérieure
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/senegal-idrissa-seck-salue-laccord-du-fmi-et-reclame-le-paiement-de-la-dette-interieure/
+- **Thèmes** : Économie (dette, FMI) ; Finance (paiement)
+- **Résumé (extrait automatique)** : Au Sénégal, l&#8217;ancien Premier ministre Idrissa Seck demande au gouvernement de régler en priorité la dette intérieure, au lendemain du feu vert donné par le Fonds monétaire international (FMI), le lundi 21 décembre 2026, à un nouveau programme de financement. Ainsi, l&#8217;...
+- **Statut** : [ ] à trier
+
+### Sénégal : le FMI débloque son prêt et recommande de surveiller les banques
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/senegal-le-fmi-debloque-son-pret-et-recommande-de-surveiller-les-banques/
+- **Thèmes** : Économie (FMI) ; Finance (banque, bancaire) ; Finance climatique et durabilité (résilience)
+- **Résumé (extrait automatique)** : Les banques du Sénégal prêtent de plus en plus à l&#8217;État, et le Fonds monétaire international demande de suivre ce risque de près. Il l&#8217;a fait savoir le lundi 21 décembre 2026, en approuvant un programme de trois ans d&#8217;environ 2 milliards de dollars pour Dakar. «...
+- **Statut** : [ ] à trier
+
