@@ -7530,3 +7530,162 @@ Deux ans après la révélation des dettes cachées, le Sénégal renoue avec le
 - **Résumé (extrait automatique)** : Les banques du Sénégal prêtent de plus en plus à l&#8217;État, et le Fonds monétaire international demande de suivre ce risque de près. Il l&#8217;a fait savoir le lundi 21 décembre 2026, en approuvant un programme de trois ans d&#8217;environ 2 milliards de dollars pour Dakar. «...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-23
+
+### Bénin : l’assurance maladie obligatoire se dote de directives pour harmoniser la prise en charge des assurés
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/23/benin-lassurance-maladie-obligatoire-se-dote-de-directives-pour-harmoniser-la-prise-en-charge-des-assures/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : ‎Le Bénin franchit une nouvelle étape dans la structuration de son dispositif d’assurance maladie obligatoire (AMO), dans le cadre du projet Assurance pour le renforcement du capital humain (ARCH). Des directives de soins couvrant plus de 600 prestations médicales ont été officie...
+- **Statut** : [ ] à trier
+
+### Croissance : la BCEAO rabote ses prévisions togolaises pour 2026 et 2027
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/23/croissance-la-bceao-rabote-ses-previsions-togolaises-pour-2026-et-2027/
+- **Thèmes** : Économie (économique, croissance, UMOA, BCEAO, politique monétaire)
+- **Résumé (extrait automatique)** : Le produit intérieur brut togolais a progressé de 6,3 % en glissement annuel au troisième trimestre 2026, contre 5,8 % pour l&#8217;ensemble de l&#8217;Union économique et monétaire ouest-africaine, d&#8217;après le rapport sur la politique monétaire dans l&#8217;UMOA publié par ...
+- **Statut** : [ ] à trier
+
+### Namibie : Moody’s ramène les perspectives de crédit de positives à stables et maintient la note B1
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/23/namibie-moodys-ramene-les-perspectives-de-credit-de-positives-a-stables-et-maintient-la-note-b1/
+- **Thèmes** : Économie (dette, notation, déficit) ; Finance (crédit)
+- **Résumé (extrait automatique)** : L&#8217;agence de notation Moody’s Ratings a révisé les perspectives de crédit souverain de la Namibie, les faisant passer de positives à stables, en raison de la détérioration des perspectives de réduction de la dette publique. Cette décision s&#8217;explique notamment par la ba...
+- **Statut** : [ ] à trier
+
+### ECO : Quelles banques centrales demain ?
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/23/eco-quelles-banques-centrales-demain/
+- **Thèmes** : Économie (économique) ; Finance (banque)
+- **Résumé (extrait automatique)** : Par Dr Mohamed H’MIDOUCHE Économiste africain de l’année 2025-2026, Auteur, CEO &#38; MD, Inter Africa Capital Group Pourquoi les pays membres de la zone euro ont-ils conservé leurs banques centrales nationales alors qu’ils disposent d’une monnaie unique et d’une Banque centrale ...
+- **Statut** : [ ] à trier
+
+### Sénégal : après le FMI, la Banque mondiale ouvre les vannes du financement
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/23/senegal-apres-le-fmi-la-banque-mondiale-ouvre-les-vannes-du-financement/
+- **Thèmes** : Économie (économique, FMI, Banque mondiale, FCFA) ; Finance (banque, solvabilité)
+- **Résumé (extrait automatique)** : Au lendemain de l’approbation du programme économique et financier du Sénégal par le Fonds monétaire international (FMI), la Banque mondiale mobilise quelque 290 milliards de FCFA (490 millions de dollars). Derrière cette succession de décisions se dessine une stratégie concertée...
+- **Statut** : [ ] à trier
+
+### CEMAC : seulement 35% de taxe communautaire recouvré à fin octobre 2026
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/22/cemac-seulement-35-de-taxe-communautaire-recouvre-a-fin-octobre-2026/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : À l’issue des réunions ministérielles tenues le 17 décembre 2026 à N’Djamena, l’on a appris qu’au 30 octobre 2026, sur 50,24 milliards de FCFA attendus au titre de la Taxe communautaire d’intégration (TCI), seulement 17,72 milliards de FCFA ont été collectés. Ce qui représente un...
+- **Statut** : [ ] à trier
+
+### Centrafrique : la Banque mondiale veut ouvrir le marché des carburants
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/22/centrafrique-la-banque-mondiale-veut-ouvrir-le-marche-des-carburants/
+- **Thèmes** : Économie (Banque mondiale) ; Finance (banque)
+- **Résumé (extrait automatique)** : En Centrafrique, la Banque mondiale accompagne les autorités dans la préparation d’un appel d’offres international (AOI) pour l’achat de produits pétroliers. L’information a été révélée par Africa Intelligence le 21 décembre 2026. Cette initiative vise à introduire davantage de c...
+- **Statut** : [ ] à trier
+
+### Cameroun : les crédits courts d’Ecobank bondissent de 75% en novembre 2026
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/22/cameroun-les-credits-courts-decobank-bondissent-de-75-en-novembre-2026/
+- **Thèmes** : Économie (croissance, FCFA) ; Finance (banque, crédit)
+- **Résumé (extrait automatique)** : A Ecobank Cameroun, l’encours des financements à court terme est passé de 26 milliards de FCFA fin octobre à 45,5 milliards fin novembre 2026. Les 19,5 milliards de FCFA supplémentaires représente une progression mensuelle de 74,9%. Selon les situations mensuelles provisoires de ...
+- **Statut** : [ ] à trier
+
+### Économies africaines : que retenir de 2026, qu’attendre de 2027 ? (Débat TV)
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/22/economies-africaines-que-retenir-de-2026-quattendre-de-2027-debat-tv/
+- **Thèmes** : Économie (économie, économique, croissance, dette) ; Finance climatique et durabilité (résilience)
+- **Résumé (extrait automatique)** : Entre tensions sur les dettes souveraines, recomposition des alliances géopolitiques, renchérissement du financement et résilience de la croissance, l’Afrique aborde 2027 avec des ambitions intactes mais des marges de manœuvre budgétaires réduites. Quel bilan économique tirer de ...
+- **Statut** : [ ] à trier
+
+### Proparco prête 2,5 milliards FCFA à ACEP Cameroun, dont 30 % pour l’agriculture
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/2312-144657-proparco-prete-2-5-milliards-fcfa-a-acep-cameroun-dont-30-pour-l-agriculture
+- **Thèmes** : Économie (FCFA) ; Finance (microfinance, crédit)
+- **Résumé (extrait automatique)** : Historiquement spécialisée dans le financement des petites entreprises urbaines, l’institution de microfinance veut accroître de 78&nbsp;% en cinq ans son portefeuille de crédits agricoles destinés à la production alimentaire locale.
+Au Cameroun, Proparco, la filiale de l’Agence ...
+- **Statut** : [ ] à trier
+
+### Endeavor Energy cible le marché africain de l'alimentation électrique des datacenters
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/2312-144652-endeavor-energy-cible-le-marche-africain-de-lalimentation-electrique-des-datacenters
+- **Thèmes** : Data et IA (data, données)
+- **Résumé (extrait automatique)** : Fondé en 2013, Endeavor Energy s'est développé dans la production indépendante d'électricité, avec des activités principalement orientées vers l'Afrique de l'Ouest. L'entreprise intervient dans le développement, le financement, la construction et l'exploitation de centrales élect...
+- **Statut** : [ ] à trier
+
+### Tanzanie : le corridor ferroviaire vers le Burundi renforce les ambitions régionales de Dar es-Salaam
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/2312-144649-tanzanie-le-corridor-ferroviaire-vers-le-burundi-renforce-les-ambitions-regionales-de-dar-es-salaam
+- **Thèmes** : Économie (économie)
+- **Résumé (extrait automatique)** : Alors que les pays d’Afrique de l’Est multiplient les investissements ferroviaires pour renforcer leur accès aux marchés internationaux, la maîtrise des corridors de transport devient un enjeu stratégique pour les économies de la région.
+La Tanzanie a franchi une nouvelle étape d...
+- **Statut** : [ ] à trier
+
+### Burkina Faso : 139 millions $ pour faciliter l’approvisionnement en carburant
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/2212-144646-burkina-faso-139-millions-pour-faciliter-l-approvisionnement-en-carburant
+- **Thèmes** : Économie (commerce, FCFA)
+- **Résumé (extrait automatique)** : Les produits pétroliers raffinés constituent le premier poste d’importation du Burkina Faso, avec 326 milliards de FCFA d’achats au deuxième trimestre 2026. Le financement accordé par l’ITFC devrait permettre à la SONABHY de sécuriser les approvisionnements nécessaires à la produ...
+- **Statut** : [ ] à trier
+
+### Sénégal-Kenya : la BERD attire 53 millions $ de capitaux privés pour renforcer la connectivité
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/2212-144644-senegal-kenya-la-berd-attire-53-millions-de-capitaux-prives-pour-renforcer-la-connectivite
+- **Thèmes** : Économie (déficit) ; Finance (banque) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Pour réduire les déficits de connectivité et accompagner l’essor des usages numériques, le Sénégal et le Kenya poursuivent le développement de leurs infrastructures de télécommunications. La BERD a mobilisé 50 millions d’euros auprès d’investisseurs privés afin de soutenir les in...
+- **Statut** : [ ] à trier
+
+### Detty December: Following the money behind Africa’s festive boom
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/23/detty-december-following-the-money-behind-africas-festive-boom/
+- **Thèmes** : Finance (fintech)
+- **Résumé (extrait automatique)** : Every December, Lagos, Nigeria&#8217;s commercial centre, and other major African cities become marketplaces of experiences powered by technology. Digital platforms help concert organisers sell tickets, fintech companies process payments, hotels and short-let operators manage boo...
+- **Statut** : [ ] à trier
+
+### Bénin : les 400 milliards FCFA du pacte numérique restent à mobiliser
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-pacte-numerique-400-milliards-financement-2033/
+- **Thèmes** : Économie (FCFA) ; Finance (crédit) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Le programme d’investissement court jusqu’en 2033 et ne se confond pas avec les crédits annuels du ministère chargé du numérique....
+- **Statut** : [ ] à trier
+
+### Bénin: les référentiels de soins de l’Assurance maladie obligatoire officiellement remis
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-les-referentiels-de-soins-de-lassurance-maladie-obligatoire-officiellement-remis/
+- **Thèmes** : Économie (économie) ; Finance (assurance)
+- **Résumé (extrait automatique)** : Les référentiels de soins liés au panier de base de l’Assurance maladie obligatoire (AMO) du projet ARCH ont été remis ce mardi 22 décembre 2026 à la Cité ministérielle. Les documents ont été transmis à l’Agence nationale de protection sociale (ANPS) ainsi qu’au ministre de l’Éco...
+- **Statut** : [ ] à trier
+
+### Bénin : le budget 2027 de l’ANCB au cœur d’une session à Dassa-Zoumè
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-ancb-budget-2027-session-dassa-decembre-2026/
+- **Thèmes** : Économie (budget)
+- **Résumé (extrait automatique)** : La faîtière des communes examine ses moyens d’action pour le prochain exercice, après avoir défendu en novembre un renforcement du financement communal....
+- **Statut** : [ ] à trier
+
+### Intelligence artificielle à l'école : l'Afrique ne peut plus attendre
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/intelligence-artificielle-a-lecole-lafrique-ne-peut-plus-attendre/
+- **Thèmes** : Data et IA (intelligence artificielle)
+- **Résumé (extrait automatique)** : Depuis la rentrée 2025, des écoliers de Pékin reçoivent au moins huit heures de cours d&#8217;intelligence artificielle par an. Puis, le 30 novembre 2026, le ministère chinois de l&#8217;Éducation a publié un cadre national qui fixe ce que les élèves du primaire et du secondaire ...
+- **Statut** : [ ] à trier
+
+### Bénin : le gouvernement lance un projet agricole de 34,8 milliards FCFA dans la vallée du Mono
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/benin-le-gouvernement-lance-un-projet-agricole-de-348-milliards-fcfa-dans-la-vallee-du-mono/
+- **Thèmes** : Économie (FCFA) ; Finance climatique et durabilité (climat)
+- **Résumé (extrait automatique)** : Le gouvernement béninois a officiellement lancé, le mardi 22 décembre 2026, à l’hôtel Novotel Cotonou Orisha, le Projet d’aménagement hydro-agricole et d’adaptation aux changements climatiques dans la basse vallée du fleuve Mono (PAHA-ACC-BVM). Évalué à 58 millions de dollars, so...
+- **Statut** : [ ] à trier
+
+### Sénégal : après le FMI, la Banque mondiale débloque 490 millions de dollars
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/senegal-apres-le-fmi-la-banque-mondiale-debloque-490-millions-de-dollars/
+- **Thèmes** : Économie (économie, FMI, Banque mondiale) ; Finance (banque)
+- **Résumé (extrait automatique)** : Le Sénégal peut compter sur 490 millions de dollars supplémentaires de la Banque mondiale, dont le Conseil d&#8217;administration a donné son accord le mardi 22 décembre 2026, au lendemain de celui du Fonds monétaire international (FMI). « La Vision 2050 du Sénégal exprime une am...
+- **Statut** : [ ] à trier
+
+### Assurance maladie au Bénin : les soins et les coûts désormais encadrés par un référentiel
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/assurance-maladie-au-benin-les-soins-et-les-couts-desormais-encadres-par-un-referentiel/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : L’assurance maladie obligatoire franchit une nouvelle étape au Bénin. Mardi 22 décembre 2026,l’Agence nationale de protection sociale (ANPS) a procédé, à la validation du référentiel des soins du panier de soins de base. Ce document doit permettre de mieux organiser les prestatio...
+- **Statut** : [ ] à trier
+
