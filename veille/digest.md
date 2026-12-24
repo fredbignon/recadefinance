@@ -7689,3 +7689,209 @@ La Tanzanie a franchi une nouvelle étape d...
 - **Résumé (extrait automatique)** : L’assurance maladie obligatoire franchit une nouvelle étape au Bénin. Mardi 22 décembre 2026,l’Agence nationale de protection sociale (ANPS) a procédé, à la validation du référentiel des soins du panier de soins de base. Ce document doit permettre de mieux organiser les prestatio...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-24
+
+### Pools bancaires locaux : l’Afrique francophone peut financer ses grands projets, à condition que ses entreprises se rendent finançables
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/24/pools-bancaires-locaux-financement-grands-projets-afrique-francophone/
+- **Thèmes** : Finance (bancaire)
+- **Résumé (extrait automatique)** : Abouda Khlifi analyse le rôle des pools bancaires locaux et les conditions de financement des grands projets et entreprises familiales en Afrique francophone....
+- **Statut** : [ ] à trier
+
+### BAD : Sidi Ould Tah veut réformer avec zéro perte d’emplois
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/24/bad-sidi-ould-tah-reforme-zero-perte-emplois/
+- **Thèmes** : Finance (BAD)
+- **Résumé (extrait automatique)** : Sidi Ould Tah entend réformer la BAD en préservant les emplois. Les lettres de non-positionnement du 7 décembre testent les garanties de réaffectation....
+- **Statut** : [ ] à trier
+
+### Sénégal : après le FMI et la Banque mondiale, la BAD fait pleuvoir 300 millions d’euros
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/24/senegal-bad-300-millions-euros-apres-fmi-banque-mondiale/
+- **Thèmes** : Économie (FMI, Banque mondiale, FCFA) ; Finance (banque, BAD)
+- **Résumé (extrait automatique)** : La BAD approuve un prêt budgétaire de 300 millions d’euros (196,8 milliards FCFA) au Sénégal, après le FMI et la Banque mondiale, pour l’énergie et l’agriculture....
+- **Statut** : [ ] à trier
+
+### Les cinq premières banques sud-africaines contrôlent désormais 90 % des actifs du secteur
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/24/les-cinq-premieres-banques-sud-africaines-controlent-desormais-90-des-actifs-du-secteur/
+- **Thèmes** : Finance (banque, bancaire)
+- **Résumé (extrait automatique)** : La recomposition du secteur bancaire sud-africain se poursuit au profit des principaux établissements nationaux. À fin mars 2026, les cinq premières banques du pays concentraient 89,95 % des actifs du secteur, contre 89,63 % un an plus tôt, selon le rapport annuel 2025/26 de la P...
+- **Statut** : [ ] à trier
+
+### [Vidéo] BRVM : 30 ans et 32 208 milliards FCFA de capitalisation
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/24/video-brvm-30-ans-capitalisation-uemoa/
+- **Thèmes** : Économie (UEMOA, FCFA) ; Finance (BRVM)
+- **Résumé (extrait automatique)** : À Abidjan, les 30 ans de la BRVM ont donné lieu à un bilan de l’intégration financière de l’UEMOA. Retour en images avec Financial Afrik TV....
+- **Statut** : [ ] à trier
+
+### Maroc : Watec fait son entrée à la Bourse de Casablanca
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/24/maroc-watec-fait-son-entree-a-la-bourse-de-casablanca/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : La Bourse de Casablanca accueille ce jeudi 24 décembre sa dernière recrue de l&#8217;année. Watec, spécialiste marocain de l&#8217;ingénierie hydraulique et du traitement de l&#8217;eau, fait ses premiers pas sous le ticker WTC, à 255 dirhams par action. L&#8217;opération valoris...
+- **Statut** : [ ] à trier
+
+### Nigeria : les valeurs d’assurance tirent la bourse vers le haut, SUNU Assurances gagne 10 %
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/24/nigeria-les-valeurs-dassurance-tirent-la-bourse-vers-le-haut-sunu-assurances-gagne-10/
+- **Thèmes** : Finance (assurance, bourse)
+- **Résumé (extrait automatique)** : Les compagnies d&#8217;assurance ont soutenu la progression de la Bourse nigériane lors de la séance du mercredi 23 décembre 2026. L&#8217;indice sectoriel des assurances a enregistré la meilleure performance du marché, avec une hausse de 1,8 %, tandis que la capitalisation bours...
+- **Statut** : [ ] à trier
+
+### Maroc : les primes d’assurance atteignent 59,7 milliards de dirhams à fin octobre 2026
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/24/maroc-les-primes-dassurance-atteignent-597-milliards-de-dirhams-a-fin-octobre-2026/
+- **Thèmes** : Économie (croissance) ; Finance (assurance)
+- **Résumé (extrait automatique)** : Le marché marocain des assurances poursuit sa croissance, porté par la bonne tenue de la branche vie. À fin octobre 2026, les primes émises ont atteint 59,7 milliards de dirhams (5,78 milliards de dollars), en hausse de 11,4 % sur un an, selon le communiqué publié le 22 décembre ...
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : Habib Bledou prend la présidence de l’APBEF-CI
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/24/cote-divoire-habib-bledou-prend-la-presidence-de-lapbef-ci/
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : Habib Bledou, directeur général d’Afrika Banque Côte d’Ivoire, a été élu président de l’APBEF-CI le 16 décembre 2026....
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : la CDC-CI finance cinq SFD à hauteur de 7 milliards de FCFA
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/24/cote-divoire-la-cdc-ci-finance-cinq-sfd-a-hauteur-de-7-milliards-de-fcfa/
+- **Thèmes** : Économie (FCFA) ; Finance (microfinance)
+- **Résumé (extrait automatique)** : La CDC-CI signe des conventions de 7 milliards de FCFA avec cinq institutions de microfinance pour soutenir les femmes entrepreneures, TPE et PME....
+- **Statut** : [ ] à trier
+
+### Cameroun : le régulateur télécoms veut intensifier le contrôle des opérateurs en 2027
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/2412-144679-cameroun-le-regulateur-telecoms-veut-intensifier-le-controle-des-operateurs-en-2027
+- **Thèmes** : Data et IA (transformation numérique, numérique)
+- **Résumé (extrait automatique)** : En Afrique, la dégradation de la qualité des services de télécommunications reste une préoccupation pour les consommateurs, malgré la transformation numérique qui renforce la dépendance des populations et des entreprises à la connectivité. 
+Le régulateur camerounais des télécommu...
+- **Statut** : [ ] à trier
+
+### Nigeria : trois semaines après son introduction en Bourse, la raffinerie Dangote doit élargir son flottant
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/2412-144675-nigeria-trois-semaines-apres-son-introduction-en-bourse-la-raffinerie-dangote-doit-elargir-son-flottant
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : La plus importante introduction en Bourse de l’histoire du continent africain n’aura pas suffi à satisfaire les nouvelles exigences de la Bourse de Lagos. À capital inchangé, quelque 143 millions d’actions supplémentaires, valorisées à près de 55 millions&nbsp;$, devront passer e...
+- **Statut** : [ ] à trier
+
+### L'insalubrité, cette dette économique silencieuse que paie l'Afrique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/reflexion/2412-144673-linsalubrite-cette-dette-economique-silencieuse-que-paie-lafrique
+- **Thèmes** : Économie (économique, dette, déficit) ; Finance climatique et durabilité (développement durable)
+- **Résumé (extrait automatique)** : Par Tayon Ulrich LAVINON, agroéconomiste, consultant en développement durable.
+Alors que la soutenabilité de la dette publique occupe une place centrale dans les débats économiques africains, le continent supporte un autre fardeau, plus silencieux mais tout aussi lourd&nbsp;: cel...
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : la Caisse des dépôts accorde 11 millions USD à cinq institutions de microfinance
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/2412-144671-cote-d-ivoire-la-caisse-des-depots-accorde-11-millions-usd-a-cinq-institutions-de-microfinance
+- **Thèmes** : Économie (FCFA) ; Finance (microfinance, crédit)
+- **Résumé (extrait automatique)** : Quatre ans après une première enveloppe de 5 milliards FCFA, l’institution financière publique élargit son dispositif à deux nouveaux partenaires. Les cinq bénéficiaires concentrent à eux seuls un tiers des crédits distribués par le secteur ivoirien de la microfinance.
+La Caisse ...
+- **Statut** : [ ] à trier
+
+### AFG Bank Cameroun emprunte 65 millions d’euros sur cinq ans pour financer les PME
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/2412-144670-afg-bank-cameroun-emprunte-65-millions-d-euros-sur-cinq-ans-pour-financer-les-pme
+- **Thèmes** : Économie (FCFA) ; Finance (bancaire, crédit)
+- **Résumé (extrait automatique)** : Au Cameroun, moins d’un cinquième des nouveaux concours bancaires accordés aux PME au troisième trimestre 2026 portaient sur des crédits à moyen et long termes. Ces entreprises empruntent également à des conditions sensiblement moins favorables que les grandes sociétés.
+AFG Bank ...
+- **Statut** : [ ] à trier
+
+### Le Burkina Faso lance une plateforme pour rapprocher sociétés minières et fournisseurs locaux
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/2312-144666-le-burkina-faso-lance-une-plateforme-pour-rapprocher-societes-minieres-et-fournisseurs-locaux
+- **Thèmes** : Économie (économie) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Dans le cadre de la dématérialisation de ses services publics, le Burkina Faso met en place un outil numérique pour rapprocher les fournisseurs nationaux des sociétés minières. L’initiative s’inscrit dans la volonté des autorités d’accroître les retombées de l’activité minière su...
+- **Statut** : [ ] à trier
+
+### Togo : 869 000 personnes visées par un programme d’extension de l’accès à l’électricité
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/2312-144663-togo-869-000-personnes-visees-par-un-programme-d-extension-de-l-acces-a-l-electricite
+- **Thèmes** : Économie (dette, Banque mondiale) ; Finance (banque)
+- **Résumé (extrait automatique)** : Malgré les progrès enregistrés ces dernières années, l’accès à l’électricité reste inégal au Togo, particulièrement entre les villes et les campagnes. Un nouveau mécanisme de financement entend contribuer à réduire ces disparités.
+Environ 869&nbsp;000 personnes devraient bénéfici...
+- **Statut** : [ ] à trier
+
+### Télécom Bénin : vers une fusion entre Moov Africa et l’opérateur télécoms national
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/2312-144662-telecom-benin-vers-une-fusion-entre-moov-africa-et-l-operateur-telecoms-national
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : En quatre ans, Celtiis a bouleversé le paysage télécoms béninois. Lancée pour renforcer la concurrence face à MTN et Moov Africa, l’opérateur public occupe désormais la deuxième place derrière MTN sur les segments de la téléphonie mobile et de l’Internet mobile.
+L'opérateur téléc...
+- **Statut** : [ ] à trier
+
+### BIDC : nouveaux financements en appui à l’énergie, à l’agro-industrie et au privé ouest-africain
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/2312-144659-bidc-nouveaux-financements-en-appui-a-l-energie-a-l-agro-industrie-et-au-prive-ouest-africain
+- **Thèmes** : Économie (économique, croissance, CEDEAO) ; Finance (banque) ; Finance climatique et durabilité (résilience)
+- **Résumé (extrait automatique)** : Le Conseil d’Administration de la Banque d’Investissement et de Développement de la CEDEAO (BIDC) a tenu sa 102ᵉ session ordinaire, réaffirmant l’engagement de la Banque à accélérer l’industrialisation, à renforcer la résilience économique et à stimuler la croissance du secteur p...
+- **Statut** : [ ] à trier
+
+### Death by a thousand rules
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/24/2026-regulators-african-tech-fine-print/
+- **Thèmes** : Finance (microfinance, crypto)
+- **Résumé (extrait automatique)** : The era of "move first, get licensed later" in African tech is over. In 2026, regulators across Nigeria, Kenya, and South Africa rolled out a wave of narrow but binding rules—from strict stablecoin capital and reserve ratios to mandatory crypto tax portals, digital services VAT, ...
+- **Statut** : [ ] à trier
+
+### Bénin  Janvier Yahouédéou en visite au CeFAL annonce plus de 1,7 milliard de FCFA dans le budget 2027
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-janvier-yahouedeou-en-visite-au-cefal-annonce-plus-de-17-milliard-de-fcfa-dans-le-budget-2027/
+- **Thèmes** : Économie (budget, FCFA)
+- **Résumé (extrait automatique)** : Le ministre de la Décentralisation et de la Gouvernance locale, Janvier Yahouédéou, a effectué, ce mardi 22 décembre 2026, une visite de travail au Centre de formation pour l’administration locale (CeFAL), à Abomey-Calavi. Il y a échangé avec le personnel de l’établissement ainsi...
+- **Statut** : [ ] à trier
+
+### Bénin : l’ANM vérifie la conformité des instruments de pesage dans les usines d’égrenage de Parakou
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-lanm-verifie-la-conformite-des-instruments-de-pesage-dans-les-usines-degrenage-de-parakou/
+- **Thèmes** : Finance (conformité)
+- **Résumé (extrait automatique)** : Dans le cadre des préparatifs de la campagne cotonnière 2026-2027, l’Agence nationale de normalisation, de métrologie et du contrôle qualité (ANM) poursuit sa mission de suivi métrologique sur l’ensemble du territoire national. Après une première étape consacrée aux usines de Boh...
+- **Statut** : [ ] à trier
+
+### Bénin: Rodrigue Chaou fixe le cap de l’exécution du budget 2027 lors de la mise au vert des gestionnaires
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-rodrigue-chaou-fixe-le-cap-de-lexecution-du-budget-2027-lors-de-la-mise-au-vert-des-gestionnaires/
+- **Thèmes** : Économie (économique, budget)
+- **Résumé (extrait automatique)** : Le ministre délégué Rodrigue S. Chaou a lancé l’atelier annuel de mise au vert des ordonnateurs, responsables de programmes budgétaires et gestionnaires, en prélude au démarrage de l’exécution du budget de l’État, gestion 2027. Organisée par la Direction générale du Budget avec l...
+- **Statut** : [ ] à trier
+
+### Bénin: les étudiants de l’UAC interpellent Wilfried Léandre Houngbédji sur les bourses et secours universitaires
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-les-etudiants-de-luac-interpellent-wilfried-leandre-houngbedji-sur-les-bourses-et-secours-universitaires/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : L’amphithéâtre Idriss Déby de l’Université d’Abomey-Calavi (UAC) a accueilli, mardi 22 décembre 2026, une séance d’échanges entre le ministre porte-parole du gouvernement, Wilfried Léandre Houngbédji, et la communauté étudiante. Au cœur des discussions figuraient les préoccupatio...
+- **Statut** : [ ] à trier
+
+### Bourse du Nigeria : la raffinerie Dangote doit ouvrir un peu plus son capital
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/bourse-du-nigeria-la-raffinerie-dangote-doit-ouvrir-un-peu-plus-son-capital/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : La raffinerie Dangote, au Nigeria, va devoir augmenter son flottant, c&#8217;est-à-dire la part de ses actions que les investisseurs peuvent librement acheter et revendre en Bourse. Dans un avis daté du 22 décembre 2026, l&#8217;entreprise situe cette part à 9,89 %, alors que la ...
+- **Statut** : [ ] à trier
+
+### Sommet de l'AES : CEDEAO, banque commune, sécurité, les décisions prises à Ouagadougou
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/sommet-de-laes-cedeao-banque-commune-securite-les-decisions-prises-a-ouagadougou/
+- **Thèmes** : Économie (CEDEAO) ; Finance (banque)
+- **Type** : événement possible. À vérifier avant de publier : dates, lieu, organisateur, accès, tarif, site officiel.
+- **Résumé (extrait automatique)** : Réunis ce mercredi 23 décembre 2026 à Ouagadougou, au Burkina Faso, les chefs d&#8217;État de la Confédération des États du Sahel (AES) ont confié la présidence de l&#8217;organisation au Nigérien Abdourahamane Tiani pour un an. Le général succède ainsi au capitaine Ibrahim Traor...
+- **Statut** : [ ] à trier
+
+### Bénin : le ministre Rodrigue Chaou fixe trois orientations pour l’exécution du budget 2027
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/benin-le-ministre-rodrigue-chaou-fixe-trois-orientations-pour-lexecution-du-budget-2027/
+- **Thèmes** : Économie (budget)
+- **Résumé (extrait automatique)** : À l’occasion d’une rencontre avec les responsables chargés de l’exécution du budget 2027, le ministre délégué Rodrigue Chaou a invité toute la chaîne de la dépense publique à traduire en actes les orientations du président Romuald Wadagni. Pour lui, cette rencontre n’est pas « un...
+- **Statut** : [ ] à trier
+
+### CES du Bénin : Bio Tchané ouvre la voie à des initiatives communes avec la BAD
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/ces-du-benin-bio-tchane-ouvre-la-voie-a-des-initiatives-communes-avec-la-bad/
+- **Thèmes** : Économie (économique) ; Finance (banque, BAD)
+- **Résumé (extrait automatique)** : Le président du Conseil économique et social du Bénin, Abdoulaye Bio Tchané, a échangé avec le patron de la Banque africaine de développement, Dr Sidi Ould Tah, autour de nouvelles pistes de collaboration. Au cœur des discussions : le renforcement des compétences, le partage d&#8...
+- **Statut** : [ ] à trier
+
