@@ -7895,3 +7895,92 @@ L'opérateur téléc...
 - **Résumé (extrait automatique)** : Le président du Conseil économique et social du Bénin, Abdoulaye Bio Tchané, a échangé avec le patron de la Banque africaine de développement, Dr Sidi Ould Tah, autour de nouvelles pistes de collaboration. Au cœur des discussions : le renforcement des compétences, le partage d&#8...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-25
+
+### Côte d’Ivoire : Bloomfield confirme la note AA- de NSIA Banque
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/25/cote-divoire-bloomfield-confirme-note-aa-nsia-banque/
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : Bloomfield maintient les notes AA- et A1 de NSIA Banque Côte d’Ivoire, perspectives stables, malgré la hausse du coût du risque....
+- **Statut** : [ ] à trier
+
+### GIC Rating dévoile ses toutes premières notes à l’Etat du Cameroun
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/25/cameroun-gic-rating-premiere-notation-souveraine-bb-perspective-negative/
+- **Thèmes** : Économie (notation)
+- **Résumé (extrait automatique)** : GIC Rating présente sa première notation souveraine du Cameroun, BB+ en monnaie locale, BB en devises et perspective négative....
+- **Statut** : [ ] à trier
+
+### Sucrivoire : 9,72 milliards FCFA de pertes malgré le rebond de la production
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/25/sucrivoire-perte-9-72-milliards-septembre-2026-production/
+- **Thèmes** : Économie (déficit, FCFA)
+- **Résumé (extrait automatique)** : Sucrivoire enregistre une perte de 9,72 milliards FCFA à fin septembre et anticipe un exercice 2026 encore déficitaire malgré la hausse de la production....
+- **Statut** : [ ] à trier
+
+### Arnaque sur Mobile Money :  « Votre compte va être bloqué » / l’appel qui réclame un code
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/25/mobile-money-faux-appel-votre-compte-va-etre-bloque/
+- **Thèmes** : Finance (mobile money)
+- **Résumé (extrait automatique)** : Un faux agent menace de bloquer votre compte Mobile Money. Comment réagir et protéger son code de validation....
+- **Statut** : [ ] à trier
+
+### AES : Tiani prend la présidence, la banque confédérale (BCID-AES) reste à opérationnaliser
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/25/aes-tiani-presidence-banque-confederale-operationnalisation/
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : Au sommet du 23 décembre à Ouagadougou, l'AES adopte un protocole sur sa banque de développement et demande d'accélérer sa mise en activité....
+- **Statut** : [ ] à trier
+
+### Maroc : pêche côtière, les volumes bondissent de 32 % mais la valeur de 12 %
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/25/maroc-peche-cotiere-artisanale-volumes-valeur-novembre-2026/
+- **Thèmes** : Data et IA (données)
+- **Résumé (extrait automatique)** : À fin novembre 2026, la pêche côtière et artisanale commercialisée atteint 1,38 million de tonnes et 10,68 milliards de dirhams, selon les données ONP....
+- **Statut** : [ ] à trier
+
+### Les 100 deals qui ont transformé l’Afrique en 2026
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/25/les-100-deals-qui-ont-transforme-lafrique-en-2026/
+- **Thèmes** : Finance (banque, bourse)
+- **Résumé (extrait automatique)** : Financial Afrik décrypte les 100 deals africains de 2026 : près de 80 milliards USD estimés, dont 68 milliards documentés. Énergie, banques et Bourses....
+- **Statut** : [ ] à trier
+
+### L’éditorial de Bassirou SARR, Ministre sénégalais chargé du Budget
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/24/senegal-nouveau-chapitre-economique-bassirou-sarr/
+- **Thèmes** : Économie (budget)
+- **Résumé (extrait automatique)** : Dans cet éditorial, Bassirou Sarr, ministre chargé du Budget du Sénégal, expose sa stratégie de transparence, de redressement budgétaire et de relance....
+- **Statut** : [ ] à trier
+
+### Sénégal : digitalisation et réforme fiscale au cœur de la transformation économique
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/24/senegal-digitalisation-reforme-fiscale-transformation-economique/
+- **Thèmes** : Économie (économie, économique) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : À la FIDAK, le Sénégal présente son projet de nouveau Code général des impôts : services fiscaux en ligne, économie numérique et équité fiscale....
+- **Statut** : [ ] à trier
+
+### Fêtes de fin d’année : pourquoi l’origine du poulet que vous allez manger compte
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/2412-144687-fetes-de-fin-d-annee-pourquoi-l-origine-du-poulet-que-vous-allez-manger-compte
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : A l’heure des fêtes Noël et du Nouvel An, le choix entre un poulet élevé localement et un produit importé soulève des questions économiques qui dépassent le cadre du repas familial. Encore faut-il que les ménages africains aient les moyens de ce choix.
+Qu’il s’agisse du mafé, du ...
+- **Statut** : [ ] à trier
+
+### Gabon : une nouvelle centrale de 192 millions $ inaugurée pour réduire les délestages à Libreville
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/2412-144682-gabon-une-nouvelle-centrale-de-192-millions-inauguree-pour-reduire-les-delestages-a-libreville
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Inauguré le 23 décembre, le nouvel ouvrage dispose d’une capacité de 35 MW. Porté par un partenariat entre Meridiam et Gabon Power Company, le projet vise à renforcer l’offre énergétique du Grand Libreville et à diversifier le mix électrique du pays.
+Le Gabon a mis en service la ...
+- **Statut** : [ ] à trier
+
+### PI-SPI : Adoption lente des usagers dans l’espace UMOA
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/pi-spi-adoption-lente-des-usagers-dans-lespace-umoa/
+- **Thèmes** : Économie (UMOA, BCEAO, FCFA) ; Finance (mobile money, PI-SPI)
+- **Résumé (extrait automatique)** : Depuis le 2 novembre 2026, envoyer jusqu’à 8 000 FCFA par jour d’un compte mobile money à un autre via PI-SPI est gratuit. La BCEAO qui a développé et déployé la plateforme recense déjà environ 250 000 transactions par jour. Est-ce un bon indicateur d’adoption de la technologie p...
+- **Statut** : [ ] à trier
+
