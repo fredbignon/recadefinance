@@ -7984,3 +7984,84 @@ Le Gabon a mis en service la ...
 - **Résumé (extrait automatique)** : Depuis le 2 novembre 2026, envoyer jusqu’à 8 000 FCFA par jour d’un compte mobile money à un autre via PI-SPI est gratuit. La BCEAO qui a développé et déployé la plateforme recense déjà environ 250 000 transactions par jour. Est-ce un bon indicateur d’adoption de la technologie p...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-26
+
+### Sénégal : 44,04 milliards FCFA retenus sur les 80 milliards recherchés
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/25/senegal-umoa-titres-44-milliards-adjudication-24-decembre-2026/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le Sénégal retient 44,04 milliards FCFA sur 84,05 milliards soumis le 24 décembre, avec des rendements de 8 % à 8,45 %....
+- **Statut** : [ ] à trier
+
+### Maroc : 10,6 milliards de dirhams pour revaloriser les retraites en 2027
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/25/maroc-retraites-10-6-milliards-dirhams-2027/
+- **Thèmes** : Économie (budget)
+- **Résumé (extrait automatique)** : Le Parlement marocain adopte trois textes sur les retraites. Le budget 2027 prévoit 10,6 milliards de dirhams pour relever les pensions et améliorer la réversion....
+- **Statut** : [ ] à trier
+
+### Digitalisation des recettes publiques et financement des infrastructures dans l’UEMOA : les leçons opérationnelles du modèle LONASE pour le budget 2027
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/25/lat-diop-digitalisation-recettes-publiques-lonase-uemoa-budget-2027/
+- **Thèmes** : Économie (dette, budget, UEMOA) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Comment la traçabilité numérique et la discipline contractuelle permettent de sécuriser l’entretien des grands équipements sans alourdir la dette souveraine....
+- **Statut** : [ ] à trier
+
+### Gabon : le barrage de Kinguélé Aval, un investissement de 118 milliards FCFA inauguré
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/25/gabon-kinguele-aval-barrage-118-milliards-fcfa-inaugure/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le Gabon dispose d’une capacité hydroélectrique supplémentaire de 35 MW avec l’inauguration de Kinguélé Aval, le 23 décembre. Le projet de 118 milliards FCFA (environ 192 millions de dollars) repose sur un partenariat public-privé et un financement remboursé par la vente d’électr...
+- **Statut** : [ ] à trier
+
+### Centrafrique : 500 milliards FCFA d’or déclaré, mais une économie sous pression
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/25/centrafrique-or-declare-500-milliards-fcfa-finances-publiques/
+- **Thèmes** : Économie (économie, exportations, FCFA)
+- **Résumé (extrait automatique)** : Le président Faustin-Archange Touadéra estime à plus de 500 milliards FCFA (environ 815 millions de dollars) la valeur des dix tonnes d’or déclarées en 2026. Le métal jaune représente désormais l’essentiel des exportations, alors que les finances publiques restent tendues....
+- **Statut** : [ ] à trier
+
+### Burkina Faso : la bataille à 200 milliards de FCFA du capitaine IB
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/25/burkina-faso-arbitrage-sarama-resources-200-milliards-fcfa-ibrahim-traore/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : À deux mois d’une audience décisive devant le CIRDI, la société minière canadienne Sarama Resources réclame plus de 200 milliards de FCFA (326,8 millions de dollars) au Burkina Faso. Derrière cet arbitrage se mobilisent des cabinets d’avocats internationaux et un fonds spécialisé...
+- **Statut** : [ ] à trier
+
+### Point Santé : le groupe indien Strides Pharma rachète portefeuille de génériques de Sandoz en Afrique subsaharienne
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/2612-144694-point-sante-le-groupe-indien-strides-pharma-rachete-portefeuille-de-generiques-de-sandoz-en-afrique-subsaharienne
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Cette semaine en Afrique, l’OMS alerte sur la progression du choléra sur le continent, le Ghana intensifie sa vaccination contre la fièvre jaune, et la Covid-19 revient dans le radar avec le variant PJ.2.1, placé sous surveillance par l'OMS. Sur le plan institutionnel et économiq...
+- **Statut** : [ ] à trier
+
+### Au Sénégal, les transformateurs d’arachide veulent sécuriser leurs achats de graines
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-agro/2512-144693-au-senegal-les-transformateurs-d-arachide-veulent-securiser-leurs-achats-de-graines
+- **Thèmes** : Finance (crédit)
+- **Résumé (extrait automatique)** : La campagne de commercialisation de l’arachide a démarré le 3 décembre au Sénégal. Alors que les huiliers industriels et les exportateurs se positionnent sur le marché, l’accès au crédit conditionne la capacité des petites unités de transformation à constituer leurs stocks.
+Les e...
+- **Statut** : [ ] à trier
+
+### The rooms where Nigeria’s digital economy lives
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/26/inside-nigerias-data-centres/
+- **Thèmes** : Data et IA (data)
+- **Résumé (extrait automatique)** : Three regulators toured Lagos data centres days before Nigeria's January 1 data localisation deadline. Nigeria processed 47.9 billion electronic payments last year. Are its data centres ready to host the data?...
+- **Statut** : [ ] à trier
+
+### Budget 2027 au Bénin : Paulin Akponna annonce des contrôles sur le terrain
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/budget-2027-au-benin-paulin-akponna-annonce-des-controles-sur-le-terrain/
+- **Thèmes** : Économie (budget)
+- **Résumé (extrait automatique)** : Le député du Bloc républicain veut confronter les dépenses déclarées par le gouvernement à l’avancement des projets. La loi prévoit déjà un rapport au Parlement tous les trois mois....
+- **Statut** : [ ] à trier
+
+### Burkina Faso : un plan agricole de 5 232 milliards FCFA soumis à validation
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/burkina-faso-un-plan-agricole-de-5-232-milliards-fcfa-soumis-a-validation/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le projet quinquennal 2026-2030 privilégie les investissements productifs, la maîtrise de l’eau et l’autosuffisance alimentaire. Son coût reste une estimation....
+- **Statut** : [ ] à trier
+
