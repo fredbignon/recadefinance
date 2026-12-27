@@ -8065,3 +8065,34 @@ Les e...
 - **Résumé (extrait automatique)** : Le projet quinquennal 2026-2030 privilégie les investissements productifs, la maîtrise de l’eau et l’autosuffisance alimentaire. Son coût reste une estimation....
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-27
+
+### UMOA : cyberincidents majeurs, les banques face au compte à rebours des 10, 36 et 72 heures
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/27/umoa-cyberincidents-majeurs-delais-notification-2027/
+- **Thèmes** : Économie (UMOA) ; Finance (banque, conformité) ; Data et IA (cybersécurité)
+- **Résumé (extrait automatique)** : Entrée en vigueur le 1er janvier 2027 : la circulaire cybersécurité de l’UMOA fixe les délais de notification, de rapport et de mise en conformité....
+- **Statut** : [ ] à trier
+
+### BOAD : la Banque confirme une cyberattaque par rançongiciel
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/27/boad-cyberattaque-rancongiciel-divulgation-donnees/
+- **Thèmes** : Finance (banque, BOAD) ; Data et IA (données, cybersécurité)
+- **Résumé (extrait automatique)** : La BOAD confirme un incident de cybersécurité de type rançongiciel et une divulgation de données. Les investigations sont en cours....
+- **Statut** : [ ] à trier
+
+### Égypte : les hommes de Hassan Abdalla aux commandes de la Banque centrale
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/27/egypte-hassan-abdalla-nouveau-conseil-banque-centrale/
+- **Thèmes** : Économie (FMI) ; Finance (banque)
+- **Résumé (extrait automatique)** : Abdel Fattah Al-Sissi vient de renouveler le conseil d’administration de la Banque centrale d’Égypte. Autour de Hassan Abdalla, ancien patron de l’Arab African International Bank, se dessine un dispositif où se croisent les réseaux de la haute banque, de la finance internationale...
+- **Statut** : [ ] à trier
+
+### Sénégal : la Sonatel sanctionnée à hauteur de 3,77 milliards FCFA, voici pourquoi
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/senegal-la-sonatel-sanctionnee-a-hauteur-de-377-milliards-fcfa-voici-pourquoi/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : La Société nationale des télécommunications du Sénégal (Sonatel) vient d’écoper d’une lourde pénalité. En clair, l’Autorité de régulation des télécommunications et des postes (ARTP) a sanctionné l&#8217;opérateur d’une amende de 3 772 506 132 FCFA. Si l’information a été rendue p...
+- **Statut** : [ ] à trier
+
