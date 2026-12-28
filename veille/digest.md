@@ -8096,3 +8096,55 @@ Les e...
 - **Résumé (extrait automatique)** : La Société nationale des télécommunications du Sénégal (Sonatel) vient d’écoper d’une lourde pénalité. En clair, l’Autorité de régulation des télécommunications et des postes (ARTP) a sanctionné l&#8217;opérateur d’une amende de 3 772 506 132 FCFA. Si l’information a été rendue p...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-28
+
+### CMA CGM relève les frais d’expédition depuis la Chine vers le port de Cotonou
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/2812-144706-cma-cgm-releve-les-frais-d-expedition-depuis-la-chine-vers-le-port-de-cotonou
+- **Thèmes** : Économie (économique, croissance)
+- **Résumé (extrait automatique)** : Le renchérissement des coûts de transport maritime depuis la Chine accentue les écarts tarifaires entre plateformes portuaires ouest-africaines. Cette différenciation survient alors que le port de Cotonou cherche à consolider sa croissance et à renforcer son attractivité auprès d...
+- **Statut** : [ ] à trier
+
+### La Cosumaf prépare l’agrément des 1ers prestataires de services sur actifs numériques de la CEMAC
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/2812-144705-la-cosumaf-prepare-l-agrement-des-1ers-prestataires-de-services-sur-actifs-numeriques-de-la-cemac
+- **Thèmes** : Finance (marché financier, crypto) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Cosumaf, le régulateur du marché financier de l’Afrique centrale a ouvert une consultation publique sur les règles encadrant l’activité des prestataires de services sur actifs numériques encore appelés cryptoactifs. Le dispositif prévoit notamment un agrément valable dans les six...
+- **Statut** : [ ] à trier
+
+### Sénégal : le secteur du numérique visé par de nouvelles taxes
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/2812-144700-senegal-le-secteur-du-numerique-vise-par-de-nouvelles-taxes
+- **Thèmes** : Économie (économie) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : L'Etat sénégalais entend tirer davantage de recettes fiscales de l’expansion de son économie numérique. Dans un contexte de modernisation de l'administration fiscale et d’élargissement de l’assiette imposable, il cible notamment les multinationales technologiques et les acteurs d...
+- **Statut** : [ ] à trier
+
+### La relance du rail sud-africain profite encore inégalement aux exportations minières
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/2812-144698-la-relance-du-rail-sud-africain-profite-encore-inegalement-aux-exportations-minieres
+- **Thèmes** : Économie (économie, exportations)
+- **Résumé (extrait automatique)** : La progression du fret ferroviaire sud-africain révèle des évolutions contrastées entre les principales filières minières du pays. Cette divergence s’inscrit dans un contexte où la logistique reste un enjeu stratégique pour une économie fortement dépendante des exportations de ma...
+- **Statut** : [ ] à trier
+
+### Bénin : de Natitingou à Porto-Novo, 457 FCFA d’écart pour cinq denrées
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-de-natitingou-a-porto-novo-457-fcfa-decart-pour-cinq-denrees/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : L’oignon explique à lui seul 386 FCFA de la différence entre les deux villes, d’après les prix moyens relevés en novembre 2026 par l’INStaD....
+- **Statut** : [ ] à trier
+
+### Après la cyberattaque de la BOAD, vos données bancaires sont-elles vraiment protégées ?
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/apres-la-cyberattaque-de-la-boad-vos-donnees-bancaires-sont-elles-vraiment-protegees/
+- **Thèmes** : Finance (banque, bancaire, BOAD) ; Data et IA (données)
+- **Résumé (extrait automatique)** : Des données sorties sans autorisation d&#8217;une grande institution financière : la Banque ouest-africaine de développement (BOAD), installée à Lomé, au Togo, a reconnu le 27 décembre 2026 avoir été touchée par un rançongiciel. Ce type d&#8217;attaque sert à exercer un chantage ...
+- **Statut** : [ ] à trier
+
+### 2026 : l'Algérie 4e économie d'Afrique, le Maroc 5e, voici le top 5 africain selon le FMI
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/2026-lalgerie-4e-economie-dafrique-le-maroc-5e-voici-le-top-5-africain-selon-le-fmi/
+- **Thèmes** : Économie (économie, PIB, FMI)
+- **Résumé (extrait automatique)** : L&#8217;Algérie devrait terminer l&#8217;année 2026 avec un produit intérieur brut (PIB) de 331,89 milliards de dollars, loin devant le Maroc et ses 195,63 milliards. Ces estimations, publiées en octobre par le Fonds monétaire international (FMI), placent les deux pays maghrébins...
+- **Statut** : [ ] à trier
+
