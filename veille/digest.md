@@ -8148,3 +8148,161 @@ Les e...
 - **Résumé (extrait automatique)** : L&#8217;Algérie devrait terminer l&#8217;année 2026 avec un produit intérieur brut (PIB) de 331,89 milliards de dollars, loin devant le Maroc et ses 195,63 milliards. Ces estimations, publiées en octobre par le Fonds monétaire international (FMI), placent les deux pays maghrébins...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-29
+
+### Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/29/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/
+- **Thèmes** : Finance (conformité) ; Data et IA (numérique)
+- **Résumé (extrait automatique)** : Du 14 au 17 décembre 2026, la Confédération des Institutions Financières d&#8217;Afrique de l&#8217;Ouest (CIF) a réuni à Lomé les acteurs de son réseau autour de deux temps forts: la finale régionale du Hackathon d&#8217;innovations CIF, qui a récompensé les meilleurs jeunes tal...
+- **Statut** : [ ] à trier
+
+### Congo : cinq banques mobilisent 60 milliards FCFA pour moderniser le réseau d’E2C
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/29/congo-e2c-parel-60-milliards-fcfa-reseau-electrique/
+- **Thèmes** : Économie (FCFA) ; Finance (banque)
+- **Résumé (extrait automatique)** : Cinq banques congolaises financent à hauteur de 60 milliards FCFA le PAREL, à 7 % sur dix ans, pour moderniser le réseau électrique de Brazzaville et Pointe-Noire....
+- **Statut** : [ ] à trier
+
+### Cameroun : 60 milliards de FCFA programmés pour solder l’héritage des lignes 65 et 94
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/29/cameroun-60-milliards-fcfa-anciens-marches-chapitres-65-94-bip-2027/
+- **Thèmes** : Économie (budget, FCFA)
+- **Résumé (extrait automatique)** : Les budgets d’investissement 2026 et 2027 prévoient chacun 30 milliards de FCFA pour des marchés hérités des chapitres 65 et 94, selon Investir au Cameroun....
+- **Statut** : [ ] à trier
+
+### Togo : un budget 2027 en repli, une CDC pour mobiliser l’épargne longue
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/29/togo-budget-2027-cdc-financement-epargne-longue/
+- **Thèmes** : Économie (budget, FCFA)
+- **Résumé (extrait automatique)** : Le Togo adopte un budget 2027 de 2 684,1 milliards de FCFA, en recul de 2,2 %, et crée une Caisse des dépôts et consignations....
+- **Statut** : [ ] à trier
+
+### Nigeria : 13 637 milliards de nairas d’obligations fédérales allouées en 2026
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/29/nigeria-obligations-federales-2026-adjudications-13637-milliards-nairas/
+- **Thèmes** : Finance (obligation)
+- **Résumé (extrait automatique)** : Les adjudications d’obligations fédérales du Nigeria ont atteint près de 13 637 milliards de nairas en 2026, contre 5 262 milliards en 2025, soit +159 %....
+- **Statut** : [ ] à trier
+
+### Bourses africaines : Lusaka et Abidjan à contre-courant de Johannesburg
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/29/bourses-africaines-cloture-28-decembre-2026-lusaka-brvm-johannesburg/
+- **Thèmes** : Finance (BRVM, bourse)
+- **Résumé (extrait automatique)** : Le 28 décembre, Lusaka et la BRVM reprennent des couleurs tandis que les minières sud-africaines cèdent du terrain. Le panorama des valeurs africaines....
+- **Statut** : [ ] à trier
+
+### Guinée : une croissance de 8,7 % au troisième trimestre, dopée par Simandou
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/29/guinee-croissance-8-7-troisieme-trimestre-2026-simandou/
+- **Thèmes** : Économie (croissance, PIB)
+- **Résumé (extrait automatique)** : Le PIB réel guinéen a progressé de 8,7 % au troisième trimestre 2026, selon les estimations provisoires présentées le 28 décembre. Simandou tire l’activité....
+- **Statut** : [ ] à trier
+
+### Sénégal : BRM, les dessous du sauvetage bancaire, 224,7 milliards de FCFA en jeu
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/28/senegal-brm-sauvetage-bancaire-224-7-milliards-fcfa/
+- **Thèmes** : Économie (FCFA) ; Finance (bancaire)
+- **Résumé (extrait automatique)** : Le Parlement sénégalais rejette la cession de la BRM. Le risque potentiel pour l’État atteint 224,7 milliards de FCFA en cas de liquidation....
+- **Statut** : [ ] à trier
+
+### Angola : Intellico mise sur l’intelligence artificielle et la mine digitale
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/28/angola-intellico-intelligence-artificielle-mine-digitale/
+- **Thèmes** : Data et IA (intelligence artificielle)
+- **Résumé (extrait automatique)** : À Luanda, Rodrigue Fénelon Massala revient sur la stratégie d’Intellico : intelligence artificielle, mine digitale et formation des talents angolais....
+- **Statut** : [ ] à trier
+
+### CEMAC : la COSUMAF prépare l’agrément des prestataires d’actifs numériques
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/28/cemac-cosumaf-agrement-actifs-numeriques-opcvm-consultation/
+- **Thèmes** : Data et IA (numérique)
+- **Résumé (extrait automatique)** : La COSUMAF soumet sept textes à consultation jusqu’au 23 janvier 2027, notamment sur les actifs numériques, les jetons et les OPCVM....
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : Kadiatou Dembélé prend les commandes de SUNU Assurances IARD
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/28/cote-divoire-kadiatou-dembele-direction-generale-sunu-assurances-iard/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : Kadiatou Dembélé est nommée directrice générale de SUNU Assurances IARD Côte d’Ivoire à compter du 1er janvier 2027, succédant à Gildas N’Zouba....
+- **Statut** : [ ] à trier
+
+### BRVM : AGL Côte d’Ivoire bondit de 6,88 % et affiche 69,3 % de hausse en 2026
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/28/brvm-valeur-du-jour-agl-cote-divoire-hausse-69-pourcent-2026/
+- **Thèmes** : Économie (FCFA) ; Finance (BRVM)
+- **Résumé (extrait automatique)** : AGL Côte d’Ivoire (SDSC) affiche 2 565 FCFA (+6,88 %) le 28 décembre et une hausse de 69,31 % depuis fin 2025, hors dividendes....
+- **Statut** : [ ] à trier
+
+### Aramex cible les flux industriels pour accélérer le commerce intra-africain, et nomme 2 DG régionaux
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/2912-144715-aramex-cible-les-flux-industriels-pour-accelerer-le-commerce-intra-africain-et-nomme-2-dg-regionaux
+- **Thèmes** : Économie (économie, commerce)
+- **Résumé (extrait automatique)** : La progression des échanges entre économies africaines ouvre des perspectives aux opérateurs logistiques capables d’accompagner les entreprises au-delà du transport express. Le groupe basé à Dubaï entend renforcer son positionnement sur ce marché.
+Aramex veut élargir son rôle dan...
+- **Statut** : [ ] à trier
+
+### BGFI Holding ajoute 1,26 million d’actions à son flottant sur la BVMAC après sa 2ème levée de fonds
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/2912-144714-bgfi-holding-ajoute-1-26-million-d-actions-a-son-flottant-sur-la-bvmac-apres-sa-2eme-levee-de-fonds
+- **Thèmes** : Économie (FCFA) ; Finance (bourse)
+- **Résumé (extrait automatique)** : La BVMAC a autorisé l’intégration de 1&nbsp;260&nbsp;444 nouvelles actions BGFI Holding Corporation à la cote, après la deuxième augmentation de capital du groupe. BGFI Holding porte ainsi à 10&nbsp;% la part de son capital disponible à la négociation sur la BVMAC contre 3,85&nbs...
+- **Statut** : [ ] à trier
+
+### Sénégal : après l'amende de 6,16 millions $, Sonatel conteste les griefs de l’ARTP
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/2812-144709-senegal-apres-lamende-de-6-16-millions-sonatel-conteste-les-griefs-de-l-artp
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Sonatel s’appuie, à l’instar d'autres opérateurs télécoms, sur les offres promotionnelles pour attirer des abonnés et fidéliser sa clientèle. Sur un marché sénégalais très concurrentiel, cette pratique commerciale est toutefois soumise à un cadre réglementaire destiné à préserver...
+- **Statut** : [ ] à trier
+
+### Réseau social : Yiri, un mois pour recruter 2000 membres
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/reseau-social-yiri-un-mois-pour-recruter-2000-membres/
+- **Thèmes** : Data et IA (intelligence artificielle)
+- **Résumé (extrait automatique)** : FuturAfric Intelligence Artificielle lance une campagne d’un mois pour recruter 2 000 nouveaux membres, mobiliser 1 000 utilisateurs actifs et créer 300 tribus sur son réseau social Yiri. L’entreprise FuturAfric Intelligence Artificielle a organisé la Rencontre des Ambassadeurs d...
+- **Statut** : [ ] à trier
+
+### Nigeria’s data centres form coalition before January 1 CBN deadline
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/
+- **Thèmes** : Data et IA (data, cloud)
+- **Résumé (extrait automatique)** : Fifteen of Nigeria’s leading data centre and cloud providers have formed the Nigeria Digital Infrastructure Coalition to help financial institutions meet the Central Bank of Nigeria’s January 1, 2027 deadline for localising payment data. They aim to reassure banks of domestic cap...
+- **Statut** : [ ] à trier
+
+### PAC: Bénin Terminal renforce son parc avec quatre nouveaux engins pour près de 800 millions de FCFA
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/pac-benin-terminal-renforce-son-parc-avec-quatre-nouveaux-engins-pour-pres-de-800-millions-de-fcfa/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Bénin Terminal a réceptionné et mis en service quatre nouveaux engins de manutention dédiés au traitement des conteneurs vides (Empty Handlers) au Port de Cotonou. Entièrement financée par l’opérateur Selon La Nouvelle Tribune pour un montant de près de 800 millions de francs CFA...
+- **Statut** : [ ] à trier
+
+### Au Sénégal, près de 70 % des fonds de la diaspora passent par le mobile money
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/au-senegal-pres-de-70-des-fonds-de-la-diaspora-passent-par-le-mobile-money/
+- **Thèmes** : Finance (mobile money)
+- **Résumé (extrait automatique)** : Les envois de fonds des Sénégalais établis à l’étranger ont augmenté de 185 milliards de francs CFA en 2025, selon les chiffres présentés lundi à Dakar....
+- **Statut** : [ ] à trier
+
+### Bénin: un opérateur économique enlevé à Ilara et libéré contre une rançon de 50 millions de francs CFA
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-un-operateur-economique-enleve-a-ilara-et-libere-contre-une-rancon-de-50-millions-de-francs-cfa/
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Un opérateur économique a été enlevé par des hommes armés le dimanche 20 décembre 2026 à Ilara, dans la commune de Kétou (département du Plateau). Après quatre jours de captivité, il a recouvré sa liberté dans la nuit du jeudi 24 au vendredi 25 décembre, à la suite du versement d...
+- **Statut** : [ ] à trier
+
+### Université de Parakou : 98,5 millions FCFA proposés pour le gardiennage
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/universite-parakou-gardiennage-attribution-provisoire/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le procès-verbal rendu public le 28 décembre recommande la même entreprise pour la surveillance des biens de l’établissement et de sa ferme de Baka. L’attribution reste provisoire....
+- **Statut** : [ ] à trier
+
+### Bénin : Hadj 2027, 2 300 places et 3,6 millions FCFA par pèlerin
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/benin-hadj-2027-2-300-places-et-36-millions-fcfa-par-pelerin/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le Bénin a officiellement ouvert, lundi 28 décembre 2026, la campagne d&#8217;organisation du Hadj 2027. Pour cette édition, le quota national reste fixé à 2 300 pèlerins. Les fidèles de la catégorie standard devront débourser 3 600 000 FCFA, un tarif maintenu malgré la hausse de...
+- **Statut** : [ ] à trier
+
