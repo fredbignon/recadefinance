@@ -8306,3 +8306,134 @@ Aramex veut élargir son rôle dan...
 - **Résumé (extrait automatique)** : Le Bénin a officiellement ouvert, lundi 28 décembre 2026, la campagne d&#8217;organisation du Hadj 2027. Pour cette édition, le quota national reste fixé à 2 300 pèlerins. Les fidèles de la catégorie standard devront débourser 3 600 000 FCFA, un tarif maintenu malgré la hausse de...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-30
+
+### Sénégal : le nouveau Code fiscal renvoyé en Commission, un test pour le programme du FMI
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3012-144743-senegal-le-nouveau-code-fiscal-renvoye-en-commission-un-test-pour-le-programme-du-fmi
+- **Thèmes** : Économie (économie, FMI)
+- **Résumé (extrait automatique)** : Le Sénégal traverse une période délicate pour ses finances publiques. Entre un endettement lourd, un nouveau programme avec le FMI et des réformes fiscales contestées au Parlement, le gouvernement doit rétablir la confiance des créanciers tout en préservant l'équilibre politique ...
+- **Statut** : [ ] à trier
+
+### CCA-Bank et Afreximbank s’allient sur le financement par affacturage aux entreprises
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/3012-144742-cca-bank-et-afreximbank-s-allient-sur-le-financement-par-affacturage-aux-entreprises
+- **Thèmes** : Économie (FCFA) ; Finance (banque, Afreximbank)
+- **Résumé (extrait automatique)** : La Commercial Bank-Cameroun a conclu une convention avec la banque africaine d’import-export pour renforcer le financement des entreprises par affacturage. L’accord intervient sur un marché camerounais où le volume annuel des créances financées par ce mécanisme est estimé à 30 mi...
+- **Statut** : [ ] à trier
+
+### Nigeria : malgré les difficultés de 2026, le budget 2027 mise sur plus de recettes pétrolières
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/3012-144740-nigeria-malgre-les-difficultes-de-2026-le-budget-2027-mise-sur-plus-de-recettes-petrolieres
+- **Thèmes** : Économie (économie, budget)
+- **Résumé (extrait automatique)** : En dépit des efforts de diversification de son économie, le Nigeria reste tributaire des performances de son industrie pétrolière pour mobiliser une partie de ses recettes publiques.
+Le Nigeria table sur une production pétrolière de 1,9 million de barils par jour pour établir son...
+- **Statut** : [ ] à trier
+
+### Orange Côte d’Ivoire réaffirme son engagement pour un usage responsable et maîtrisé d’Internet
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3012-144739-orange-cote-d-ivoire-reaffirme-son-engagement-pour-un-usage-responsable-et-maitrise-d-internet
+- **Thèmes** : Data et IA (données, numérique)
+- **Résumé (extrait automatique)** : Fidèle à ses engagements de proximité, de transparence et de qualité de service, Orange Côte d'Ivoire accompagne ses clients au quotidien afin de leur permettre de bénéficier pleinement de ses offres et services.
+Face à l'intensification des usages numériques, Orange Côte d'Ivoir...
+- **Statut** : [ ] à trier
+
+### Guinée : la croissance atteint 9,4 % à fin septembre 2026, portée par le secteur extractif
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3012-144738-guinee-la-croissance-atteint-9-4-a-fin-septembre-2026-portee-par-le-secteur-extractif
+- **Thèmes** : Économie (économique, croissance, PIB)
+- **Résumé (extrait automatique)** : Avec une production de près de 6 millions de tonnes de minerai de fer au troisième trimestre&nbsp;2026, le projet Simandou contribue à renforcer la dynamique économique guinéenne.
+La croissance économique de la Guinée s’est établie à 8,7&nbsp;% au troisième trimestre&nbsp;2026, e...
+- **Statut** : [ ] à trier
+
+### Fêtes de fin d’année : la discrète économie des tontines africaines
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3012-144737-fetes-de-fin-d-annee-la-discrete-economie-des-tontines-africaines
+- **Thèmes** : Économie (économie)
+- **Résumé (extrait automatique)** : Pour financer les dépenses de Noël et du Nouvel An, de nombreux ménages africains mettent de côté de petites sommes tout au long de l’année. Cette manière de préparer les fêtes repose sur des pratiques anciennes, qui connaissent aujourd’hui différentes formes d’adaptation.
+En Afr...
+- **Statut** : [ ] à trier
+
+### Rentrer au pays pour les fêtes : pourquoi les billets d’avion coûtent parfois si cher
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3012-144735-rentrer-au-pays-pour-les-fetes-pourquoi-les-billets-d-avion-coutent-parfois-si-cher
+- **Thèmes** : Data et IA (données)
+- **Résumé (extrait automatique)** : Pour de nombreux Africains établis à l’étranger, les fêtes de fin d’année sont l’occasion de retrouver leurs proches. Ces déplacements concentrés sur quelques semaines mettent à l’épreuve les capacités des compagnies aériennes.
+Sur plusieurs liaisons entre l’Europe et l’Afrique, ...
+- **Statut** : [ ] à trier
+
+### Sénégal : la liquidation de la Banque régionale des marchés pourrait coûter 224,7 milliards FCFA à l’État
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/3012-144734-senegal-la-liquidation-de-la-banque-regionale-des-marches-pourrait-couter-224-7-milliards-fcfa-a-l-etat
+- **Thèmes** : Économie (économie, FCFA) ; Finance (banque, bancaire)
+- **Résumé (extrait automatique)** : La situation financière de la Banque régionale des marchés (BRM) fait peser un risque sur les finances publiques sénégalaises. Selon le gouvernement, une éventuelle liquidation de l’établissement bancaire pourrait exposer l’État à une charge de 224,7 milliards de FCFA. 
+La liquid...
+- **Statut** : [ ] à trier
+
+### Le Parlement sénégalais rejette le projet de cession des parts de l’État dans la BRM
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3012-144733-le-parlement-senegalais-rejette-le-projet-de-cession-des-parts-de-l-etat-dans-la-brm
+- **Thèmes** : Finance (banque)
+- **Résumé (extrait automatique)** : Les réserves des parlementaires portent principalement sur la valorisation des actifs publics, la transparence du processus et les garanties entourant la restructuration de l'établissement, dont la situation financière suscite des inquiétudes.
+Le projet de cession de la participa...
+- **Statut** : [ ] à trier
+
+### Électricité : le Burkina Faso renforce son parc face à la hausse des importations
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/2912-144730-electricite-le-burkina-faso-renforce-son-parc-face-a-la-hausse-des-importations
+- **Thèmes** : Économie (croissance) ; Data et IA (données)
+- **Résumé (extrait automatique)** : &nbsp;En 2025, les importations couvraient près de la moitié de l’approvisionnement électrique burkinabè. La croissance des besoins complique les efforts du gouvernement pour renforcer son autonomie énergétique.
+Le Burkina Faso a mis en service lundi 28 décembre une centrale sola...
+- **Statut** : [ ] à trier
+
+### Nigeria : la NCC lance la réattribution des fréquences 4G allouées, mais inexploitées
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/2912-144729-nigeria-la-ncc-lance-la-reattribution-des-frequences-4g-allouees-mais-inexploitees
+- **Thèmes** : Économie (croissance) ; Data et IA (données)
+- **Résumé (extrait automatique)** : La croissance de la consommation de données mobiles accentue la pression sur les infrastructures télécoms au Nigeria. Face à la raréfaction des fréquences disponibles pour renforcer les réseaux de 4e génération, le régulateur entend optimiser l’exploitation des ressources spectra...
+- **Statut** : [ ] à trier
+
+### Électricité : Sonelgaz élargit les débouchés de l’industrie algérienne en Afrique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/2912-144725-electricite-sonelgaz-elargit-les-debouches-de-l-industrie-algerienne-en-afrique
+- **Thèmes** : Économie (économique, exportations)
+- **Résumé (extrait automatique)** : La diversification des exportations constitue l’un des objectifs de la politique économique de l’Algérie. Dans le secteur électrique, le pays dispose notamment d’une industrie de fabrication d’équipements.
+Après avoir conclu des accords en Côte d’Ivoire et au Bénin, le groupe pub...
+- **Statut** : [ ] à trier
+
+### How Starlink went from 11,000 subscribers to Nigeria’s biggest ISP in three years
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/30/ncc-data-starlink-tops-nigeria-isp-market/
+- **Thèmes** : Data et IA (data)
+- **Résumé (extrait automatique)** : Starlink has overtaken Spectranet to become Nigeria’s largest licensed ISP in Q3 2026 with 108,072 active subscribers—growing nearly tenfold in three years, according to NCC data. While a regulator-led audit revised Spectranet’s numbers downward to 83,615, Starlink’s rapid climb ...
+- **Statut** : [ ] à trier
+
+### Burkina Faso : 67,92 milliards de FCFA de primes versés aux VDP en 2026
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/burkina-faso-6792-milliards-de-fcfa-de-primes-verses-aux-vdp-en-2026/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Ces primes représentent près des trois quarts des dépenses de fonctionnement du Fonds de soutien patriotique. Le gouvernement a aussi engagé la reconversion de 5 000 volontaires....
+- **Statut** : [ ] à trier
+
+### Bénin : des kits d’urgence de 124 millions FCFA pour la protection civile
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-protection-civile-kits-urgence-26-structures/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le matériel remis par l’UNICEF doit être réparti entre 26 structures sanitaires et municipales dans sept départements pour accélérer les interventions auprès des sinistrés....
+- **Statut** : [ ] à trier
+
+### Bénin : un projet de 36,26 millions $ pour transformer les universités en moteurs économiques
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/benin-un-projet-de-3626-millions-pour-transformer-les-universites-en-moteurs-economiques/
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Le Bénin franchit une nouvelle étape dans sa politique de valorisation de la recherche universitaire. La ministre de l’Enseignement supérieur et de la Recherche scientifique, Dr Sèdami Médégan Fagla, et le représentant résident du Programme des Nations unies pour le développement...
+- **Statut** : [ ] à trier
+
+### CRIET au Bénin : la tiktokeuse Océane 229 écope de 2 ans de prison ferme et 1 million FCFA d'amende
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/criet-au-benin-la-tiktokeuse-oceane-229-ecope-de-2-ans-de-prison-ferme-et-1-million-fcfa-damende/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Jeudi 24 décembre 2026, la chambre correctionnelle de la CRIET a tranché le dossier de la créatrice de contenus connue sous le pseudonyme « Océane 229 ». Reconnue coupable de harcèlement commis par un moyen électronique, Ulriche Vignissy est condamnée à deux ans d&#8217;emprisonn...
+- **Statut** : [ ] à trier
+
