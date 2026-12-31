@@ -8437,3 +8437,170 @@ Après avoir conclu des accords en Côte d’Ivoire et au Bénin, le groupe pub.
 - **Résumé (extrait automatique)** : Jeudi 24 décembre 2026, la chambre correctionnelle de la CRIET a tranché le dossier de la créatrice de contenus connue sous le pseudonyme « Océane 229 ». Reconnue coupable de harcèlement commis par un moyen électronique, Ulriche Vignissy est condamnée à deux ans d&#8217;emprisonn...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2026-12-31
+
+### CEMAC : GIMACPAY reprend progressivement après un incident de cybersécurité
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/cemac-gimacpay-reprise-progressive-incident-cybersecurite/
+- **Thèmes** : Data et IA (cybersécurité)
+- **Résumé (extrait automatique)** : Après un incident malveillant le 24 décembre, le GIMAC annonce une reprise progressive des services mobiles ce 31 décembre et poursuit le traitement des opérations affectées....
+- **Statut** : [ ] à trier
+
+### Botswana : Continental Reinsurance fait son entrée en Bourse avec un flottant de 5,99 %
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/botswana-continental-reinsurance-entree-bourse-flottant-599/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : Continental Reinsurance cote ses actions le 31 décembre sur la BSE. Flottant de 5,99 %, dérogation et projet de cotation au Nigeria....
+- **Statut** : [ ] à trier
+
+### Guinée-Bissau : Horta N’Tam remanie son gouvernement, Ilídio Vieira Té maintenu
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/guinee-bissau-horta-ntam-remaniement-14-ministres-ilidio-vieira-te/
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Le décret du 30 décembre renouvelle quatorze ministres de la transition bissau-guinéenne. Les portefeuilles économiques sont réorganisés....
+- **Statut** : [ ] à trier
+
+### Ghana : les actifs bancaires franchissent 512 milliards de cedis
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/ghana-actifs-bancaires-512-milliards-cedis-creances-douteuses-octobre-2026/
+- **Thèmes** : Finance (banque, bancaire)
+- **Résumé (extrait automatique)** : Le troisième bulletin des investisseurs de la Banque du Ghana fait état d’actifs de 512,9 milliards de cedis et d’un ratio de créances douteuses de 13,1 %....
+- **Statut** : [ ] à trier
+
+### Sénégal : la croissance révisée à 7,4 % en 2025, dopée par le pétrole et le gaz
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/senegal-croissance-pib-2025-74-hydrocarbures-ansd/
+- **Thèmes** : Économie (croissance)
+- **Résumé (extrait automatique)** : L’ANSD révise la croissance du Sénégal à 7,4 % en 2025, dont environ 4 points apportés par les hydrocarbures, contre 3,7 % hors hydrocarbures....
+- **Statut** : [ ] à trier
+
+### [Tribune] L’IA documentaire en interne dans les banques et assurances
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/tribune-ia-documentaire-interne-banques-assurances-mohammad-zentari/
+- **Thèmes** : Finance (banque, assurance) ; Data et IA (intelligence artificielle, IA)
+- **Résumé (extrait automatique)** : Mohammad Zentari analyse l’usage de l’intelligence artificielle documentaire sur les serveurs des banques et assureurs et les conditions de son déploiement....
+- **Statut** : [ ] à trier
+
+### BVMAC : Bamboo prépare la cotation de 4,5 milliards de FCFA d’obligations
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/bvmac-bamboo-emf-45-milliards-fcfa-obligations-725-premiere-cotation/
+- **Thèmes** : Économie (FCFA) ; Finance (obligation)
+- **Résumé (extrait automatique)** : Bamboo EMF S.A. a obtenu l’admission de 4 501 737 obligations à 7,25 % brut sur trois ans. La première cotation est prévue le 31 décembre 2026....
+- **Statut** : [ ] à trier
+
+### [Tribune] Book business : le livre, un marché négligé
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/book-business-le-livre-un-marche-neglige-fatou-ouleye-sambou/
+- **Thèmes** : Économie (économie)
+- **Résumé (extrait automatique)** : Tribune de Fatou Oulèye Sambou sur l’économie du livre en Afrique, ses enjeux de financement, de distribution et de propriété intellectuelle....
+- **Statut** : [ ] à trier
+
+### [Tribune] Le monde regarde l’Afrique, ses stars se taisent
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/tribune-musique-africaine-crise-monetaire-diaspora/
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Tribune de Gloglo Beringer et Foly Ananou sur les crises monétaires, les incitations économiques des artistes et le rôle du public de la diaspora....
+- **Statut** : [ ] à trier
+
+### Maroc : CMT gagne 123 % en Bourse depuis le début de 2026
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/30/maroc-cmt-action-123-pour-cent-bourse-casablanca-2026/
+- **Thèmes** : Finance (bourse)
+- **Résumé (extrait automatique)** : Au 29 décembre 2026, CMT clôture à 4 000 dirhams, soit +123,34 % depuis fin 2025, contre -13,83 % pour le MASI. L’envolée de l’argent soutient ses ventes....
+- **Statut** : [ ] à trier
+
+### Moderniser les ports de Lagos sans perturber les exportations : le défi organisationel du Nigeria
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-infrastructures/3112-144757-moderniser-les-ports-de-lagos-sans-perturber-les-exportations-le-defi-organisationel-du-nigeria
+- **Thèmes** : Économie (exportations)
+- **Résumé (extrait automatique)** : La modernisation des infrastructures portuaires constitue un enjeu important pour la compétitivité commerciale du Nigeria. À Lagos, les autorités doivent concilier le renouvellement des installations avec la continuité des opérations qui alimentent les échanges extérieurs du pays...
+- **Statut** : [ ] à trier
+
+### Nigeria : le déficit budgétaire projeté à 4,95 % du PIB dans le budget 2027
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3112-144754-nigeria-le-deficit-budgetaire-projete-a-4-95-du-pib-dans-le-budget-2027
+- **Thèmes** : Économie (PIB, budget, déficit)
+- **Résumé (extrait automatique)** : Dans le cadre de son projet de budget&nbsp;2027, le Nigeria prévoit des dépenses de 49,82 milliards&nbsp;$, contre des recettes estimées à 29,46 milliards&nbsp;$. Cet écart devrait maintenir la pression sur les finances publiques, malgré l’amélioration de certains indicateurs mac...
+- **Statut** : [ ] à trier
+
+### Guinée : la BAD engage 2,5 millions $ pour préparer un mécanisme de financement des entrepreneurs
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-finance/3112-144753-guinee-la-bad-engage-2-5-millions-pour-preparer-un-mecanisme-de-financement-des-entrepreneurs
+- **Thèmes** : Finance (banque, crédit, BAD)
+- **Résumé (extrait automatique)** : Face aux difficultés d’accès au crédit des jeunes et des femmes entrepreneurs, la Guinée prépare, avec l’appui de la BAD, le programme Wali Kira. Doté de 2,5 millions&nbsp;$ pour sa phase de préparation, le dispositif doit faciliter l’accompagnement des entreprises dirigées par d...
+- **Statut** : [ ] à trier
+
+### Le Niger affûte sa politique pour l’emploi, sur un marché dominé par l'informel
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/3112-144750-le-niger-affute-sa-politique-pour-l-emploi-sur-un-marche-domine-par-linformel
+- **Thèmes** : Économie (économie)
+- **Résumé (extrait automatique)** : La recherche d’emplois décents reste un défi majeur dans des économies africaines où les activités informelles occupent une place prépondérante. Au Niger, cette réalité oblige les pouvoirs publics à revoir leurs instruments d’intervention sur le marché du travail.
+Au Niger, la ba...
+- **Statut** : [ ] à trier
+
+### Ghana : six grands projets d’infrastructures et d’industrialisation annoncés pour 2027
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3012-144748-ghana-six-grands-projets-d-infrastructures-et-d-industrialisation-annonces-pour-2027
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Autoroute, centrale thermique, barrage, usines textiles et infrastructures touristiques figurent parmi les investissements que le gouvernement ghanéen prévoit d’engager en 2027, dans le cadre de ses ambitions de transformation économique à l’horizon&nbsp;2030.
+Le gouvernement gha...
+- **Statut** : [ ] à trier
+
+### Le Niger prévoit plus de 1 milliard $ pour accélérer la production pétrolière d’Agadem en 2027
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-industries/3012-144747-le-niger-prevoit-plus-de-1-milliard-pour-accelerer-la-production-petroliere-d-agadem-en-2027
+- **Thèmes** : Économie (économique, budget, exportations)
+- **Résumé (extrait automatique)** : Le budget doit également soutenir les exportations de brut et renforcer la participation des entreprises nigériennes aux activités pétrolières, dans un contexte où les autorités cherchent à accroître les retombées économiques de l’exploitation des hydrocarbures.&nbsp;
+Le Niger pr...
+- **Statut** : [ ] à trier
+
+### Young Leaders 2027 : la FAF réunit une nouvelle génération de décideurs engagés pour l’Afrique
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/3012-144744-young-leaders-2027-la-faf-reunit-une-nouvelle-generation-de-decideurs-engages-pour-l-afrique
+- **Thèmes** : Économie (économie)
+- **Résumé (extrait automatique)** : La French-African Foundation (FAF) poursuit son engagement en faveur du rapprochement entre la France et le continent africain avec le lancement de la promotion 2027 de son programme phare «&nbsp;Young Leaders&nbsp;». Trente personnalités africaines et françaises, âgées de 28 à 4...
+- **Statut** : [ ] à trier
+
+### Cybersécurité en Afrique : aucune organisation n’est totalement à l’abri
+- **Source** : Digital Mag (Côte d'Ivoire)
+- **Lien** : https://digitalmag.ci/cybersecurite-en-afrique-aucune-organisation-nest-a-labri/
+- **Thèmes** : Finance (banque, BOAD) ; Data et IA (cybersécurité)
+- **Résumé (extrait automatique)** : « La cybersécurité, ce sont les freins de la voiture. » Pourtant, les freins lâchent encore disait Babel Balsomi, hacker éthique dans une interview sur Digitalmag.ci. Le 26 décembre 2026, en pleine fête de noël, la Banque ouest-africaine de développement (BOAD) a été victime d&#8...
+- **Statut** : [ ] à trier
+
+### Your fintech account could automatically repay your bank loan in 2027
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/31/cbn-fintechs-bank-loan-recovery/
+- **Thèmes** : Finance (fintech)
+- **Résumé (extrait automatique)** : The Central Bank of Nigeria (CBN) wants payment service providers and neobanks to play a bigger role in recovering unpaid loans. This move could expand the reach of the country’s existing credit recovery infrastructure beyond traditional banks....
+- **Statut** : [ ] à trier
+
+### Nigeria : onze banques mobilisées pour financer la première usine flottante de GNL
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/nigeria-onze-banques-mobilisees-pour-financer-la-premiere-usine-flottante-de-gnl/
+- **Thèmes** : Finance (banque, Afreximbank)
+- **Résumé (extrait automatique)** : Afreximbank dirige le consortium chargé de financer le projet de 2,5 milliards de dollars. Le démarrage de la production est prévu en 2031....
+- **Statut** : [ ] à trier
+
+### Réveillon 2027 au Bénin : trois soirées musicales pour des budgets différents
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/reveillon-2027-benin-trois-sorties-musicales-cotonou-parakou/
+- **Thèmes** : Économie (budget, FCFA)
+- **Résumé (extrait automatique)** : À Cotonou, le public peut choisir entre un concert gratuit et un dîner-concert à 150 000 FCFA par adulte. À Parakou, les premiers billets sont proposés à 3 000 FCFA....
+- **Statut** : [ ] à trier
+
+### Au Nigeria, les données de paiement devront rester dans le pays dès le 1er janvier
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/au-nigeria-les-donnees-de-paiement-devront-rester-dans-le-pays-des-le-1er-janvier/
+- **Thèmes** : Finance (banque, obligation, paiement) ; Data et IA (données)
+- **Résumé (extrait automatique)** : L’obligation s’étend aux copies de secours. Les banques pourront toujours transmettre à leurs partenaires étrangers les informations nécessaires à un virement international....
+- **Statut** : [ ] à trier
+
+### Bénin : les corrections de données à l’ANIP prennent du retard
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/benin-anip-retards-correction-donnees-identification-decembre-2026/
+- **Thèmes** : Data et IA (données)
+- **Résumé (extrait automatique)** : Les usagers dont le dossier est en cours sont invités à ne pas déposer une seconde demande. L’agence annonce un renforcement de ses équipes et un nouveau point de situation au plus tard le 31 janvier 2027....
+- **Statut** : [ ] à trier
+
