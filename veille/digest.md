@@ -8604,3 +8604,157 @@ Le Niger pr...
 - **Résumé (extrait automatique)** : Les usagers dont le dossier est en cours sont invités à ne pas déposer une seconde demande. L’agence annonce un renforcement de ses équipes et un nouveau point de situation au plus tard le 31 janvier 2027....
 - **Statut** : [ ] à trier
 
+
+## Veille du 2027-01-01
+
+### Burkina Faso : Boukari Savadogo prend les commandes de SUNU Assurances Vie
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2027/01/01/burkina-faso-boukari-savadogo-directeur-general-sunu-assurances-vie/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : Boukari Savadogo succède le 1er janvier 2027 à Jean-François Kambou à la direction générale de SUNU Assurances Vie Burkina Faso, dont le bénéfice net 2025 a reculé de 37,6 %....
+- **Statut** : [ ] à trier
+
+### Afrique : les présidents au défi du pouvoir d’achat en 2027
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/afrique-discours-nouvel-an-2027-presidents-pouvoir-achat-dette-investissements/
+- **Thèmes** : Économie (dette)
+- **Résumé (extrait automatique)** : Salaires, dette, fiscalité, mines, pétrole et énergie : les annonces de fin d’année de dix-huit pays africains, actualisées le 1er janvier 2027....
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : ADO en père Noël, le SMIG à 82 500 FCFA et un 13e mois
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/cote-divoire-ado-smig-82500-fcfa-treizieme-mois-2027/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Alassane Ouattara annonce un SMIG relevé de 10 %, un treizième mois pour les agents publics et les retraités, ainsi qu’un fonds souverain de 100 milliards de FCFA....
+- **Statut** : [ ] à trier
+
+### Togo : feu vert des députés à la réforme de la Commission bancaire de l’UMOA
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/togo-ratification-convention-commission-bancaire-umoa/
+- **Thèmes** : Économie (UMOA) ; Finance (bancaire, Commission bancaire)
+- **Résumé (extrait automatique)** : Le 22 décembre, les députés togolais ont approuvé en première lecture la ratification de la convention révisée du superviseur bancaire régional....
+- **Statut** : [ ] à trier
+
+### Taxe carbone européenne : Bruxelles révise les facteurs d’émission en 2027
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/macf-taxe-carbone-ue-facteur-emission-maroc-egypte-2027/
+- **Thèmes** : Finance climatique et durabilité (carbone)
+- **Résumé (extrait automatique)** : À compter du 1er janvier 2027, le calcul des émissions indirectes des produits concernés par le MACF change, notamment pour les exportateurs marocains....
+- **Statut** : [ ] à trier
+
+### NSIA : Juste Amour Moumbangou à Libreville, Assane Diaw à Abidjan
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/nsia-juste-amour-moumbangou-assane-diaw-gabon-cote-divoire-2027/
+- **Thèmes** : Finance (assurance)
+- **Résumé (extrait automatique)** : Les deux cadres du groupe NSIA prendront leurs nouvelles fonctions respectivement le 1er et le 4 janvier 2027, dans le cadre d’une réorganisation des filiales d’assurance....
+- **Statut** : [ ] à trier
+
+### ZLECAf : le coût des barrières techniques agricoles pourrait reculer de 40 %
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/zlecaf-afreximbank-cout-barrieres-techniques-agricoles-integration-2026/
+- **Thèmes** : Économie (commerce, ZLECAf) ; Finance (Afreximbank)
+- **Résumé (extrait automatique)** : Dans sa note de décembre, Afreximbank souligne le potentiel de réduction des coûts réglementaires, du transport et des formalités douanières pour développer le commerce africain....
+- **Statut** : [ ] à trier
+
+### La BRVM termine l’année sur une hausse de 44,93 %
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/brvm-2026-composite-500-points-record-echanges/
+- **Thèmes** : Économie (FCFA) ; Finance (BRVM)
+- **Résumé (extrait automatique)** : La BRVM clôture 2026 à 501,11 points (+44,93 %). Les échanges culminent à 779,48 milliards FCFA et la capitalisation globale dépasse 33 564 milliards FCFA....
+- **Statut** : [ ] à trier
+
+### Microfinance : Taysir entre à la cote à Tunis, Bamboo à Douala
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/microfinance-taysir-bamboo-premieres-cotations-tunis-douala-31-decembre-2026/
+- **Thèmes** : Finance (microfinance, obligation)
+- **Résumé (extrait automatique)** : Le 31 décembre 2026, Taysir Microfinance a inauguré sa cotation en actions à Tunis tandis que les obligations de Bamboo EMF ont été admises à la BVMAC....
+- **Statut** : [ ] à trier
+
+### Maroc-Mauritanie : Ahmed Salem Ould Ahmed obtient un doctorat sur le climat à Fès
+- **Source** : Financial Afrik
+- **Lien** : https://www.financialafrik.com/2026/12/31/maroc-ahmed-salem-ould-ahmed-doctorat-climat-fes/
+- **Thèmes** : Finance climatique et durabilité (climat)
+- **Résumé (extrait automatique)** : Ahmed Salem Ould Ahmed a soutenu à Fès une thèse sur les régimes internationaux du climat, de Rio à Marrakech, avec la mention Très honorable et une recommandation de publication....
+- **Statut** : [ ] à trier
+
+### La Guinée vise des recettes budgétaires en hausse de 17,77 % en 2027, à 7,9 milliards $
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0101-144773-la-guinee-vise-des-recettes-budgetaires-en-hausse-de-17-77-en-2027-a-7-9-milliards
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : Cet objectif budgétaire est celui visé par une mobilisation accrue des ressources intérieures. Les autorités entendent également tirer davantage parti des retombées économiques du projet minier de Simandou. 
+Les prévisions de recettes publiques de la Guinée vont jusqu'à 70&nbsp;7...
+- **Statut** : [ ] à trier
+
+### PÉPITE-CI 2030 : la Côte d’Ivoire mobilisera 190 millions $ pour soutenir la croissance de 27 entreprises
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/0101-144772-pepite-ci-2030-la-cote-d-ivoire-mobilisera-190-millions-pour-soutenir-la-croissance-de-27-entreprises
+- **Thèmes** : Économie (croissance, FCFA)
+- **Résumé (extrait automatique)** : L’initiative vise à lever les contraintes freinant le développement des entreprises locales, notamment en matière de financement, de gouvernance et d’accès aux marchés, tout en favorisant la création d’emplois.
+Le gouvernement ivoirien et les 27 entreprises de la première cohorte...
+- **Statut** : [ ] à trier
+
+### Le Sénégal franchit une nouvelle étape dans son projet de constellation de satellites
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-numerique/0101-144770-le-senegal-franchit-une-nouvelle-etape-dans-son-projet-de-constellation-de-satellites
+- **Thèmes** : Économie (économique) ; Data et IA (données, numérique)
+- **Résumé (extrait automatique)** : Le Sénégal poursuit ses ambitions spatiales pour renforcer sa souveraineté numérique et technologique. Au-delà de la maîtrise des technologies satellitaires, le pays entend faire des données géospatiales un levier de transformation économique, et de modernisation des politiques p...
+- **Statut** : [ ] à trier
+
+### L'Afrique doit investir 75 milliards $ dans ses réseaux de distribution électrique sur la prochaine décennie (AIE)
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0101-144768-lafrique-doit-investir-75-milliards-dans-ses-reseaux-de-distribution-electrique-sur-la-prochaine-decennie-aie
+- **Thèmes** : Économie (économique)
+- **Résumé (extrait automatique)** : En Afrique, produire de l'électricité ne suffit plus, il faut aussi pouvoir l'acheminer. L'insuffisance d'investissements dans les réseaux de transport limite l'accès au courant pour les ménages et les entreprises, freinant le développement économique du continent.
+Il faudrait en...
+- **Statut** : [ ] à trier
+
+### Sénégal : plus de 1 milliard $ d’investissements envisagés pour développer la région de Kédougou
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/3112-144765-senegal-plus-de-1-milliard-d-investissements-envisages-pour-developper-la-region-de-kedougou
+- **Thèmes** : Économie (économique, FCFA)
+- **Résumé (extrait automatique)** : Désenclavement, santé, éducation et environnement figurent parmi les secteurs ciblés par les 585 projets identifiés dans la région de Kédougou. Ces initiatives doivent contribuer à renforcer les infrastructures et à améliorer les conditions de vie des populations.
+La région de Ké...
+- **Statut** : [ ] à trier
+
+### CBN gives banks till September 2027 to move transaction data home
+- **Source** : TechCabal
+- **Lien** : https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/
+- **Thèmes** : Data et IA (data)
+- **Résumé (extrait automatique)** : The Central Bank of Nigeria (CBN) has extended the deadline for banks and payment service providers to localise payment transaction data by nine months, moving the compliance date from January 1 to September 30, 2027. While recent inspections confirmed that domestic data centres ...
+- **Statut** : [ ] à trier
+
+### Sénégal : les députés demandent le retrait du décret sur le budget 2027
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/senegal-les-deputes-demandent-le-retrait-du-decret-sur-le-budget-2027/
+- **Thèmes** : Économie (budget)
+- **Résumé (extrait automatique)** : Les 130 votants ont demandé à Bassirou Diomaye Faye de retirer son décret. Le chef de l’État avait déjà donné au gouvernement instruction d’exécuter le budget....
+- **Statut** : [ ] à trier
+
+### Guinée : Bah Oury vise des recettes fiscales de 18 % du PIB en 2028 ou 2029
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/guinee-bah-oury-vise-des-recettes-fiscales-de-18-du-pib-en-2028-ou-2029/
+- **Thèmes** : Économie (PIB)
+- **Résumé (extrait automatique)** : Le gouvernement guinéen veut élargir le nombre de contribuables et associer les communes à la collecte. Pour 2027, il vise déjà 15 % du produit intérieur brut....
+- **Statut** : [ ] à trier
+
+### Côte d'Ivoire : Ouattara porte le SMIG de 75 000 à 82 500 FCFA, ce qui va changer
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/cote-divoire-ouattara-porte-le-smig-de-75-000-a-82-500-fcfa-ce-qui-va-changer/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Le salaire minimum va augmenter de 7 500 FCFA en Côte d&#8217;Ivoire, soit une hausse de 10 %. Le président Alassane Ouattara l&#8217;a annoncé ce jeudi 31 décembre 2026, dans son message à la Nation à la veille du Nouvel An. « J&#8217;ai également décidé de procéder à une nouvel...
+- **Statut** : [ ] à trier
+
+### Sénégal : l'Assemblée exige à l'unanimité le retrait du décret sur le budget 2027
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/senegal-lassemblee-exige-a-lunanimite-le-retrait-du-decret-sur-le-budget-2027/
+- **Thèmes** : Économie (budget)
+- **Résumé (extrait automatique)** : Les députés du Sénégal ont réclamé, ce jeudi 31 décembre 2026, le retrait sans délai du décret qui met en vigueur le budget 2027. En effet, la résolution, portée par le groupe Pastef-Les Patriotes, a recueilli 130 voix pour, aucune contre et aucune abstention, sur les 165 sièges ...
+- **Statut** : [ ] à trier
+
+### Afrique : top 5 des pays qui doivent le plus d'argent au FMI (décembre 2026)
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2026/12/afrique-top-5-des-pays-qui-doivent-le-plus-dargent-au-fmi-decembre-2026/
+- **Thèmes** : Économie (économie, FMI) ; Data et IA (données)
+- **Résumé (extrait automatique)** : L’Égypte, la Côte d’Ivoire et la République Démocratique du Congo (RDC) constituent le trio de tête dans le classement des pays africains les plus endettés auprès du Fonds monétaire international (FMI). D’après les récentes données de l’institution de Bretton Woods, ces 3 économi...
+- **Statut** : [ ] à trier
+
