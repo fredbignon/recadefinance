@@ -8758,3 +8758,55 @@ La région de Ké...
 - **Résumé (extrait automatique)** : L’Égypte, la Côte d’Ivoire et la République Démocratique du Congo (RDC) constituent le trio de tête dans le classement des pays africains les plus endettés auprès du Fonds monétaire international (FMI). D’après les récentes données de l’institution de Bretton Woods, ces 3 économi...
 - **Statut** : [ ] à trier
 
+
+## Veille du 2027-01-02
+
+### Point Santé : Ébola Bundibugyo fait plus de 7 000 morts en RDC
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites-services/0201-144780-point-sante-ebola-bundibugyo-fait-plus-de-7-000-morts-en-rdc
+- **Thèmes** : Économie (CEDEAO)
+- **Résumé (extrait automatique)** : Cette semaine en Afrique, l’épidémie d’Ebola Bundibugyo en RDC, les flambées de choléra au Mozambique et au Nigeria et la hausse des décès liés à la fièvre de Lassa marquent l’actualité sanitaire africaine. Sur le front du financement, l’OOAS appelle les États de la CEDEAO à budg...
+- **Statut** : [ ] à trier
+
+### Côte d’Ivoire : les alumni de l’INP-HB visent 3 millions $ pour renforcer les infrastructures
+- **Source** : Agence Ecofin
+- **Lien** : https://www.agenceecofin.com/actualites/0101-144779-cote-d-ivoire-les-alumni-de-l-inp-hb-visent-3-millions-pour-renforcer-les-infrastructures
+- **Thèmes** : Économie (déficit)
+- **Résumé (extrait automatique)** : A travers le «&nbsp;Grand Give Back des Alumni&nbsp;», les anciens diplômés de l’Institut national polytechnique Félix Houphouët-Boigny entendent contribuer au développement de leur établissement, en ciblant notamment le déficit de logements étudiants et la modernisation des infr...
+- **Statut** : [ ] à trier
+
+### Gabon : l’essence passe à 795 FCFA et le gasoil à 775 FCFA le litre
+- **Source** : Bénin Web TV
+- **Lien** : https://beninwebtv.bj/gabon-lessence-passe-a-795-fcfa-et-le-gasoil-a-775-fcfa-le-litre/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Les tarifs entrés en vigueur le 1er janvier renchérissent de 10 000 FCFA un plein de 50 litres. Le nouvel opérateur public de transport doit contribuer à limiter les dépenses de déplacement....
+- **Statut** : [ ] à trier
+
+### La Côte d'Ivoire creuserait l'écart avec le Sénégal dans l'économie mondiale d'ici 2041
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2027/01/la-cote-divoire-creuserait-lecart-avec-le-senegal-dans-leconomie-mondiale-dici-2041/
+- **Thèmes** : Économie (économie)
+- **Résumé (extrait automatique)** : La Côte d&#8217;Ivoire et le Sénégal avanceraient tous les deux dans le classement des économies mondiales, mais pas au même rythme. Selon les prévisions publiées le 26 décembre 2026 par le cabinet britannique Cebr, Abidjan verrait son pays passer de la 78e à la 64e place entre 2...
+- **Statut** : [ ] à trier
+
+### Le Bénin gagnerait 13 places dans le classement des économies mondiales d'ici 2041
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2027/01/le-benin-gagnerait-13-places-dans-le-classement-des-economies-mondiales-dici-2041/
+- **Thèmes** : Économie (économie)
+- **Résumé (extrait automatique)** : Le Bénin pourrait passer du 122e au 109e rang mondial entre 2026 et 2041, selon le classement publié le 26 décembre 2026 par le Centre for Economics and Business Research (Cebr), un cabinet britannique qui compare 190 économies. Ainsi, cette progression serait plus rapide que cel...
+- **Statut** : [ ] à trier
+
+### Niger : Global Aviation promet 44,8 milliards FCFA et 145 emplois dans l'aérien
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2027/01/niger-global-aviation-promet-448-milliards-fcfa-et-145-emplois-dans-laerien/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Près de 44,8 milliards de francs CFA et 145 postes permanents : au Niger, la société Global Aviation SAS met ces deux chiffres sur la table pour développer une activité de transport aérien. En retour, le Conseil des ministres, réuni le jeudi 31 décembre 2026 à Niamey, lui a ouver...
+- **Statut** : [ ] à trier
+
+### Concerts de Fally Ipupa et Himra : le Burida estime les recettes à 6 milliards FCFA
+- **Source** : La Nouvelle Tribune
+- **Lien** : https://lanouvelletribune.info/2027/01/concerts-de-fally-ipupa-et-himra-le-burida-estime-les-recettes-a-6-milliards-fcfa/
+- **Thèmes** : Économie (FCFA)
+- **Résumé (extrait automatique)** : Derrière la fête, une bataille de chiffres. En effet, les trois spectacles donnés à Noël 2026 à Abidjan, en Côte d&#8217;Ivoire, par Fally Ipupa et Himra auraient généré environ 6 milliards FCFA de recettes brutes, selon des estimations attribuées au Bureau ivoirien du droit d&#8...
+- **Statut** : [ ] à trier
+
